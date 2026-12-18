@@ -1,0 +1,217 @@
+{
+  "classification": "VISUAL_ONLY",
+  "native_visual_acceptance": false,
+  "source_audit": "D:\\MarineSat_Unreal\\Builds\\Audits\\readback_20260929_112034_404.json",
+  "mounts": {
+    "visual.vessel.generic-research-unreal-v1": {
+      "asset_id": "visual.vessel.generic-research-unreal-v1",
+      "translation_cm": [
+        35.0,
+        0.0,
+        392.0
+      ],
+      "rotation_deg": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "coordinate_space": "VESSEL_VISUAL_ROOT_LOCAL",
+      "classification": "VISUAL_ONLY",
+      "source": {
+        "actor": "bridge",
+        "actor_path": "/Game/Maps/MarineSatViz.MarineSatViz:PersistentLevel.StaticMeshActor_37",
+        "parent": "GENERIC_RESEARCH_VESSEL_UNREAL_VISUAL_V1",
+        "method": "NINE_POINT_RENDER_MESH_RAY_INTERSECTION",
+        "footprint_cm": [
+          154.0,
+          154.0
+        ],
+        "requested_xy_cm": [
+          35.0,
+          0.0
+        ],
+        "search_radius_each_axis_cm": 0.0,
+        "site": "bridge roof center",
+        "candidate_index": 0
+      },
+      "surface_samples_cm": [
+        392.0,
+        392.0,
+        392.0,
+        392.0,
+        392.0,
+        392.0,
+        392.0,
+        392.0,
+        392.0
+      ],
+      "maximum_contact_gap_cm": 0.0,
+      "physically_validated": false,
+      "source_signature": {
+        "relative_location": [
+          0.0,
+          0.0,
+          10.0
+        ],
+        "relative_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_scale3d": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "assets": [
+          {
+            "package": "/Game/MarineSat/Meshes/bridge",
+            "sha256": {
+              ".uasset": "bf4a2194fe0681dce25345b68965b5d70a99cda40f0bb1ff4e2c37c7fdb9e8ee"
+            }
+          }
+        ]
+      }
+    },
+    "visual.vessel.generic-research-unreal-v2": {
+      "asset_id": "visual.vessel.generic-research-unreal-v2",
+      "translation_cm": [
+        -722.6903219999999,
+        -149.207504,
+        88.98160477160667
+      ],
+      "rotation_deg": [
+        1.8157365153570371e-06,
+        0.0,
+        -0.0013615573737359014
+      ],
+      "coordinate_space": "VESSEL_VISUAL_ROOT_LOCAL",
+      "classification": "VISUAL_ONLY",
+      "source": {
+        "actor": "ResearchVesselII",
+        "actor_path": "/Game/Maps/MarineSatViz.MarineSatViz:PersistentLevel.StaticMeshActor_4",
+        "parent": "RESEARCH_VESSEL_VISUAL_ROOT",
+        "method": "NINE_POINT_RENDER_MESH_RAY_INTERSECTION",
+        "footprint_cm": [
+          154.0,
+          154.0
+        ],
+        "requested_xy_cm": [
+          -491.690322,
+          4.792496
+        ],
+        "search_radius_each_axis_cm": 308.0,
+        "site": "nearest supported footprint to retained visual XY",
+        "candidate_index": 37
+      },
+      "surface_samples_cm": [
+        88.97977055671356,
+        88.98160181590686,
+        88.98343307510038,
+        88.97977638838836,
+        88.98160580265665,
+        88.98343521692516,
+        88.97977796445889,
+        88.98160669625634,
+        88.98343542805378
+      ],
+      "maximum_contact_gap_cm": 1.972965321783704e-06,
+      "physically_validated": false,
+      "source_signature": {
+        "relative_location": [
+          0.0,
+          0.0,
+          -316.567871
+        ],
+        "relative_rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_scale3d": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "assets": [
+          {
+            "package": "/Game/MarineSat/Vessels/ResearchVesselII/SM_ResearchVesselII",
+            "sha256": {
+              ".uasset": "691b4d5141f989cb3bc9971a29c9d6a0b6add9767b5cfa35d1b020acb5653974"
+            }
+          }
+        ]
+      }
+    },
+    "visual.vessel.generic-high-detail-offshore-unreal-v3": {
+      "asset_id": "visual.vessel.generic-high-detail-offshore-unreal-v3",
+      "translation_cm": [
+        -1031.0,
+        -154.0,
+        339.6898702828271
+      ],
+      "rotation_deg": [
+        -0.7279441354475737,
+        0.0,
+        -0.0
+      ],
+      "coordinate_space": "VESSEL_VISUAL_ROOT_LOCAL",
+      "classification": "VISUAL_ONLY",
+      "source": {
+        "actor": "MarijemBetV3",
+        "actor_path": "/Game/Maps/MarineSatViz.MarineSatViz:PersistentLevel.StaticMeshActor_9",
+        "parent": "MARINESAT_VESSEL_VISUAL_ROOT_V3",
+        "method": "NINE_POINT_RENDER_MESH_RAY_INTERSECTION",
+        "footprint_cm": [
+          154.0,
+          154.0
+        ],
+        "requested_xy_cm": [
+          -800.0,
+          0.0
+        ],
+        "search_radius_each_axis_cm": 308.0,
+        "site": "nearest supported footprint to retained visual XY",
+        "candidate_index": 37
+      },
+      "surface_samples_cm": [
+        340.6682096127124,
+        340.6682096127124,
+        340.6682096127124,
+        339.6898702828271,
+        339.6898702828271,
+        339.6898702828271,
+        338.71153095294176,
+        338.71153095294176,
+        338.71153095294176
+      ],
+      "maximum_contact_gap_cm": 0.0,
+      "physically_validated": false,
+      "source_signature": {
+        "relative_location": [
+          14145.88375,
+          452.798164,
+          -1681.64375
+        ],
+        "relative_rotation": [
+          0.0,
+          180.0,
+          -90.0
+        ],
+        "relative_scale3d": [
+          0.01,
+          0.01,
+          0.01
+        ],
+        "assets": [
+          {
+            "package": "/Game/MarineSat/Vessels/MarijemBet/USS_Marijem_Bet_baked_zup_cm/StaticMeshes/USS_Marijem_Bet_baked_zup_cm",
+            "sha256": {
+              ".uasset": "65ab12bddd6ef5ad3a0f7a7a409617e21f7aabd48198185bb5964592ff1d9ba0"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+# Runtime dependencies. pyproject.toml is the canonical dependency declaration.
+numpy>=2.1,<3
+scipy>=1.14,<2
+matplotlib>=3.9,<4
+pydantic>=2.9,<4
+sgp4==2.25

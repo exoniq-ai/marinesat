@@ -1,0 +1,1027 @@
+{
+  "schema_version": 1,
+  "id": "dc5d63eb-a3f2-4e4c-9b5c-17be25f9208a",
+  "name": "SoftwareX example 2: PID gain sweep, Hs 0.5 m, Tp 5.5 s",
+  "description": "",
+  "research_question": "Does doubling the proportional gain of both axis controllers reduce the pointing error in this sea state?",
+  "baseline": {
+    "schema_version": 1,
+    "project": {
+      "schema_version": 1,
+      "name": "Hydrodynamic GEO Antenna Demo",
+      "graph": {
+        "components": [
+          {
+            "id": "ocean",
+            "type": "ocean",
+            "label": "JONSWAP Sea",
+            "parameters": {
+              "hs_m": 1.0,
+              "tp_s": 7.0,
+              "gamma": 3.3,
+              "bins": 128,
+              "seed": 42,
+              "direction_rad": 0.0,
+              "omega_min": 0.2,
+              "omega_max": 4.0,
+              "density": 1025.0,
+              "depth": "infinite"
+            },
+            "position": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "id": "hydro",
+            "type": "hydro",
+            "label": "Hydrodynamic Dataset",
+            "parameters": {
+              "dataset": "synthetic_exponential_oscillators",
+              "source": "synthetic"
+            },
+            "position": [
+              255.0,
+              0.0
+            ]
+          },
+          {
+            "id": "seakeeping",
+            "type": "seakeeping",
+            "label": "Cummins Seakeeping",
+            "parameters": {
+              "dt_s": 0.02,
+              "cutoff_s": 12.0
+            },
+            "position": [
+              510.0,
+              0.0
+            ]
+          },
+          {
+            "id": "vessel",
+            "type": "vessel",
+            "label": "Vessel 6DOF",
+            "parameters": {
+              "mass_diagonal": "1, 1, 1",
+              "inertia_diagonal": "20, 20, 20",
+              "CG": "0, 0, 0",
+              "heading": 0.0,
+              "speed": 0.0,
+              "model": "Mathematical oscillators \u2014 NOT a hull"
+            },
+            "position": [
+              765.0,
+              0.0
+            ]
+          },
+          {
+            "id": "mount",
+            "type": "mount",
+            "label": "Antenna Mount",
+            "parameters": {
+              "position": "0, 0, -5",
+              "orientation": "identity"
+            },
+            "position": [
+              1020.0,
+              0.0
+            ]
+          },
+          {
+            "id": "wind",
+            "type": "wind",
+            "label": "Steady Wind",
+            "parameters": {
+              "speed": 6.0,
+              "direction": 0.7853981633974483
+            },
+            "position": [
+              0.0,
+              175.0
+            ]
+          },
+          {
+            "id": "az_motor",
+            "type": "az_motor",
+            "label": "AZ Motor",
+            "parameters": {
+              "R": 2.0,
+              "L": 0.04,
+              "Kt": 0.2,
+              "Ke": 0.2,
+              "J": 0.002,
+              "B": 0.002,
+              "gear_ratio": 10.0,
+              "voltage_limit": 24.0
+            },
+            "position": [
+              255.0,
+              175.0
+            ]
+          },
+          {
+            "id": "antenna",
+            "type": "antenna",
+            "label": "Antenna Assembly",
+            "parameters": {
+              "coupling": "one-way moving base"
+            },
+            "position": [
+              510.0,
+              175.0
+            ]
+          },
+          {
+            "id": "el_motor",
+            "type": "el_motor",
+            "label": "EL Motor",
+            "parameters": {
+              "R": 2.0,
+              "L": 0.04,
+              "Kt": 0.2,
+              "Ke": 0.2,
+              "J": 0.002,
+              "B": 0.002,
+              "gear_ratio": 10.0,
+              "voltage_limit": 24.0
+            },
+            "position": [
+              765.0,
+              175.0
+            ]
+          },
+          {
+            "id": "dish",
+            "type": "dish",
+            "label": "Dish / Payload",
+            "parameters": {
+              "geometry": "v0.2 rigid-body fixture"
+            },
+            "position": [
+              1020.0,
+              175.0
+            ]
+          },
+          {
+            "id": "satellite",
+            "type": "satellite",
+            "label": "GEO Satellite",
+            "parameters": {
+              "longitude_deg": 42.0,
+              "orbit": "GEO",
+              "radius": 42164000.0
+            },
+            "position": [
+              0.0,
+              350.0
+            ]
+          },
+          {
+            "id": "pid",
+            "type": "pid",
+            "label": "AZ / EL PID",
+            "parameters": {
+              "Kp": 60.0,
+              "Ki": 12.0,
+              "Kd": 12.0,
+              "sample_time": 0.01,
+              "voltage_limit": 24.0
+            },
+            "position": [
+              255.0,
+              350.0
+            ]
+          },
+          {
+            "id": "imu",
+            "type": "imu",
+            "label": "IMU",
+            "parameters": {
+              "sample_time": 0.01
+            },
+            "position": [
+              510.0,
+              350.0
+            ]
+          },
+          {
+            "id": "encoder",
+            "type": "encoder",
+            "label": "Encoder",
+            "parameters": {
+              "sample_time": 0.01
+            },
+            "position": [
+              765.0,
+              350.0
+            ]
+          },
+          {
+            "id": "current_sensor",
+            "type": "current_sensor",
+            "label": "Current Sensor",
+            "parameters": {
+              "sample_time": 0.01
+            },
+            "position": [
+              1020.0,
+              350.0
+            ]
+          },
+          {
+            "id": "drive",
+            "type": "drive",
+            "label": "Drive Limits",
+            "parameters": {
+              "voltage": 24.0,
+              "current": 3.0,
+              "speed": 30.0
+            },
+            "position": [
+              0.0,
+              525.0
+            ]
+          },
+          {
+            "id": "gearbox",
+            "type": "gearbox",
+            "label": "Lossless Gearbox",
+            "parameters": {
+              "ratio": 10.0,
+              "efficiency": 1.0
+            },
+            "position": [
+              255.0,
+              525.0
+            ]
+          },
+          {
+            "id": "az_axis",
+            "type": "az_axis",
+            "label": "Azimuth Axis",
+            "parameters": {
+              "geometry": "v0.2 rigid-body fixture"
+            },
+            "position": [
+              510.0,
+              525.0
+            ]
+          },
+          {
+            "id": "el_axis",
+            "type": "el_axis",
+            "label": "Elevation Axis",
+            "parameters": {
+              "geometry": "v0.2 rigid-body fixture"
+            },
+            "position": [
+              765.0,
+              525.0
+            ]
+          },
+          {
+            "id": "logger",
+            "type": "logger",
+            "label": "Data Logger",
+            "parameters": {
+              "resolution": 0.002
+            },
+            "position": [
+              1020.0,
+              525.0
+            ]
+          },
+          {
+            "id": "scope",
+            "type": "scope",
+            "label": "Engineering Scope",
+            "parameters": {},
+            "position": [
+              0.0,
+              700.0
+            ]
+          }
+        ],
+        "connections": [
+          {
+            "source": "ocean",
+            "source_port": "wave",
+            "target": "seakeeping",
+            "target_port": "wave"
+          },
+          {
+            "source": "hydro",
+            "source_port": "coefficients",
+            "target": "seakeeping",
+            "target_port": "coefficients"
+          },
+          {
+            "source": "seakeeping",
+            "source_port": "motion",
+            "target": "vessel",
+            "target_port": "motion"
+          },
+          {
+            "source": "vessel",
+            "source_port": "pose",
+            "target": "mount",
+            "target_port": "pose"
+          },
+          {
+            "source": "mount",
+            "source_port": "base",
+            "target": "antenna",
+            "target_port": "base"
+          },
+          {
+            "source": "az_motor",
+            "source_port": "drive",
+            "target": "antenna",
+            "target_port": "az_drive"
+          },
+          {
+            "source": "el_motor",
+            "source_port": "drive",
+            "target": "antenna",
+            "target_port": "el_drive"
+          },
+          {
+            "source": "wind",
+            "source_port": "wind",
+            "target": "antenna",
+            "target_port": "wind"
+          },
+          {
+            "source": "antenna",
+            "source_port": "joints",
+            "target": "az_axis",
+            "target_port": "joints"
+          },
+          {
+            "source": "antenna",
+            "source_port": "joints",
+            "target": "el_axis",
+            "target_port": "joints"
+          },
+          {
+            "source": "antenna",
+            "source_port": "joints",
+            "target": "dish",
+            "target_port": "joints"
+          },
+          {
+            "source": "antenna",
+            "source_port": "joints",
+            "target": "gearbox",
+            "target_port": "joints"
+          },
+          {
+            "source": "antenna",
+            "source_port": "joints",
+            "target": "imu",
+            "target_port": "joints"
+          },
+          {
+            "source": "antenna",
+            "source_port": "joints",
+            "target": "encoder",
+            "target_port": "joints"
+          },
+          {
+            "source": "antenna",
+            "source_port": "joints",
+            "target": "current_sensor",
+            "target_port": "joints"
+          },
+          {
+            "source": "imu",
+            "source_port": "measurement",
+            "target": "pid",
+            "target_port": "imu"
+          },
+          {
+            "source": "encoder",
+            "source_port": "measurement",
+            "target": "pid",
+            "target_port": "encoder"
+          },
+          {
+            "source": "satellite",
+            "source_port": "target",
+            "target": "pid",
+            "target_port": "target"
+          },
+          {
+            "source": "pid",
+            "source_port": "command",
+            "target": "az_motor",
+            "target_port": "command"
+          },
+          {
+            "source": "pid",
+            "source_port": "command",
+            "target": "el_motor",
+            "target_port": "command"
+          },
+          {
+            "source": "pid",
+            "source_port": "command",
+            "target": "drive",
+            "target_port": "command"
+          },
+          {
+            "source": "antenna",
+            "source_port": "joints",
+            "target": "logger",
+            "target_port": "joints"
+          },
+          {
+            "source": "logger",
+            "source_port": "record",
+            "target": "scope",
+            "target_port": "record"
+          }
+        ]
+      },
+      "duration_s": 20.0,
+      "dt_s": 0.002,
+      "scenario": "hydrodynamic_demo",
+      "plot_layout": [],
+      "display": {
+        "camera": "Perspective",
+        "overlays": true
+      },
+      "experiment_references": [],
+      "experiment_overrides": {},
+      "engineering": null,
+      "asset_composition": null
+    },
+    "component_references": [],
+    "installations": [],
+    "overrides": {}
+  },
+  "scenarios": [
+    {
+      "schema_version": 1,
+      "id": "dd3b9465-2694-4181-8978-1cfb721af737",
+      "name": "Hs 0.5 m, Tp 5.5 s",
+      "hs_m": 0.5,
+      "tp_s": 5.5,
+      "gamma": 3.3,
+      "heading_rad": 0.0,
+      "wind_speed_m_s": 6.0,
+      "wind_heading_rad": 0.7853981633974483,
+      "satellite_longitude_deg": 50.0,
+      "duration_s": 20.0,
+      "initial_conditions": "fixture_acquired_alignment"
+    }
+  ],
+  "sweeps": [
+    {
+      "schema_version": 1,
+      "path": "pid.Kp",
+      "mode": "LIST",
+      "values": [
+        60.0,
+        120.0
+      ],
+      "start": null,
+      "stop": null,
+      "count": 3
+    }
+  ],
+  "seed_policy": {
+    "schema_version": 1,
+    "mode": "REPLICATES",
+    "base": 2026,
+    "count": 4,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "common_random_numbers": true
+  },
+  "solver": "Cummins-Newmark .02 / RK4 .002",
+  "output_channels": [],
+  "output_policy": "FULL_RAW",
+  "metrics": [
+    {
+      "schema_version": 1,
+      "id": "vessel_roll_rad__rms",
+      "channel": "vessel_roll_rad",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad"
+    },
+    {
+      "schema_version": 1,
+      "id": "vessel_roll_rad__abs_peak",
+      "channel": "vessel_roll_rad",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad"
+    },
+    {
+      "schema_version": 1,
+      "id": "vessel_pitch_rad__rms",
+      "channel": "vessel_pitch_rad",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad"
+    },
+    {
+      "schema_version": 1,
+      "id": "vessel_pitch_rad__abs_peak",
+      "channel": "vessel_pitch_rad",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad"
+    },
+    {
+      "schema_version": 1,
+      "id": "vessel_yaw_rad__rms",
+      "channel": "vessel_yaw_rad",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad"
+    },
+    {
+      "schema_version": 1,
+      "id": "vessel_yaw_rad__abs_peak",
+      "channel": "vessel_yaw_rad",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad"
+    },
+    {
+      "schema_version": 1,
+      "id": "vessel_heave_m__rms",
+      "channel": "vessel_heave_m",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "m"
+    },
+    {
+      "schema_version": 1,
+      "id": "vessel_heave_m__abs_peak",
+      "channel": "vessel_heave_m",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "m"
+    },
+    {
+      "schema_version": 1,
+      "id": "controller_az_error_rad__rms",
+      "channel": "controller_az_error_rad",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad"
+    },
+    {
+      "schema_version": 1,
+      "id": "controller_az_error_rad__abs_peak",
+      "channel": "controller_az_error_rad",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad"
+    },
+    {
+      "schema_version": 1,
+      "id": "controller_el_error_rad__rms",
+      "channel": "controller_el_error_rad",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad"
+    },
+    {
+      "schema_version": 1,
+      "id": "controller_el_error_rad__abs_peak",
+      "channel": "controller_el_error_rad",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad"
+    },
+    {
+      "schema_version": 1,
+      "id": "pointing_error_deg__rms",
+      "channel": "pointing_error_deg",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "deg"
+    },
+    {
+      "schema_version": 1,
+      "id": "pointing_error_deg__abs_peak",
+      "channel": "pointing_error_deg",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "deg"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_motor_current_A__rms",
+      "channel": "az_motor_current_A",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "A"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_motor_current_A__abs_peak",
+      "channel": "az_motor_current_A",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "A"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_motor_torque_Nm__rms",
+      "channel": "az_motor_torque_Nm",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "N m"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_motor_torque_Nm__abs_peak",
+      "channel": "az_motor_torque_Nm",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "N m"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_motor_speed_rad_s__rms",
+      "channel": "az_motor_speed_rad_s",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad/s"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_motor_speed_rad_s__abs_peak",
+      "channel": "az_motor_speed_rad_s",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad/s"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_motor_voltage_V__rms",
+      "channel": "az_motor_voltage_V",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "V"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_motor_voltage_V__abs_peak",
+      "channel": "az_motor_voltage_V",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "V"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_motor_current_A__rms",
+      "channel": "el_motor_current_A",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "A"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_motor_current_A__abs_peak",
+      "channel": "el_motor_current_A",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "A"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_motor_torque_Nm__rms",
+      "channel": "el_motor_torque_Nm",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "N m"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_motor_torque_Nm__abs_peak",
+      "channel": "el_motor_torque_Nm",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "N m"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_motor_speed_rad_s__rms",
+      "channel": "el_motor_speed_rad_s",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad/s"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_motor_speed_rad_s__abs_peak",
+      "channel": "el_motor_speed_rad_s",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "rad/s"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_motor_voltage_V__rms",
+      "channel": "el_motor_voltage_V",
+      "operation": "rms",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "V"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_motor_voltage_V__abs_peak",
+      "channel": "el_motor_voltage_V",
+      "operation": "abs_peak",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "V"
+    },
+    {
+      "schema_version": 1,
+      "id": "pointing_error_deg__mean",
+      "channel": "pointing_error_deg",
+      "operation": "mean",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "deg"
+    },
+    {
+      "schema_version": 1,
+      "id": "pointing_error_deg__percentile",
+      "channel": "pointing_error_deg",
+      "operation": "percentile",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "deg"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_current_limit_duration",
+      "channel": "az_current_limit_active",
+      "operation": "above",
+      "threshold": 0.5,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "s"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_speed_limit_duration",
+      "channel": "az_speed_limit_active",
+      "operation": "above",
+      "threshold": 0.5,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "s"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_torque_limit_duration",
+      "channel": "az_torque_limit_active",
+      "operation": "above",
+      "threshold": 0.5,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "s"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_voltage_limit_duration",
+      "channel": "az_motor_voltage_V",
+      "operation": "above",
+      "threshold": 24.0,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": true,
+      "inclusive": true,
+      "unit": "s"
+    },
+    {
+      "schema_version": 1,
+      "id": "az_electrical_energy",
+      "channel": "az_motor_voltage_V",
+      "operation": "energy",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": "az_motor_current_A",
+      "absolute": false,
+      "inclusive": false,
+      "unit": "J"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_current_limit_duration",
+      "channel": "el_current_limit_active",
+      "operation": "above",
+      "threshold": 0.5,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "s"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_speed_limit_duration",
+      "channel": "el_speed_limit_active",
+      "operation": "above",
+      "threshold": 0.5,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "s"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_torque_limit_duration",
+      "channel": "el_torque_limit_active",
+      "operation": "above",
+      "threshold": 0.5,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": false,
+      "inclusive": false,
+      "unit": "s"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_voltage_limit_duration",
+      "channel": "el_motor_voltage_V",
+      "operation": "above",
+      "threshold": 24.0,
+      "percentile": 95.0,
+      "second_channel": null,
+      "absolute": true,
+      "inclusive": true,
+      "unit": "s"
+    },
+    {
+      "schema_version": 1,
+      "id": "el_electrical_energy",
+      "channel": "el_motor_voltage_V",
+      "operation": "energy",
+      "threshold": null,
+      "percentile": 95.0,
+      "second_channel": "el_motor_current_A",
+      "absolute": false,
+      "inclusive": false,
+      "unit": "J"
+    }
+  ],
+  "analysis_window": {
+    "schema_version": 1,
+    "start_s": 2.0,
+    "end_s": 20.0
+  },
+  "tags": [],
+  "notes": "",
+  "created_utc": "2026-12-16T12:36:55.876719+00:00",
+  "modified_utc": "2026-12-16T12:36:55.876719+00:00",
+  "software_version": "0.5.0",
+  "revision_of": null,
+  "safety_threshold": 100
+}

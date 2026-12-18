@@ -1,0 +1,149 @@
+"""Presentation audio. Not measured acoustics and not a scientific channel.
+
+Mappings are PRESENTATION_AUDIO_MAPPING / AUDIO_PRESENTATION_ONLY.
+Preferences live in Project.display, which scientific_project() removes.
+"""
+from __future__ import annotations
+import math
+import struct
+import wave
+from pathlib import Path
+
+CATEGORIES = ('MASTER', 'ENVIRONMENT', 'VESSEL', 'MACHINERY', 'ANTENNA', 'ALERTS', 'UI', 'MECHANICAL', 'NOTIFICATION')
+DISPLAY_KEY = 'audio_presentation'
+CLASSIFICATION = 'AUDIO_PRESENTATION_ONLY'
+MAPPING = 'PRESENTATION_AUDIO_MAPPING'
+
+
+def default_settings():
+    return dict(MASTER=0.70, ENVIRONMENT=0.60, VESSEL=0.40, MACHINERY=0.40,
+                ANTENNA=0.30, ALERTS=0.70, UI=0.20, MECHANICAL=0.70, NOTIFICATION=0.60, mute=False)
+
+
+def _clamp(value):
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    if not math.isfinite(number):
+        return None
+    return min(1.0, max(0.0, number))
+
+
+def settings_from_display(display):
+    saved = dict(default_settings())
+    raw = display.get(DISPLAY_KEY) if isinstance(display, dict) else None
+    if isinstance(raw, dict):
+        for key in CATEGORIES:
+            number = _clamp(raw.get(key))
+            if number is not None:
+                saved[key] = number
+        if isinstance(raw.get('mute'), bool):
+            saved['mute'] = raw['mute']
+    return saved
+
+
+def store_settings(project, settings):
+    cleaned = settings_from_display({DISPLAY_KEY: settings})
+    project.display[DISPLAY_KEY] = cleaned
+    return cleaned
+
+
+def level(settings, category):
+    """Master and category gain. Mute forces silence. Missing category is 0, not a fake measurement."""
+    if settings.get('mute'):
+        return 0.0
+    master = _clamp(settings.get('MASTER'))
+    gain = _clamp(settings.get(category))
+    if master is None or gain is None:
+        return 0.0
+    return master * gain
+
+
+def environment_intensity(hs_m):
+    """Wave ambience proxy from significant wave height. Not a calibrated spectrum."""
+    if hs_m is None:
+        return 0.0
+    try:
+        hs = float(hs_m)
+    except (TypeError, ValueError):
+        return 0.0
+    if not math.isfinite(hs) or hs < 0:
+        return 0.0
+    return min(1.0, hs / 4.0)
+
+
+def vessel_intensity(speed_m_s):
+    """Machinery/propulsion ambience from speed. RPM is NOT_MODELED, so it is not invented."""
+    if speed_m_s is None:
+        return 0.0
+    try:
+        speed = abs(float(speed_m_s))
+    except (TypeError, ValueError):
+        return 0.0
+    if not math.isfinite(speed):
+        return 0.0
+    return min(1.0, speed / 8.0)
+
+
+def antenna_motion(azimuth_rate_rad_s, elevation_rate_rad_s, deadband_rad_s=0.01):
+    """Servo presence from actual plant rates. Desired LOS is not an input."""
+    try:
+        az = abs(float(azimuth_rate_rad_s))
+        el = abs(float(elevation_rate_rad_s))
+    except (TypeError, ValueError):
+        return 0.0
+    if not math.isfinite(az) or not math.isfinite(el):
+        return 0.0
+    rate = max(az, el)
+    if rate < float(deadband_rad_s):
+        return 0.0
+    return min(1.0, rate / 0.4)
+
+
+def alert_edge(previous_visible, visible, now_s, last_alert_s, cooldown_s=5.0):
+    """One alert when authoritative visibility becomes false. No repeat inside the cooldown."""
+    if visible is not False or previous_visible is not True:
+        return False, last_alert_s
+    try:
+        now = float(now_s)
+        last = float(last_alert_s) if last_alert_s is not None else None
+    except (TypeError, ValueError):
+        return False, last_alert_s
+    if last is not None and now - last < float(cooldown_s):
+        return False, last
+    return True, now
+
+
+def write_tone(path: Path, seconds=1.0, rate=22050, frequency=180.0, noise=0.0):
+    """Project-original loop. No downloaded recording."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    count = int(seconds * rate)
+    frames = bytearray()
+    for i in range(count):
+        tone = math.sin(2 * math.pi * frequency * i / rate)
+        hash_noise = ((i * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff * 2 - 1
+        sample = max(-1.0, min(1.0, (1 - noise) * tone * 0.2 + noise * hash_noise * 0.15))
+        frames += struct.pack('<h', int(sample * 32767))
+    with wave.open(str(path), 'w') as handle:
+        handle.setnchannels(1)
+        handle.setsampwidth(2)
+        handle.setframerate(rate)
+        handle.writeframes(frames)
+    return path
+
+
+def ensure_library(folder: Path):
+    folder = Path(folder)
+    write_tone(folder / 'environment.wav', frequency=90, noise=0.85)
+    write_tone(folder / 'vessel.wav', frequency=70, noise=0.35)
+    write_tone(folder / 'antenna.wav', frequency=240, noise=0.05)
+    write_tone(folder / 'alert.wav', seconds=0.25, frequency=880, noise=0.0)
+    write_tone(folder / 'ui.wav', seconds=0.08, frequency=660, noise=0.0)
+    note = folder / 'PROVENANCE.txt'
+    note.write_text(
+        'Project-original synthesized tones generated by audio_presentation.write_tone.\n'
+        'Classification: AUDIO_PRESENTATION_ONLY. No recorded or OEM material.\n',
+        encoding='utf-8')
+    return folder

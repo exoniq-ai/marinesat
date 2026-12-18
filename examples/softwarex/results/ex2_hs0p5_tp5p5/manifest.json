@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "experiment_id": "dc5d63eb-a3f2-4e4c-9b5c-17be25f9208a",
+  "definition_hash": "e4af497082b515281e0002d1dd3b63cc8db974042268708e5079eec04e31638a",
+  "definition_file": "experiment.json",
+  "runs_directory": "runs",
+  "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING"
+}

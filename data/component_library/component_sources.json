@@ -1,0 +1,772 @@
+{
+  "schema_version": 1,
+  "policy": "Reference evidence only. No CAD redistributed. Null part number means ordering variant not acquired.",
+  "components": [
+    {
+      "component_id": "manufacturer.maxon.148866",
+      "manufacturer": "maxon",
+      "family": "RE",
+      "model": "RE 40",
+      "part_number": "148866",
+      "component_type": "MOTOR",
+      "display_name": "maxon RE 40 · 148866",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "nominal_voltage": {
+          "value": 12,
+          "unit": "V",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "nominal_speed": {
+          "value": 6380,
+          "unit": "rpm",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "continuous_torque": {
+          "value": 94.9,
+          "unit": "mNm",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "maxon official product documentation",
+        "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+        "retrieved_date": "2026-09-28",
+        "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+      },
+      "missing_information": [
+        "Complete executable parameter mapping not acquired",
+        "Drive limits and damping not established",
+        "Mechanical installation not reviewed"
+      ]
+    },
+    {
+      "component_id": "manufacturer.maxon.148867",
+      "manufacturer": "maxon",
+      "family": "RE",
+      "model": "RE 40",
+      "part_number": "148867",
+      "component_type": "MOTOR",
+      "display_name": "maxon RE 40 · 148867",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "nominal_voltage": {
+          "value": 24,
+          "unit": "V",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "nominal_speed": {
+          "value": 6940,
+          "unit": "rpm",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "continuous_torque": {
+          "value": 177,
+          "unit": "mNm",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "maxon official product documentation",
+        "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+        "retrieved_date": "2026-09-28",
+        "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+      },
+      "missing_information": [
+        "Complete executable parameter mapping not acquired",
+        "Drive limits and damping not established",
+        "Mechanical installation not reviewed"
+      ]
+    },
+    {
+      "component_id": "manufacturer.maxon.148877",
+      "manufacturer": "maxon",
+      "family": "RE",
+      "model": "RE 40",
+      "part_number": "148877",
+      "component_type": "MOTOR",
+      "display_name": "maxon RE 40 · 148877",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "nominal_voltage": {
+          "value": 48,
+          "unit": "V",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "nominal_speed": {
+          "value": 7000,
+          "unit": "rpm",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "continuous_torque": {
+          "value": 187,
+          "unit": "mNm",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "maxon official product documentation",
+        "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+        "retrieved_date": "2026-09-28",
+        "notes": "2025 catalog p163; selected winding columns only. No inferred Ke or damping."
+      },
+      "missing_information": [
+        "Complete executable parameter mapping not acquired",
+        "Drive limits and damping not established",
+        "Mechanical installation not reviewed"
+      ]
+    },
+    {
+      "component_id": "manufacturer.maxon.203113",
+      "manufacturer": "maxon",
+      "family": "GP",
+      "model": "GP 42 C",
+      "part_number": "203113",
+      "component_type": "GEARBOX",
+      "display_name": "maxon GP 42 C · 203113",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "ratio": {
+          "value": 3.5,
+          "unit": "1",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "March 2025 p439; absolute reduction (49/4 for 203115), average no-load backlash; not executable."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "backlash": {
+          "value": 0.6,
+          "unit": "deg",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "March 2025 p439; absolute reduction (49/4 for 203115), average no-load backlash; not executable."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "maxon official product documentation",
+        "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+        "retrieved_date": "2026-09-28",
+        "notes": "March 2025 p439; absolute reduction (49/4 for 203115), average no-load backlash; not executable."
+      },
+      "missing_information": [
+        "Loss and backlash model NOT_IMPLEMENTED",
+        "Mount/CAD rights not reviewed"
+      ]
+    },
+    {
+      "component_id": "manufacturer.maxon.203115",
+      "manufacturer": "maxon",
+      "family": "GP",
+      "model": "GP 42 C",
+      "part_number": "203115",
+      "component_type": "GEARBOX",
+      "display_name": "maxon GP 42 C · 203115",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "ratio": {
+          "value": 12.25,
+          "unit": "1",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "March 2025 p439; absolute reduction (49/4 for 203115), average no-load backlash; not executable."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "backlash": {
+          "value": 0.8,
+          "unit": "deg",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "March 2025 p439; absolute reduction (49/4 for 203115), average no-load backlash; not executable."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "maxon official product documentation",
+        "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+        "retrieved_date": "2026-09-28",
+        "notes": "March 2025 p439; absolute reduction (49/4 for 203115), average no-load backlash; not executable."
+      },
+      "missing_information": [
+        "Loss and backlash model NOT_IMPLEMENTED",
+        "Mount/CAD rights not reviewed"
+      ]
+    },
+    {
+      "component_id": "manufacturer.maxon.203119",
+      "manufacturer": "maxon",
+      "family": "GP",
+      "model": "GP 42 C",
+      "part_number": "203119",
+      "component_type": "GEARBOX",
+      "display_name": "maxon GP 42 C · 203119",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "ratio": {
+          "value": 26,
+          "unit": "1",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "March 2025 p439; absolute reduction (49/4 for 203115), average no-load backlash; not executable."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "backlash": {
+          "value": 0.8,
+          "unit": "deg",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "maxon official product documentation",
+            "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "March 2025 p439; absolute reduction (49/4 for 203115), average no-load backlash; not executable."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "maxon official product documentation",
+        "source_url_or_reference": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+        "retrieved_date": "2026-09-28",
+        "notes": "March 2025 p439; absolute reduction (49/4 for 203115), average no-load backlash; not executable."
+      },
+      "missing_information": [
+        "Loss and backlash model NOT_IMPLEMENTED",
+        "Mount/CAD rights not reviewed"
+      ]
+    },
+    {
+      "component_id": "manufacturer.lem.hass-50-s",
+      "manufacturer": "LEM",
+      "family": "HASS",
+      "model": "HASS 50-S",
+      "part_number": "HASS 50-S",
+      "component_type": "CURRENT SENSOR",
+      "display_name": "LEM HASS 50-S · HASS 50-S",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "nominal_current": {
+          "value": 50,
+          "unit": "A",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "LEM official product documentation",
+            "source_url_or_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "Nominal RMS current; measuring_range is symmetric ± magnitude. Not mapped to solver range/noise."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "measuring_range": {
+          "value": 150,
+          "unit": "A",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "LEM official product documentation",
+            "source_url_or_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "Nominal RMS current; measuring_range is symmetric ± magnitude. Not mapped to solver range/noise."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "LEM official product documentation",
+        "source_url_or_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+        "retrieved_date": "2026-09-28",
+        "notes": "Nominal RMS current; measuring_range is symmetric ± magnitude. Not mapped to solver range/noise."
+      },
+      "missing_information": [
+        "Noise std and sample model not established",
+        "Installation and CAD redistribution not reviewed"
+      ]
+    },
+    {
+      "component_id": "manufacturer.lem.hass-100-s",
+      "manufacturer": "LEM",
+      "family": "HASS",
+      "model": "HASS 100-S",
+      "part_number": "HASS 100-S",
+      "component_type": "CURRENT SENSOR",
+      "display_name": "LEM HASS 100-S · HASS 100-S",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "nominal_current": {
+          "value": 100,
+          "unit": "A",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "LEM official product documentation",
+            "source_url_or_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "Nominal RMS current; measuring_range is symmetric ± magnitude. Not mapped to solver range/noise."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "measuring_range": {
+          "value": 300,
+          "unit": "A",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "LEM official product documentation",
+            "source_url_or_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "Nominal RMS current; measuring_range is symmetric ± magnitude. Not mapped to solver range/noise."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "LEM official product documentation",
+        "source_url_or_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+        "retrieved_date": "2026-09-28",
+        "notes": "Nominal RMS current; measuring_range is symmetric ± magnitude. Not mapped to solver range/noise."
+      },
+      "missing_information": [
+        "Noise std and sample model not established",
+        "Installation and CAD redistribution not reviewed"
+      ]
+    },
+    {
+      "component_id": "manufacturer.lem.hass-200-s",
+      "manufacturer": "LEM",
+      "family": "HASS",
+      "model": "HASS 200-S",
+      "part_number": "HASS 200-S",
+      "component_type": "CURRENT SENSOR",
+      "display_name": "LEM HASS 200-S · HASS 200-S",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "nominal_current": {
+          "value": 200,
+          "unit": "A",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "LEM official product documentation",
+            "source_url_or_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "Nominal RMS current; measuring_range is symmetric ± magnitude. Not mapped to solver range/noise."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "measuring_range": {
+          "value": 600,
+          "unit": "A",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "LEM official product documentation",
+            "source_url_or_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+            "retrieved_date": "2026-09-28",
+            "notes": "Nominal RMS current; measuring_range is symmetric ± magnitude. Not mapped to solver range/noise."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "LEM official product documentation",
+        "source_url_or_reference": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+        "retrieved_date": "2026-09-28",
+        "notes": "Nominal RMS current; measuring_range is symmetric ± magnitude. Not mapped to solver range/noise."
+      },
+      "missing_information": [
+        "Noise std and sample model not established",
+        "Installation and CAD redistribution not reviewed"
+      ]
+    },
+    {
+      "component_id": "manufacturer.adi.adis16470",
+      "manufacturer": "Analog Devices",
+      "family": "ADIS",
+      "model": "ADIS16470",
+      "part_number": "ADIS16470AMLZ",
+      "component_type": "IMU",
+      "display_name": "Analog Devices ADIS16470 · ADIS16470AMLZ",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "gyro_range": {
+          "value": 2000,
+          "unit": "deg/s",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "Analog Devices official product documentation",
+            "source_url_or_reference": "https://www.analog.com/en/products/adis16470.html",
+            "retrieved_date": "2026-09-28",
+            "notes": "Rev C linked by product page; range fields are symmetric ± magnitudes. 3D model link exists, not bundled."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "gyro_noise_density": {
+          "value": 0.008,
+          "unit": "deg/s/sqrt(Hz)",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "Analog Devices official product documentation",
+            "source_url_or_reference": "https://www.analog.com/en/products/adis16470.html",
+            "retrieved_date": "2026-09-28",
+            "notes": "Rev C linked by product page; range fields are symmetric ± magnitudes. 3D model link exists, not bundled."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "gyro_bias_stability": {
+          "value": 8,
+          "unit": "deg/h",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "Analog Devices official product documentation",
+            "source_url_or_reference": "https://www.analog.com/en/products/adis16470.html",
+            "retrieved_date": "2026-09-28",
+            "notes": "Rev C linked by product page; range fields are symmetric ± magnitudes. 3D model link exists, not bundled."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        },
+        "accelerometer_range": {
+          "value": 40,
+          "unit": "g",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "Analog Devices official product documentation",
+            "source_url_or_reference": "https://www.analog.com/en/products/adis16470.html",
+            "retrieved_date": "2026-09-28",
+            "notes": "Rev C linked by product page; range fields are symmetric ± magnitudes. 3D model link exists, not bundled."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.analog.com/en/products/adis16470.html",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "Analog Devices official product documentation",
+        "source_url_or_reference": "https://www.analog.com/en/products/adis16470.html",
+        "retrieved_date": "2026-09-28",
+        "notes": "Rev C linked by product page; range fields are symmetric ± magnitudes. 3D model link exists, not bundled."
+      },
+      "missing_information": [
+        "Noise-density to discrete-sample model not implemented",
+        "Bias stability model not implemented",
+        "CAD redistribution not verified"
+      ]
+    },
+    {
+      "component_id": "manufacturer.vectornav.vn-100",
+      "manufacturer": "VectorNav",
+      "family": "VN",
+      "model": "VN-100",
+      "part_number": null,
+      "component_type": "IMU",
+      "display_name": "VectorNav VN-100",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {},
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.vectornav.com/resources/product-information/product-briefs",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "VectorNav official product documentation",
+        "source_url_or_reference": "https://www.vectornav.com/resources/product-information/product-briefs",
+        "retrieved_date": "2026-09-28",
+        "notes": "Family-level record only; listed official product brief. No variant specification inferred."
+      },
+      "missing_information": [
+        "Exact ordering SKU unknown",
+        "Variant-specific numerical specifications not acquired",
+        "Discrete sensor adapter not implemented",
+        "CAD availability and rights unknown"
+      ]
+    },
+    {
+      "component_id": "manufacturer.vectornav.vn-200",
+      "manufacturer": "VectorNav",
+      "family": "VN",
+      "model": "VN-200",
+      "part_number": null,
+      "component_type": "IMU",
+      "display_name": "VectorNav VN-200",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {},
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.vectornav.com/resources/product-information/product-briefs",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "VectorNav official product documentation",
+        "source_url_or_reference": "https://www.vectornav.com/resources/product-information/product-briefs",
+        "retrieved_date": "2026-09-28",
+        "notes": "Family-level record only; listed official product brief. No variant specification inferred."
+      },
+      "missing_information": [
+        "Exact ordering SKU unknown",
+        "Variant-specific numerical specifications not acquired",
+        "Discrete sensor adapter not implemented",
+        "CAD availability and rights unknown"
+      ]
+    },
+    {
+      "component_id": "manufacturer.vectornav.vn-300",
+      "manufacturer": "VectorNav",
+      "family": "VN",
+      "model": "VN-300",
+      "part_number": null,
+      "component_type": "IMU",
+      "display_name": "VectorNav VN-300",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {},
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.vectornav.com/resources/product-information/product-briefs",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "VectorNav official product documentation",
+        "source_url_or_reference": "https://www.vectornav.com/resources/product-information/product-briefs",
+        "retrieved_date": "2026-09-28",
+        "notes": "Family-level record only; listed official product brief. No variant specification inferred."
+      },
+      "missing_information": [
+        "Exact ordering SKU unknown",
+        "Variant-specific numerical specifications not acquired",
+        "Discrete sensor adapter not implemented",
+        "CAD availability and rights unknown"
+      ]
+    },
+    {
+      "component_id": "manufacturer.renishaw.resolute",
+      "manufacturer": "Renishaw",
+      "family": "RESOLUTE",
+      "model": "RESOLUTE",
+      "part_number": null,
+      "component_type": "ENCODER",
+      "display_name": "Renishaw RESOLUTE",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {
+        "technology": {
+          "value": "absolute optical",
+          "unit": "text",
+          "evidence": {
+            "source_classification": "MANUFACTURER_DATASHEET",
+            "source_name": "Renishaw official product documentation",
+            "source_url_or_reference": "https://www.renishaw.com/en/--37823",
+            "retrieved_date": "2026-09-28",
+            "notes": "Family-level record; no linear resolution transferred into rotary counts."
+          },
+          "availability": "KNOWN",
+          "physics_effect": "REFERENCE_ONLY"
+        }
+      },
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.renishaw.com/en/--37823",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "Renishaw official product documentation",
+        "source_url_or_reference": "https://www.renishaw.com/en/--37823",
+        "retrieved_date": "2026-09-28",
+        "notes": "Family-level record; no linear resolution transferred into rotary counts."
+      },
+      "missing_information": [
+        "Exact readhead/scale ordering code unknown",
+        "Rotary resolution/interface selection unknown",
+        "Executable adapter not reviewed"
+      ]
+    },
+    {
+      "component_id": "manufacturer.renishaw.tonic",
+      "manufacturer": "Renishaw",
+      "family": "TONiC",
+      "model": "TONiC",
+      "part_number": null,
+      "component_type": "ENCODER",
+      "display_name": "Renishaw TONiC",
+      "collection": "MANUFACTURER COMPONENTS",
+      "description": "Source-backed reference record; no executable OEM adapter or bundled CAD.",
+      "parameters": {},
+      "physics_model_status": "NOT_IMPLEMENTED",
+      "visual_status": "NO_SPECIFIC_VISUAL",
+      "datasheet_reference": "https://www.renishaw.com/media/pdf/en/3600cf80a50043788c1d89e256f9de0f.pdf",
+      "cad_rights": "EXTERNAL_REFERENCE_ONLY",
+      "provenance": {
+        "source_classification": "MANUFACTURER_DATASHEET",
+        "source_name": "Renishaw official product documentation",
+        "source_url_or_reference": "https://www.renishaw.com/media/pdf/en/3600cf80a50043788c1d89e256f9de0f.pdf",
+        "retrieved_date": "2026-09-28",
+        "notes": "Official encoder guide identifies TONiC with RESM/REXM scale families; no SKU inferred."
+      },
+      "missing_information": [
+        "Exact ordering code unknown",
+        "Variant resolution and electrical interface not acquired",
+        "Executable adapter not reviewed"
+      ]
+    }
+  ]
+}

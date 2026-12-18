@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "asset_id": "visual.vessel.generic-research-unreal-v1",
+  "version": "1.0.0",
+  "kind": "VesselVisualAsset",
+  "name": "GENERIC_RESEARCH_VESSEL_UNREAL_VISUAL_V1",
+  "provenance": {
+    "schema_version": 1,
+    "classification": "VISUAL_ONLY",
+    "source": "MarineSat project-original hull_mesh_v3 procedural fallback",
+    "source_url_or_doi": null,
+    "retrieved_utc": "2026-09-17T00:00:00+00:00",
+    "license": "Project-original",
+    "units": "Unreal centimetres",
+    "coordinate_convention": "Unreal Z-up",
+    "scale": "1",
+    "processing_history": [
+      "Legacy procedural / hull_mesh_v3 Unreal fallback. Not deleted."
+    ],
+    "validation_evidence": []
+  },
+  "dependencies": [],
+  "payloads": [],
+  "capabilities": {
+    "visual_only": "true",
+    "quality": "LOW",
+    "geometry_matched": "false",
+    "unreal_identity": "GENERIC_RESEARCH_VESSEL_UNREAL_VISUAL_V1"
+  },
+  "requires": {},
+  "component_definition_ids": [],
+  "execution_status": "DESCRIPTOR_ONLY"
+}

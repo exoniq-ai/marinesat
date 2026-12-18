@@ -1,0 +1,19 @@
+{
+  "asset_id": "mss.exwaveforcerao",
+  "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/mssExamples/exWaveForceRAO.m",
+  "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "retrieved_utc": "2026-09-14T12:46:27.306352+00:00",
+  "license": "MIT (repository LICENSE retained)",
+  "original_filename": "exWaveForceRAO.m",
+  "path": "mssExamples/exWaveForceRAO.m",
+  "byte_size": 12375,
+  "sha256": "cd0ae41b7d9ff3a4e891dfd82e0a93c2a79e6a23123b4cfeb04ad38f0d142fd7",
+  "format": "m",
+  "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "processing_history": [
+    "Downloaded source bytes without conversion"
+  ],
+  "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+}

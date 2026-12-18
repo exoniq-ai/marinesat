@@ -1,0 +1,19 @@
+{
+  "asset_id": "mss.readme",
+  "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/README.md",
+  "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "retrieved_utc": "2026-09-14T11:15:43.522724+00:00",
+  "license": "MIT (repository LICENSE retained)",
+  "original_filename": "README.md",
+  "path": "README.md",
+  "byte_size": 4383,
+  "sha256": "13e3e3eaec71984afc2df2e3f2595a8d9bd385a10611e8d3c77ed970cc58888b",
+  "format": "md",
+  "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "processing_history": [
+    "Downloaded source bytes without conversion"
+  ],
+  "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+}

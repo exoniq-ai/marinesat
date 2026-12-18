@@ -1,0 +1,139 @@
+{
+  "source": "MSS",
+  "revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "payloads": [
+    {
+      "asset_id": "mss.license",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/LICENSE",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-14T12:46:25.656449+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "LICENSE",
+      "path": "LICENSE",
+      "byte_size": 1071,
+      "sha256": "922bb433450a9e39368009c29db7b07857520b8e3aad20797f5dc082df6dcce1",
+      "format": "text",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    },
+    {
+      "asset_id": "mss.abctransform",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/HYDRO/utils/ABCtransform.m",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-14T12:46:25.971703+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "ABCtransform.m",
+      "path": "HYDRO/utils/ABCtransform.m",
+      "byte_size": 2802,
+      "sha256": "981be5d3d18564a75cc579dfce4f8af10db19b76f0d669c6fd49b5eb3d8c1b7f",
+      "format": "m",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    },
+    {
+      "asset_id": "mss.vessel2ss",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/HYDRO/vessel2ss.m",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-14T12:46:26.304716+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "vessel2ss.m",
+      "path": "HYDRO/vessel2ss.m",
+      "byte_size": 7535,
+      "sha256": "ad113845c769b46492a541158be62520a245d9251362e80424833ec6d895957b",
+      "format": "m",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    },
+    {
+      "asset_id": "mss.waveforcerao",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/LIBRARY/environment/waveForceRAO.m",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-14T12:46:26.632074+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "waveForceRAO.m",
+      "path": "LIBRARY/environment/waveForceRAO.m",
+      "byte_size": 6248,
+      "sha256": "f038474ecef8e71d6c159bc104608eaf6fd139a0fa556457832653905718c24e",
+      "format": "m",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    },
+    {
+      "asset_id": "mss.wavemotionrao",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/LIBRARY/environment/waveMotionRAO.m",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-14T12:46:26.980449+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "waveMotionRAO.m",
+      "path": "LIBRARY/environment/waveMotionRAO.m",
+      "byte_size": 7425,
+      "sha256": "477917f4abed3de293580c56e59d7f7a980ac64b483bc1761d3ee05c48dc5e07",
+      "format": "m",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    },
+    {
+      "asset_id": "mss.exwaveforcerao",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/mssExamples/exWaveForceRAO.m",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-14T12:46:27.306352+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "exWaveForceRAO.m",
+      "path": "mssExamples/exWaveForceRAO.m",
+      "byte_size": 12375,
+      "sha256": "cd0ae41b7d9ff3a4e891dfd82e0a93c2a79e6a23123b4cfeb04ad38f0d142fd7",
+      "format": "m",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    },
+    {
+      "asset_id": "mss.wave-init",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/SIMULINK/init/Wave_init.m",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-14T12:46:27.626845+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "Wave_init.m",
+      "path": "SIMULINK/init/Wave_init.m",
+      "byte_size": 15893,
+      "sha256": "57ae5d4c4583a8d0056531f1b43000b3449926cf4e1761f75124f5d4c8ddc080",
+      "format": "m",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    }
+  ]
+}

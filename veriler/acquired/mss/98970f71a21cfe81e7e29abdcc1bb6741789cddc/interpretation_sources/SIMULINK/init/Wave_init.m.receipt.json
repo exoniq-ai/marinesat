@@ -1,0 +1,19 @@
+{
+  "asset_id": "mss.wave-init",
+  "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/SIMULINK/init/Wave_init.m",
+  "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "retrieved_utc": "2026-09-14T12:46:27.626845+00:00",
+  "license": "MIT (repository LICENSE retained)",
+  "original_filename": "Wave_init.m",
+  "path": "SIMULINK/init/Wave_init.m",
+  "byte_size": 15893,
+  "sha256": "57ae5d4c4583a8d0056531f1b43000b3449926cf4e1761f75124f5d4c8ddc080",
+  "format": "m",
+  "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "processing_history": [
+    "Downloaded source bytes without conversion"
+  ],
+  "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+}

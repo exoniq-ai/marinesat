@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "identity": {
+    "schema_version": 1,
+    "asset_id": "antenna.intellian-v100nx-ku",
+    "version": "1.0.0",
+    "kind": "AntennaDefinition"
+  },
+  "provenance": {
+    "schema_version": 1,
+    "classification": "MANUFACTURER_DATA",
+    "source": "Intellian v100NX Ku variant public specifications",
+    "source_url_or_doi": "https://intelliantech.com/en/products/nx-maritime-vsat/v100nx",
+    "retrieved_utc": null,
+    "license": "Factual specification transcription only; no source media redistribution",
+    "units": "SI: m and Hz",
+    "coordinate_convention": null,
+    "scale": null,
+    "processing_history": [
+      "Retrieved 2026-09-14; exact time not recorded",
+      "Ku column only: reflector cm to m; TX/RX GHz to Hz; no Ka variant mixing",
+      "Unpublished drive, inertia, pointing accuracy, polarization and axis limits remain null"
+    ],
+    "validation_evidence": []
+  },
+  "dynamics": null,
+  "rf": null,
+  "visual": null,
+  "reflector_diameter_m": 1.05,
+  "tx": {
+    "schema_version": 1,
+    "minimum_hz": 13750000000.0,
+    "maximum_hz": 14500000000.0
+  },
+  "rx": {
+    "schema_version": 1,
+    "minimum_hz": 10700000000.0,
+    "maximum_hz": 12750000000.0
+  },
+  "polarizations": null,
+  "elevation_min_rad": null,
+  "elevation_max_rad": null,
+  "maximum_tracking_rate_rad_s": null,
+  "pointing_accuracy_rad": null
+}

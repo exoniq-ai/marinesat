@@ -1,0 +1,161 @@
+{
+  "classification": "REPRESENTATIVE PRESENTATION AUDIO \u00b7 PROCEDURALLY GENERATED \u00b7 NOT MEASURED ACOUSTICS",
+  "provenance": "Project-original. Generated deterministically by marine_sat_sim.application.audio_synthesis (generator v1, numpy/scipy, fixed seeds). No recordings, downloads, third-party samples or OEM material. Owned by the project; no external licence obligations.",
+  "sample_rate": 48000,
+  "channels": 1,
+  "bits": 16,
+  "files": {
+    "fastener_tool_run": {
+      "file": "fastener_tool_run.wav",
+      "category": "MECHANICAL",
+      "loop": true,
+      "description": "driver run-out/run-in, free speed",
+      "seconds": 1.0,
+      "sha256": "2c056310dc00868890507b4cc824828a1d6abfa251219b83510f289bdc69295c"
+    },
+    "fastener_tool_torque": {
+      "file": "fastener_tool_torque.wav",
+      "category": "MECHANICAL",
+      "loop": true,
+      "description": "driver under load (breakaway / tightening)",
+      "seconds": 1.0,
+      "sha256": "a364ac847a54667ece53b312dfb73ec435c4f28763c8ec4cd5fa05ee26fa3297"
+    },
+    "fastener_click": {
+      "file": "fastener_click.wav",
+      "category": "MECHANICAL",
+      "loop": false,
+      "description": "final clutch click when a fastener seats",
+      "seconds": 0.16,
+      "sha256": "fa52c44fcd3bfbc62e6f857f03f1dc5f029684dfe5db91918b7ec7ffb9fa3f27"
+    },
+    "fastener_release": {
+      "file": "fastener_release.wav",
+      "category": "MECHANICAL",
+      "loop": false,
+      "description": "fastener breakaway release",
+      "seconds": 0.28,
+      "sha256": "624d21bcfb6351670ffe3aa497a532dbfc7ed6e14a95e9e33b8be0bdc3d78bab"
+    },
+    "fastener_insert": {
+      "file": "fastener_insert.wav",
+      "category": "MECHANICAL",
+      "loop": false,
+      "description": "thread engagement on insertion",
+      "seconds": 0.36,
+      "sha256": "857a4ba732a1c2d10359776ff0991e2aa9984a074d3d22e05235cb277672a3e7"
+    },
+    "connector_unlock": {
+      "file": "connector_unlock.wav",
+      "category": "MECHANICAL",
+      "loop": false,
+      "description": "bayonet coupling nut unlock detents",
+      "seconds": 0.24,
+      "sha256": "fba65fd0778ab78727d2df135c79f2c0e676d4cc0f1c6da443192e4e6fb1d0f3"
+    },
+    "connector_disconnect": {
+      "file": "connector_disconnect.wav",
+      "category": "MECHANICAL",
+      "loop": false,
+      "description": "plug withdrawal",
+      "seconds": 0.3,
+      "sha256": "289d10f320c446dc117e7067e32ee0bb6b6b910611d807e92b29b518d0b179ef"
+    },
+    "connector_reconnect": {
+      "file": "connector_reconnect.wav",
+      "category": "MECHANICAL",
+      "loop": false,
+      "description": "plug insertion and latch",
+      "seconds": 0.38,
+      "sha256": "3d79927e53c7890df19770ca0f4c8eb07eb5aebeccf1e5661182d3e1479e56ef"
+    },
+    "component_slide": {
+      "file": "component_slide.wav",
+      "category": "MECHANICAL",
+      "loop": true,
+      "description": "soft handling while a component moves",
+      "seconds": 2.0,
+      "sha256": "47d6bae94835388db7d07a4f4c59f541ec0ca248a7b00f57aaabfab4e28bc946"
+    },
+    "component_seat": {
+      "file": "component_seat.wav",
+      "category": "MECHANICAL",
+      "loop": false,
+      "description": "component seating on its mount interface",
+      "seconds": 0.7,
+      "sha256": "2cd618cfed818107c287ecb44ce6df2f62898677c369ec562b75c0f8586ede2f"
+    },
+    "servo_az_low": {
+      "file": "servo_az_low.wav",
+      "category": "MECHANICAL",
+      "loop": true,
+      "description": "AZ axis drive, low speed",
+      "seconds": 2.0,
+      "sha256": "1c8fd7b54b8d0024af451214110a9e210991b62b67337372a2f039f98dbcb1bf"
+    },
+    "servo_az_high": {
+      "file": "servo_az_high.wav",
+      "category": "MECHANICAL",
+      "loop": true,
+      "description": "AZ axis drive, high speed",
+      "seconds": 2.0,
+      "sha256": "635ff5a5ddd703379de6d6adfc6ee056109913fd73b6c6ef7eb93d93b5e5fa00"
+    },
+    "servo_el_low": {
+      "file": "servo_el_low.wav",
+      "category": "MECHANICAL",
+      "loop": true,
+      "description": "EL axis drive, low speed",
+      "seconds": 2.0,
+      "sha256": "6723cfe4694e2517eea41a2869f4bbec5444fbd139509e84d383f4a613ee2369"
+    },
+    "servo_el_high": {
+      "file": "servo_el_high.wav",
+      "category": "MECHANICAL",
+      "loop": true,
+      "description": "EL axis drive, high speed",
+      "seconds": 2.0,
+      "sha256": "99a19cb2a34d2c4deb7f52f0cbb4b30cd9182feda2b63dbcc0e62217b24fc953"
+    },
+    "ambience_water": {
+      "file": "ambience_water.wav",
+      "category": "ENVIRONMENT",
+      "loop": true,
+      "description": "representative water/hull ambience",
+      "seconds": 8.0,
+      "sha256": "6641a3d98def4d18eef517595b71386d3f705839364fb8c3529f3f7918b9c5cd"
+    },
+    "ambience_wind": {
+      "file": "ambience_wind.wav",
+      "category": "ENVIRONMENT",
+      "loop": true,
+      "description": "representative wind/sea ambience",
+      "seconds": 10.0,
+      "sha256": "e0619ee53e9af24cca2f8386568e3e97c0bc23251a5db7dd8dbc200281f7cc29"
+    },
+    "ambience_machinery": {
+      "file": "ambience_machinery.wav",
+      "category": "ENVIRONMENT",
+      "loop": true,
+      "description": "representative distant machinery hum",
+      "seconds": 4.0,
+      "sha256": "f8803c941f4713d3f73b6b583046c8401bd9541ee870fa959648bd2d7a32fe2b"
+    },
+    "lock_confirm": {
+      "file": "lock_confirm.wav",
+      "category": "NOTIFICATION",
+      "loop": false,
+      "description": "GEOMETRIC POINTING LOCK entered",
+      "seconds": 0.75,
+      "sha256": "a40ef9ff49c0bf82829c2effc946e54f83981f430067ca314901950414592dce"
+    },
+    "lock_lost": {
+      "file": "lock_lost.wav",
+      "category": "NOTIFICATION",
+      "loop": false,
+      "description": "GEOMETRIC POINTING LOCK lost",
+      "seconds": 0.8,
+      "sha256": "cfa0722e55a091e65174039a474a6fa9b43ec17329667eed8c7b02000808102c"
+    }
+  }
+}

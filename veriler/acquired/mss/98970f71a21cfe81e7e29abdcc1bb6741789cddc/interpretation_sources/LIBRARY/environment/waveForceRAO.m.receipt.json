@@ -1,0 +1,19 @@
+{
+  "asset_id": "mss.waveforcerao",
+  "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/LIBRARY/environment/waveForceRAO.m",
+  "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "retrieved_utc": "2026-09-14T12:46:26.632074+00:00",
+  "license": "MIT (repository LICENSE retained)",
+  "original_filename": "waveForceRAO.m",
+  "path": "LIBRARY/environment/waveForceRAO.m",
+  "byte_size": 6248,
+  "sha256": "f038474ecef8e71d6c159bc104608eaf6fd139a0fa556457832653905718c24e",
+  "format": "m",
+  "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "processing_history": [
+    "Downloaded source bytes without conversion"
+  ],
+  "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+}

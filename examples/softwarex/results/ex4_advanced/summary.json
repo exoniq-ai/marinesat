@@ -1,0 +1,4261 @@
+{
+ "experiment_id": "d2511261-b730-4e4d-9ea7-5e5b591f1358",
+ "name": "SoftwareX example 4: estimator and controller comparison in ADVANCED mode, Hs 1.5 m, Tp 6.5 s",
+ "wall_clock_s": 1010.9339906999994,
+ "simulated_s": 400.0,
+ "analysis_window": {
+  "schema_version": 1,
+  "start_s": 2.0,
+  "end_s": 20.0
+ },
+ "provenance": {
+  "schema": "marinesat.provenance.v1",
+  "software": {
+   "package": "marine-sat-sim",
+   "version": "1.0.0",
+   "authority": "marine_sat_sim.__version__ (= pyproject.toml [project].version)"
+  },
+  "model_versions": {
+   "physics_model_version": "0.3.0",
+   "schemas": {
+    "run_manifest": "marinesat.run-manifest.v1",
+    "run_inputs": "marinesat.run-inputs.v1",
+    "advanced_spec": "marinesat.advanced-spec.v1",
+    "advanced_run": "marinesat.advanced-run.v1",
+    "effective_identity": "marinesat.effective-identity.v1",
+    "identity_comparison": "marinesat.identity-comparison.v2",
+    "engineering_identity": "marinesat.identity v2",
+    "advanced_numerics_contract": "advanced-numerics-v1"
+   }
+  },
+  "source": {
+   "sha256": "79f2dd9d0e05e42746c1ad591f9ed22f5b98608d78a7d0ed2c5f0ec2f13cf334",
+   "files": 263,
+   "status": "COMPUTED",
+   "method": "sha256 over sorted lines \"<POSIX path relative to src/marine_sat_sim>\\0<sha256 of the file bytes, CRLF/CR -> LF>\\n\" of every *.py and *.qml file of the package, __pycache__ excluded; tests, examples, data, assets and third-party code not hashed",
+   "root": "src/marine_sat_sim"
+  },
+  "runtime": {
+   "python": "3.12.14",
+   "numpy": "2.3.5"
+  },
+  "version_strings": [
+   {
+    "name": "package version",
+    "value": "1.0.0",
+    "where": "src/marine_sat_sim/__init__.py __version__ + pyproject.toml",
+    "kind": "SOFTWARE",
+    "locked": false,
+    "role": "AUTHORITY"
+   },
+   {
+    "name": "run metadata application_version",
+    "value": "0.4.0",
+    "where": "application/service.py run_metadata (metadata.json)",
+    "kind": "SOFTWARE",
+    "locked": true,
+    "role": "DISAGREES WITH THE AUTHORITY"
+   },
+   {
+    "name": "experiment software_version",
+    "value": "0.5.0",
+    "where": "experiments/models.py ExperimentDefinition / RunRecord",
+    "kind": "SOFTWARE",
+    "locked": true,
+    "role": "DISAGREES WITH THE AUTHORITY"
+   },
+   {
+    "name": "run metadata physics_model_version",
+    "value": "0.3.0",
+    "where": "application/service.py run_metadata (metadata.json)",
+    "kind": "MODEL",
+    "locked": true,
+    "role": "AGREES"
+   },
+   {
+    "name": "experiment model_version",
+    "value": "0.3.0",
+    "where": "experiments/models.py RunRecord",
+    "kind": "MODEL",
+    "locked": true,
+    "role": "AGREES"
+   }
+  ],
+  "version_note": "VERSION STRINGS INCONSISTENT: the software version is marine-sat-sim 1.0.0, authority marine_sat_sim.__version__ (= pyproject.toml [project].version); run metadata application_version 0.4.0 (application/service.py run_metadata (metadata.json), locked) \u00b7 experiment software_version 0.5.0 (experiments/models.py ExperimentDefinition / RunRecord, locked) label the same software with another number. Read this provenance block, not those fields.",
+  "note": "outside every identity hash (manifest_id, scientific fingerprint, ADVANCED fingerprint, effective identity)"
+ },
+ "blas_threads": {
+  "OPENBLAS_NUM_THREADS": "1",
+  "OMP_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1"
+ },
+ "jobs": 4,
+ "family": "LQI",
+ "seeds": [
+  2026,
+  2027,
+  2028,
+  2029
+ ],
+ "arms": [
+  {
+   "arm": "CF_PID",
+   "estimator": "CF",
+   "controller": "PID"
+  },
+  {
+   "arm": "EKF_PID",
+   "estimator": "EKF",
+   "controller": "PID"
+  },
+  {
+   "arm": "CF_LAW",
+   "estimator": "CF",
+   "controller": "LAW"
+  },
+  {
+   "arm": "EKF_LAW",
+   "estimator": "EKF",
+   "controller": "LAW"
+  },
+  {
+   "arm": "IDEAL_PID",
+   "estimator": "IDEAL",
+   "controller": "PID"
+  }
+ ],
+ "runs": [
+  {
+   "label": "CF_PID_seed2026",
+   "arm": "CF_PID",
+   "seed": 2026,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "5451aa207b93d0cee18976233b4f03139953986df22a4f8502ef974646fceb24",
+   "status": "COMPLETED",
+   "telemetry_sha256": "ddc4977323988b5f31394c7ddb73f596bcab00608487074068581ad4a6a0ed27",
+   "wall_s": 198.66035369999736,
+   "metrics": {
+    "pointing_error_deg__rms": 2.717276067927894,
+    "pointing_error_deg__abs_peak": 4.283369978533518,
+    "attitude_command_error_deg__rms": 2.7816126574684272,
+    "servo_az_error_deg__rms": 0.8956559699118758,
+    "servo_el_error_deg__rms": 0.7874240726443325,
+    "pointing_error_deg__rms_late": 2.8642545485525246,
+    "attitude_command_error_deg__rms_late": 2.8594743214176255,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "844ed273aca4bd59e413ef8832ae9b4e07b0e2c5dc58c993d18bc409726d683c",
+   "estimator_label": "HISTORICAL_CF (sensors/imu.py complementary filter, delegated)",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/CF_PID_seed2026",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "HISTORICAL_CF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "EKF_PID_seed2026",
+   "arm": "EKF_PID",
+   "seed": 2026,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "5451aa207b93d0cee18976233b4f03139953986df22a4f8502ef974646fceb24",
+   "status": "COMPLETED",
+   "telemetry_sha256": "f524b2156988e9d9c2166d958aec8c7980aac41f48586ba5a6ec2d4c281bbc97",
+   "wall_s": 196.1661552000005,
+   "metrics": {
+    "pointing_error_deg__rms": 0.7539678188279669,
+    "pointing_error_deg__abs_peak": 1.2279590900137989,
+    "attitude_command_error_deg__rms": 0.11349622103713057,
+    "servo_az_error_deg__rms": 0.24764460298217186,
+    "servo_el_error_deg__rms": 0.7450989920586958,
+    "pointing_error_deg__rms_late": 0.6873992693605381,
+    "attitude_command_error_deg__rms_late": 0.07443460289742279,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "5dbcb26cdb9b45b960ebd3960bac2619463cdc7a46504855f0fd77bb5039f54d",
+   "estimator_label": "REALISTIC_AIDED_EKF (error-state EKF: attitude, NED velocity, gyro bias; velocity 10 Hz, noise 0.05 m/s, bias 0 m/s + walk 0.002 m/s/sqrt(s), latency 50 ms, dropout 0.01; heading 10 Hz, noise 0.05 deg, bias 0.1 deg + walk 0.005 deg/sqrt(s), latency 50 ms, dropout 0.01; latency compensation NONE; seed 2026) \u2014 RESEARCH / SYNTHETIC AID \u2014 REALISTIC_AIDED_EKF: simulated GNSS velocity + heading measurement models (rate, white noise, constant + random-walk bias, latency, dropout), parameters ASSUMED unless set; no product claim; SOFTWARE-VERIFIED, NOT PHYSICALLY VALIDATED",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/EKF_PID_seed2026",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "REALISTIC_AIDED_EKF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "NONE",
+     "accel_aid_error_fraction": 0.1,
+     "init": "ACCELEROMETER",
+     "ideal_command_columns": true,
+     "realistic": {
+      "velocity": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.0,
+       "bias_rw": 0.002,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "heading": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.1,
+       "bias_rw": 0.005,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "seed": 2026,
+      "latency_compensation": "NONE",
+      "gyro_noise_std_rad_s": null,
+      "accel_noise_std_m_s2": null,
+      "gyro_bias_rw_rad_s_sqrt_s": 1e-05,
+      "initial_tilt_std_deg": 2.0,
+      "initial_yaw_std_deg": 1.0,
+      "initial_velocity_std_m_s": 0.2,
+      "initial_gyro_bias_std_rad_s": 0.000175
+     }
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "CF_LAW_seed2026",
+   "arm": "CF_LAW",
+   "seed": 2026,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "5451aa207b93d0cee18976233b4f03139953986df22a4f8502ef974646fceb24",
+   "status": "COMPLETED",
+   "telemetry_sha256": "b4d56c8c805590eb0b29346388147f840ed4bd165ccd8e314002770fd9f27f71",
+   "wall_s": 208.0169960000021,
+   "metrics": {
+    "pointing_error_deg__rms": 2.789454862649359,
+    "pointing_error_deg__abs_peak": 4.172665258988038,
+    "attitude_command_error_deg__rms": 2.7816126574684272,
+    "servo_az_error_deg__rms": 0.021343310712224242,
+    "servo_el_error_deg__rms": 0.022503886338920368,
+    "pointing_error_deg__rms_late": 2.868015486724256,
+    "attitude_command_error_deg__rms_late": 2.8594743214176255,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "be950851ee19f9b89c5572918c65f734aa2a456cae6313aac125f6e709515ee4",
+   "estimator_label": "HISTORICAL_CF (sensors/imu.py complementary filter, delegated)",
+   "controller_label": "AZ: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg); EL: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": {
+    "az": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7017719287284148,
+     "min_zeta": 0.5
+    },
+    "el": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7019292354977795,
+     "min_zeta": 0.5
+    }
+   },
+   "has_command_error_column": true,
+   "path": "runs/CF_LAW_seed2026",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "estimator": {
+     "kind": "HISTORICAL_CF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "EKF_LAW_seed2026",
+   "arm": "EKF_LAW",
+   "seed": 2026,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "5451aa207b93d0cee18976233b4f03139953986df22a4f8502ef974646fceb24",
+   "status": "COMPLETED",
+   "telemetry_sha256": "6633b0375354eff190c0b9cadf23b15c05fe069a720158ec8453e5f12ed0b915",
+   "wall_s": 206.21239960000094,
+   "metrics": {
+    "pointing_error_deg__rms": 0.11956965355582162,
+    "pointing_error_deg__abs_peak": 0.35274113689930864,
+    "attitude_command_error_deg__rms": 0.11349622103713057,
+    "servo_az_error_deg__rms": 0.018689464770435576,
+    "servo_el_error_deg__rms": 0.015951711583006935,
+    "pointing_error_deg__rms_late": 0.08156514452643487,
+    "attitude_command_error_deg__rms_late": 0.07443460289742279,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "3318b2cc5ad12651e74185a2a58919e78c592031ad001222835d6804949d42e3",
+   "estimator_label": "REALISTIC_AIDED_EKF (error-state EKF: attitude, NED velocity, gyro bias; velocity 10 Hz, noise 0.05 m/s, bias 0 m/s + walk 0.002 m/s/sqrt(s), latency 50 ms, dropout 0.01; heading 10 Hz, noise 0.05 deg, bias 0.1 deg + walk 0.005 deg/sqrt(s), latency 50 ms, dropout 0.01; latency compensation NONE; seed 2026) \u2014 RESEARCH / SYNTHETIC AID \u2014 REALISTIC_AIDED_EKF: simulated GNSS velocity + heading measurement models (rate, white noise, constant + random-walk bias, latency, dropout), parameters ASSUMED unless set; no product claim; SOFTWARE-VERIFIED, NOT PHYSICALLY VALIDATED",
+   "controller_label": "AZ: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg); EL: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": {
+    "az": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7017719287284148,
+     "min_zeta": 0.5
+    },
+    "el": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7019292354977795,
+     "min_zeta": 0.5
+    }
+   },
+   "has_command_error_column": true,
+   "path": "runs/EKF_LAW_seed2026",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "estimator": {
+     "kind": "REALISTIC_AIDED_EKF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "NONE",
+     "accel_aid_error_fraction": 0.1,
+     "init": "ACCELEROMETER",
+     "ideal_command_columns": true,
+     "realistic": {
+      "velocity": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.0,
+       "bias_rw": 0.002,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "heading": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.1,
+       "bias_rw": 0.005,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "seed": 2026,
+      "latency_compensation": "NONE",
+      "gyro_noise_std_rad_s": null,
+      "accel_noise_std_m_s2": null,
+      "gyro_bias_rw_rad_s_sqrt_s": 1e-05,
+      "initial_tilt_std_deg": 2.0,
+      "initial_yaw_std_deg": 1.0,
+      "initial_velocity_std_m_s": 0.2,
+      "initial_gyro_bias_std_rad_s": 0.000175
+     }
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "IDEAL_PID_seed2026",
+   "arm": "IDEAL_PID",
+   "seed": 2026,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "5451aa207b93d0cee18976233b4f03139953986df22a4f8502ef974646fceb24",
+   "status": "COMPLETED",
+   "telemetry_sha256": "21854c75c78830f378d6c63be89a92d138bdba060efa77af0b302e992c5429bc",
+   "wall_s": 190.21616210000138,
+   "metrics": {
+    "pointing_error_deg__rms": 0.7772998791803949,
+    "pointing_error_deg__abs_peak": 1.282188719948248,
+    "attitude_command_error_deg__rms": 0.0,
+    "servo_az_error_deg__rms": 0.2570507816435224,
+    "servo_el_error_deg__rms": 0.7459568542822201,
+    "pointing_error_deg__rms_late": 0.6930598749228952,
+    "attitude_command_error_deg__rms_late": 0.0,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "11fbd5009b2fd16f1bdf5e8b1e22636f0c48b53a0153599ee9b9a09b7d342fd1",
+   "estimator_label": "GROUND_TRUTH_DIAGNOSTIC \u2014 DIAGNOSTIC ONLY \u2014 NOT A SENSOR",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/IDEAL_PID_seed2026",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "GROUND_TRUTH_DIAGNOSTIC",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "CF_PID_seed2027",
+   "arm": "CF_PID",
+   "seed": 2027,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "6f002256d619f2d9c23baeea63383be278619e784f45f7abdfdd52fb0c631df0",
+   "status": "COMPLETED",
+   "telemetry_sha256": "0d4b266c682d6a1fd9c4c7cff37dbce83829879f5a8835f81dcd0a8f8d22c2b8",
+   "wall_s": 191.89795139999842,
+   "metrics": {
+    "pointing_error_deg__rms": 1.2972303246761088,
+    "pointing_error_deg__abs_peak": 2.514747801013986,
+    "attitude_command_error_deg__rms": 1.2808731871296049,
+    "servo_az_error_deg__rms": 0.4811153668350627,
+    "servo_el_error_deg__rms": 0.34238547441338785,
+    "pointing_error_deg__rms_late": 1.087584846930775,
+    "attitude_command_error_deg__rms_late": 1.101439692612152,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "a9f795d666a4b0000b768a07dbcc6a01d6eb49b3a54b1e895d05729efe1c0305",
+   "estimator_label": "HISTORICAL_CF (sensors/imu.py complementary filter, delegated)",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/CF_PID_seed2027",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "HISTORICAL_CF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "EKF_PID_seed2027",
+   "arm": "EKF_PID",
+   "seed": 2027,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "6f002256d619f2d9c23baeea63383be278619e784f45f7abdfdd52fb0c631df0",
+   "status": "COMPLETED",
+   "telemetry_sha256": "554019923a9fd462ef98d8fe4b7270469735fe143ddd81392b490eadc7382cf4",
+   "wall_s": 193.20003729999735,
+   "metrics": {
+    "pointing_error_deg__rms": 0.37054630007788003,
+    "pointing_error_deg__abs_peak": 0.9075696708583798,
+    "attitude_command_error_deg__rms": 0.11018881124967182,
+    "servo_az_error_deg__rms": 0.21696524717673718,
+    "servo_el_error_deg__rms": 0.33665624005856204,
+    "pointing_error_deg__rms_late": 0.2658130604921731,
+    "attitude_command_error_deg__rms_late": 0.08214599713426396,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "1f5a7518344e8b04c42a1a43bc69264588097db91ed7d2f62c9ffcb864d7f5f0",
+   "estimator_label": "REALISTIC_AIDED_EKF (error-state EKF: attitude, NED velocity, gyro bias; velocity 10 Hz, noise 0.05 m/s, bias 0 m/s + walk 0.002 m/s/sqrt(s), latency 50 ms, dropout 0.01; heading 10 Hz, noise 0.05 deg, bias 0.1 deg + walk 0.005 deg/sqrt(s), latency 50 ms, dropout 0.01; latency compensation NONE; seed 2027) \u2014 RESEARCH / SYNTHETIC AID \u2014 REALISTIC_AIDED_EKF: simulated GNSS velocity + heading measurement models (rate, white noise, constant + random-walk bias, latency, dropout), parameters ASSUMED unless set; no product claim; SOFTWARE-VERIFIED, NOT PHYSICALLY VALIDATED",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/EKF_PID_seed2027",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "REALISTIC_AIDED_EKF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "NONE",
+     "accel_aid_error_fraction": 0.1,
+     "init": "ACCELEROMETER",
+     "ideal_command_columns": true,
+     "realistic": {
+      "velocity": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.0,
+       "bias_rw": 0.002,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "heading": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.1,
+       "bias_rw": 0.005,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "seed": 2027,
+      "latency_compensation": "NONE",
+      "gyro_noise_std_rad_s": null,
+      "accel_noise_std_m_s2": null,
+      "gyro_bias_rw_rad_s_sqrt_s": 1e-05,
+      "initial_tilt_std_deg": 2.0,
+      "initial_yaw_std_deg": 1.0,
+      "initial_velocity_std_m_s": 0.2,
+      "initial_gyro_bias_std_rad_s": 0.000175
+     }
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "CF_LAW_seed2027",
+   "arm": "CF_LAW",
+   "seed": 2027,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "6f002256d619f2d9c23baeea63383be278619e784f45f7abdfdd52fb0c631df0",
+   "status": "COMPLETED",
+   "telemetry_sha256": "8f3bf32a267fd316755122cd87a10972b6b26c1d3451d5b6fb349df4a705e25f",
+   "wall_s": 200.9821617000016,
+   "metrics": {
+    "pointing_error_deg__rms": 1.2845918837710184,
+    "pointing_error_deg__abs_peak": 2.2903672704856666,
+    "attitude_command_error_deg__rms": 1.2808731871296049,
+    "servo_az_error_deg__rms": 0.01110825436866366,
+    "servo_el_error_deg__rms": 0.010459220880778969,
+    "pointing_error_deg__rms_late": 1.1050485664269618,
+    "attitude_command_error_deg__rms_late": 1.101439692612152,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "eb804c5a5f90d48a819d165814623e11e4036f9ac2ce923506d8b22df0fbd5bb",
+   "estimator_label": "HISTORICAL_CF (sensors/imu.py complementary filter, delegated)",
+   "controller_label": "AZ: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg); EL: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": {
+    "az": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7017719287284148,
+     "min_zeta": 0.5
+    },
+    "el": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7019292354977795,
+     "min_zeta": 0.5
+    }
+   },
+   "has_command_error_column": true,
+   "path": "runs/CF_LAW_seed2027",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "estimator": {
+     "kind": "HISTORICAL_CF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "EKF_LAW_seed2027",
+   "arm": "EKF_LAW",
+   "seed": 2027,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "6f002256d619f2d9c23baeea63383be278619e784f45f7abdfdd52fb0c631df0",
+   "status": "COMPLETED",
+   "telemetry_sha256": "e63a508e2ef4927711de470d248dea2b175f51192f25279d56c3dabd012a31fe",
+   "wall_s": 202.33617760000197,
+   "metrics": {
+    "pointing_error_deg__rms": 0.11159301763864655,
+    "pointing_error_deg__abs_peak": 0.20909757403693727,
+    "attitude_command_error_deg__rms": 0.11018881124967182,
+    "servo_az_error_deg__rms": 0.010355135948076228,
+    "servo_el_error_deg__rms": 0.009744490686408638,
+    "pointing_error_deg__rms_late": 0.08263196123427462,
+    "attitude_command_error_deg__rms_late": 0.08214599713426396,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "0c1a1339a672c7b8978b4a30749d709fb8a2f5983a84673d3de21f6cf773472a",
+   "estimator_label": "REALISTIC_AIDED_EKF (error-state EKF: attitude, NED velocity, gyro bias; velocity 10 Hz, noise 0.05 m/s, bias 0 m/s + walk 0.002 m/s/sqrt(s), latency 50 ms, dropout 0.01; heading 10 Hz, noise 0.05 deg, bias 0.1 deg + walk 0.005 deg/sqrt(s), latency 50 ms, dropout 0.01; latency compensation NONE; seed 2027) \u2014 RESEARCH / SYNTHETIC AID \u2014 REALISTIC_AIDED_EKF: simulated GNSS velocity + heading measurement models (rate, white noise, constant + random-walk bias, latency, dropout), parameters ASSUMED unless set; no product claim; SOFTWARE-VERIFIED, NOT PHYSICALLY VALIDATED",
+   "controller_label": "AZ: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg); EL: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": {
+    "az": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7017719287284148,
+     "min_zeta": 0.5
+    },
+    "el": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7019292354977795,
+     "min_zeta": 0.5
+    }
+   },
+   "has_command_error_column": true,
+   "path": "runs/EKF_LAW_seed2027",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "estimator": {
+     "kind": "REALISTIC_AIDED_EKF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "NONE",
+     "accel_aid_error_fraction": 0.1,
+     "init": "ACCELEROMETER",
+     "ideal_command_columns": true,
+     "realistic": {
+      "velocity": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.0,
+       "bias_rw": 0.002,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "heading": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.1,
+       "bias_rw": 0.005,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "seed": 2027,
+      "latency_compensation": "NONE",
+      "gyro_noise_std_rad_s": null,
+      "accel_noise_std_m_s2": null,
+      "gyro_bias_rw_rad_s_sqrt_s": 1e-05,
+      "initial_tilt_std_deg": 2.0,
+      "initial_yaw_std_deg": 1.0,
+      "initial_velocity_std_m_s": 0.2,
+      "initial_gyro_bias_std_rad_s": 0.000175
+     }
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "IDEAL_PID_seed2027",
+   "arm": "IDEAL_PID",
+   "seed": 2027,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "6f002256d619f2d9c23baeea63383be278619e784f45f7abdfdd52fb0c631df0",
+   "status": "COMPLETED",
+   "telemetry_sha256": "11dc11372f421216c1d13428cb00c2ef68ffd05c0ac1b3929ee6611a1cfcc87a",
+   "wall_s": 197.75135260000025,
+   "metrics": {
+    "pointing_error_deg__rms": 0.3721839820433894,
+    "pointing_error_deg__abs_peak": 0.7768015082529711,
+    "attitude_command_error_deg__rms": 0.0,
+    "servo_az_error_deg__rms": 0.2065610507331443,
+    "servo_el_error_deg__rms": 0.33772708280920966,
+    "pointing_error_deg__rms_late": 0.27218153806656253,
+    "attitude_command_error_deg__rms_late": 0.0,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "90309080f3db8c59adae451be85ad515c11277c760d295b8590bfc7016455333",
+   "estimator_label": "GROUND_TRUTH_DIAGNOSTIC \u2014 DIAGNOSTIC ONLY \u2014 NOT A SENSOR",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/IDEAL_PID_seed2027",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "GROUND_TRUTH_DIAGNOSTIC",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "CF_PID_seed2028",
+   "arm": "CF_PID",
+   "seed": 2028,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "bf902a23de2a1ece1c2166746600ec54f2eaecc2dd3f18aebe24b248896d1f30",
+   "status": "COMPLETED",
+   "telemetry_sha256": "db1b593a573c5c0a0a84f923aed904f262426cb2307f6ef5935a463b9fd18265",
+   "wall_s": 194.1784841000008,
+   "metrics": {
+    "pointing_error_deg__rms": 2.8133487152513244,
+    "pointing_error_deg__abs_peak": 5.231698484401017,
+    "attitude_command_error_deg__rms": 2.894765537597106,
+    "servo_az_error_deg__rms": 0.87885216251727,
+    "servo_el_error_deg__rms": 0.7914562614005608,
+    "pointing_error_deg__rms_late": 2.600466172222191,
+    "attitude_command_error_deg__rms_late": 2.7372130470235225,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "7817e2830fab96b1dc6b818679a94468467e8778ef5cd2dfa1a0812ac1439456",
+   "estimator_label": "HISTORICAL_CF (sensors/imu.py complementary filter, delegated)",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/CF_PID_seed2028",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "HISTORICAL_CF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "EKF_PID_seed2028",
+   "arm": "EKF_PID",
+   "seed": 2028,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "bf902a23de2a1ece1c2166746600ec54f2eaecc2dd3f18aebe24b248896d1f30",
+   "status": "COMPLETED",
+   "telemetry_sha256": "514dec5006c8a5dec2da11d220f453ae3016c8d6c33abb522ad47f3864ee22e8",
+   "wall_s": 195.37060669999846,
+   "metrics": {
+    "pointing_error_deg__rms": 0.7948554329012983,
+    "pointing_error_deg__abs_peak": 1.4208312600408894,
+    "attitude_command_error_deg__rms": 0.1151148815371227,
+    "servo_az_error_deg__rms": 0.25773877771105025,
+    "servo_el_error_deg__rms": 0.7696662616653025,
+    "pointing_error_deg__rms_late": 0.7693297799541384,
+    "attitude_command_error_deg__rms_late": 0.10753295890951975,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "47a76420406ce983198fcbbc194e44551943363c49f787db068435857a10f0e5",
+   "estimator_label": "REALISTIC_AIDED_EKF (error-state EKF: attitude, NED velocity, gyro bias; velocity 10 Hz, noise 0.05 m/s, bias 0 m/s + walk 0.002 m/s/sqrt(s), latency 50 ms, dropout 0.01; heading 10 Hz, noise 0.05 deg, bias 0.1 deg + walk 0.005 deg/sqrt(s), latency 50 ms, dropout 0.01; latency compensation NONE; seed 2028) \u2014 RESEARCH / SYNTHETIC AID \u2014 REALISTIC_AIDED_EKF: simulated GNSS velocity + heading measurement models (rate, white noise, constant + random-walk bias, latency, dropout), parameters ASSUMED unless set; no product claim; SOFTWARE-VERIFIED, NOT PHYSICALLY VALIDATED",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/EKF_PID_seed2028",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "REALISTIC_AIDED_EKF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "NONE",
+     "accel_aid_error_fraction": 0.1,
+     "init": "ACCELEROMETER",
+     "ideal_command_columns": true,
+     "realistic": {
+      "velocity": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.0,
+       "bias_rw": 0.002,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "heading": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.1,
+       "bias_rw": 0.005,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "seed": 2028,
+      "latency_compensation": "NONE",
+      "gyro_noise_std_rad_s": null,
+      "accel_noise_std_m_s2": null,
+      "gyro_bias_rw_rad_s_sqrt_s": 1e-05,
+      "initial_tilt_std_deg": 2.0,
+      "initial_yaw_std_deg": 1.0,
+      "initial_velocity_std_m_s": 0.2,
+      "initial_gyro_bias_std_rad_s": 0.000175
+     }
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "CF_LAW_seed2028",
+   "arm": "CF_LAW",
+   "seed": 2028,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "bf902a23de2a1ece1c2166746600ec54f2eaecc2dd3f18aebe24b248896d1f30",
+   "status": "COMPLETED",
+   "telemetry_sha256": "490218f952bff240764017a3ef4fdfe2870be5c20effc25586facb899382840c",
+   "wall_s": 203.27392699999837,
+   "metrics": {
+    "pointing_error_deg__rms": 2.902362685326426,
+    "pointing_error_deg__abs_peak": 5.541396034075826,
+    "attitude_command_error_deg__rms": 2.894765537597106,
+    "servo_az_error_deg__rms": 0.02055527709994072,
+    "servo_el_error_deg__rms": 0.021170959625670102,
+    "pointing_error_deg__rms_late": 2.7458629242471657,
+    "attitude_command_error_deg__rms_late": 2.7372130470235225,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "382a1218d0c2827112316b491ba0fd6549661a896963be97ffb1bc632dfbb4af",
+   "estimator_label": "HISTORICAL_CF (sensors/imu.py complementary filter, delegated)",
+   "controller_label": "AZ: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg); EL: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": {
+    "az": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7017719287284148,
+     "min_zeta": 0.5
+    },
+    "el": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7019292354977795,
+     "min_zeta": 0.5
+    }
+   },
+   "has_command_error_column": true,
+   "path": "runs/CF_LAW_seed2028",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "estimator": {
+     "kind": "HISTORICAL_CF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "EKF_LAW_seed2028",
+   "arm": "EKF_LAW",
+   "seed": 2028,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "bf902a23de2a1ece1c2166746600ec54f2eaecc2dd3f18aebe24b248896d1f30",
+   "status": "COMPLETED",
+   "telemetry_sha256": "5ee42d54945917301c82845d2fcad66d6a55a1cc149dda89fe953088ce05ce6b",
+   "wall_s": 199.0680687000022,
+   "metrics": {
+    "pointing_error_deg__rms": 0.12157608210152489,
+    "pointing_error_deg__abs_peak": 0.22469671910706593,
+    "attitude_command_error_deg__rms": 0.1151148815371227,
+    "servo_az_error_deg__rms": 0.018730237236023968,
+    "servo_el_error_deg__rms": 0.015854373703070922,
+    "pointing_error_deg__rms_late": 0.11342428077076758,
+    "attitude_command_error_deg__rms_late": 0.10753295890951975,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "1355350d98bb9717966a21a1ce8c0fa9fc639c00b81c47b0ad93e5732b3c0aa1",
+   "estimator_label": "REALISTIC_AIDED_EKF (error-state EKF: attitude, NED velocity, gyro bias; velocity 10 Hz, noise 0.05 m/s, bias 0 m/s + walk 0.002 m/s/sqrt(s), latency 50 ms, dropout 0.01; heading 10 Hz, noise 0.05 deg, bias 0.1 deg + walk 0.005 deg/sqrt(s), latency 50 ms, dropout 0.01; latency compensation NONE; seed 2028) \u2014 RESEARCH / SYNTHETIC AID \u2014 REALISTIC_AIDED_EKF: simulated GNSS velocity + heading measurement models (rate, white noise, constant + random-walk bias, latency, dropout), parameters ASSUMED unless set; no product claim; SOFTWARE-VERIFIED, NOT PHYSICALLY VALIDATED",
+   "controller_label": "AZ: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg); EL: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": {
+    "az": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7017719287284148,
+     "min_zeta": 0.5
+    },
+    "el": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7019292354977795,
+     "min_zeta": 0.5
+    }
+   },
+   "has_command_error_column": true,
+   "path": "runs/EKF_LAW_seed2028",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "estimator": {
+     "kind": "REALISTIC_AIDED_EKF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "NONE",
+     "accel_aid_error_fraction": 0.1,
+     "init": "ACCELEROMETER",
+     "ideal_command_columns": true,
+     "realistic": {
+      "velocity": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.0,
+       "bias_rw": 0.002,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "heading": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.1,
+       "bias_rw": 0.005,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "seed": 2028,
+      "latency_compensation": "NONE",
+      "gyro_noise_std_rad_s": null,
+      "accel_noise_std_m_s2": null,
+      "gyro_bias_rw_rad_s_sqrt_s": 1e-05,
+      "initial_tilt_std_deg": 2.0,
+      "initial_yaw_std_deg": 1.0,
+      "initial_velocity_std_m_s": 0.2,
+      "initial_gyro_bias_std_rad_s": 0.000175
+     }
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "IDEAL_PID_seed2028",
+   "arm": "IDEAL_PID",
+   "seed": 2028,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "bf902a23de2a1ece1c2166746600ec54f2eaecc2dd3f18aebe24b248896d1f30",
+   "status": "COMPLETED",
+   "telemetry_sha256": "5af62fb089bea21d8c69dc4ed6a147552caaa21d869d11d5ef0b5cae2a60aaf3",
+   "wall_s": 193.10317850000138,
+   "metrics": {
+    "pointing_error_deg__rms": 0.799942515631239,
+    "pointing_error_deg__abs_peak": 1.4705193993380208,
+    "attitude_command_error_deg__rms": 0.0,
+    "servo_az_error_deg__rms": 0.24630001608157442,
+    "servo_el_error_deg__rms": 0.7705211908346502,
+    "pointing_error_deg__rms_late": 0.7676104412217181,
+    "attitude_command_error_deg__rms_late": 0.0,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "bece1d93cbcb30d46598ac7293081381e26f40f82be0a154e1fd7826c57c99b0",
+   "estimator_label": "GROUND_TRUTH_DIAGNOSTIC \u2014 DIAGNOSTIC ONLY \u2014 NOT A SENSOR",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/IDEAL_PID_seed2028",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "GROUND_TRUTH_DIAGNOSTIC",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "CF_PID_seed2029",
+   "arm": "CF_PID",
+   "seed": 2029,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "e7a80a97a6b3b8344891371c3ae981425fb3781e7bb20039fd4c2b4ce80f2ada",
+   "status": "COMPLETED",
+   "telemetry_sha256": "63ab2ab84aa04aaf0641d03fa03ef291e1a14816d82419195de7e195238c6c63",
+   "wall_s": 193.9550409000003,
+   "metrics": {
+    "pointing_error_deg__rms": 3.2659655149862514,
+    "pointing_error_deg__abs_peak": 5.558613413806142,
+    "attitude_command_error_deg__rms": 3.34286014321695,
+    "servo_az_error_deg__rms": 1.1140761670205106,
+    "servo_el_error_deg__rms": 0.8749453867529413,
+    "pointing_error_deg__rms_late": 3.4762488163650156,
+    "attitude_command_error_deg__rms_late": 3.5105176208885416,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "340bfb8b86edfb6ae20832a4080f8f85fc565988f06cde75240bb61f1874ec96",
+   "estimator_label": "HISTORICAL_CF (sensors/imu.py complementary filter, delegated)",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/CF_PID_seed2029",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "HISTORICAL_CF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "EKF_PID_seed2029",
+   "arm": "EKF_PID",
+   "seed": 2029,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "e7a80a97a6b3b8344891371c3ae981425fb3781e7bb20039fd4c2b4ce80f2ada",
+   "status": "COMPLETED",
+   "telemetry_sha256": "a380d89b8f2afad3ec40e12b9c5df23ee564c9c0da6d084083a4d338f1937052",
+   "wall_s": 186.07252179999705,
+   "metrics": {
+    "pointing_error_deg__rms": 0.8704912628038475,
+    "pointing_error_deg__abs_peak": 1.5295839127410573,
+    "attitude_command_error_deg__rms": 0.11113813488237473,
+    "servo_az_error_deg__rms": 0.23036867402355476,
+    "servo_el_error_deg__rms": 0.8385038213940337,
+    "pointing_error_deg__rms_late": 0.8818890903851462,
+    "attitude_command_error_deg__rms_late": 0.11961051838412386,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "f706ae681c378fbaae0556a6726b1f736af4f821750798cc8158953bcc57cdd9",
+   "estimator_label": "REALISTIC_AIDED_EKF (error-state EKF: attitude, NED velocity, gyro bias; velocity 10 Hz, noise 0.05 m/s, bias 0 m/s + walk 0.002 m/s/sqrt(s), latency 50 ms, dropout 0.01; heading 10 Hz, noise 0.05 deg, bias 0.1 deg + walk 0.005 deg/sqrt(s), latency 50 ms, dropout 0.01; latency compensation NONE; seed 2029) \u2014 RESEARCH / SYNTHETIC AID \u2014 REALISTIC_AIDED_EKF: simulated GNSS velocity + heading measurement models (rate, white noise, constant + random-walk bias, latency, dropout), parameters ASSUMED unless set; no product claim; SOFTWARE-VERIFIED, NOT PHYSICALLY VALIDATED",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/EKF_PID_seed2029",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "REALISTIC_AIDED_EKF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "NONE",
+     "accel_aid_error_fraction": 0.1,
+     "init": "ACCELEROMETER",
+     "ideal_command_columns": true,
+     "realistic": {
+      "velocity": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.0,
+       "bias_rw": 0.002,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "heading": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.1,
+       "bias_rw": 0.005,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "seed": 2029,
+      "latency_compensation": "NONE",
+      "gyro_noise_std_rad_s": null,
+      "accel_noise_std_m_s2": null,
+      "gyro_bias_rw_rad_s_sqrt_s": 1e-05,
+      "initial_tilt_std_deg": 2.0,
+      "initial_yaw_std_deg": 1.0,
+      "initial_velocity_std_m_s": 0.2,
+      "initial_gyro_bias_std_rad_s": 0.000175
+     }
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "CF_LAW_seed2029",
+   "arm": "CF_LAW",
+   "seed": 2029,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "e7a80a97a6b3b8344891371c3ae981425fb3781e7bb20039fd4c2b4ce80f2ada",
+   "status": "COMPLETED",
+   "telemetry_sha256": "371e39f15e4536056349ad249d424a72eff6f4d5e4a5958ec33952c1f3b5b342",
+   "wall_s": 196.84593099999984,
+   "metrics": {
+    "pointing_error_deg__rms": 3.353011561768572,
+    "pointing_error_deg__abs_peak": 5.701729478627354,
+    "attitude_command_error_deg__rms": 3.34286014321695,
+    "servo_az_error_deg__rms": 0.0281855449253625,
+    "servo_el_error_deg__rms": 0.028925032516148835,
+    "pointing_error_deg__rms_late": 3.5217275217592303,
+    "attitude_command_error_deg__rms_late": 3.5105176208885416,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "973253eaa57f939e997e633139c8d4872a2232ee1b474a212dbca4ee10f722c3",
+   "estimator_label": "HISTORICAL_CF (sensors/imu.py complementary filter, delegated)",
+   "controller_label": "AZ: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg); EL: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": {
+    "az": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7017719287284148,
+     "min_zeta": 0.5
+    },
+    "el": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7019292354977795,
+     "min_zeta": 0.5
+    }
+   },
+   "has_command_error_column": true,
+   "path": "runs/CF_LAW_seed2029",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "estimator": {
+     "kind": "HISTORICAL_CF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "EKF_LAW_seed2029",
+   "arm": "EKF_LAW",
+   "seed": 2029,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "e7a80a97a6b3b8344891371c3ae981425fb3781e7bb20039fd4c2b4ce80f2ada",
+   "status": "COMPLETED",
+   "telemetry_sha256": "371f4391d0040b31eedf27b300d84b20930cf691cbef92f23588973cb7fee3b2",
+   "wall_s": 196.81713020000097,
+   "metrics": {
+    "pointing_error_deg__rms": 0.11946790029480851,
+    "pointing_error_deg__abs_peak": 0.2317699151816201,
+    "attitude_command_error_deg__rms": 0.11113813488237473,
+    "servo_az_error_deg__rms": 0.023270345709452276,
+    "servo_el_error_deg__rms": 0.018973487270729405,
+    "pointing_error_deg__rms_late": 0.1269379675224794,
+    "attitude_command_error_deg__rms_late": 0.11961051838412386,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "60fe9ac451d85dfcb39f7eae6745f7a93237570db5cc0a3623ee55495f2d1525",
+   "estimator_label": "REALISTIC_AIDED_EKF (error-state EKF: attitude, NED velocity, gyro bias; velocity 10 Hz, noise 0.05 m/s, bias 0 m/s + walk 0.002 m/s/sqrt(s), latency 50 ms, dropout 0.01; heading 10 Hz, noise 0.05 deg, bias 0.1 deg + walk 0.005 deg/sqrt(s), latency 50 ms, dropout 0.01; latency compensation NONE; seed 2029) \u2014 RESEARCH / SYNTHETIC AID \u2014 REALISTIC_AIDED_EKF: simulated GNSS velocity + heading measurement models (rate, white noise, constant + random-walk bias, latency, dropout), parameters ASSUMED unless set; no product claim; SOFTWARE-VERIFIED, NOT PHYSICALLY VALIDATED",
+   "controller_label": "AZ: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg); EL: LAB LQI (CONTROLLER LAB; unwrap OFF, stop-aware freeze signal False, ASSUMED keep-out band near travel stops 2 deg, ASSUMED hysteresis 1 deg)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": {
+    "az": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7017719287284148,
+     "min_zeta": 0.5
+    },
+    "el": {
+     "family": "LQI",
+     "status": "AVAILABLE",
+     "warning": null,
+     "closed_loop_least_zeta": 0.7019292354977795,
+     "min_zeta": 0.5
+    }
+   },
+   "has_command_error_column": true,
+   "path": "runs/EKF_LAW_seed2029",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": {
+      "kind": "LAB",
+      "gains": null,
+      "design": null,
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295,
+      "law": {
+       "family": "LQI",
+       "params": {},
+       "reference": {
+        "w_f_rad_s": null,
+        "zeta_f": 1.0,
+        "rate_filter_s": null
+       }
+      }
+     }
+    },
+    "estimator": {
+     "kind": "REALISTIC_AIDED_EKF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "NONE",
+     "accel_aid_error_fraction": 0.1,
+     "init": "ACCELEROMETER",
+     "ideal_command_columns": true,
+     "realistic": {
+      "velocity": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.0,
+       "bias_rw": 0.002,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "heading": {
+       "rate_hz": 10.0,
+       "noise_std": 0.05,
+       "bias_const": 0.1,
+       "bias_rw": 0.005,
+       "latency_s": 0.05,
+       "dropout": 0.01
+      },
+      "seed": 2029,
+      "latency_compensation": "NONE",
+      "gyro_noise_std_rad_s": null,
+      "accel_noise_std_m_s2": null,
+      "gyro_bias_rw_rad_s_sqrt_s": 1e-05,
+      "initial_tilt_std_deg": 2.0,
+      "initial_yaw_std_deg": 1.0,
+      "initial_velocity_std_m_s": 0.2,
+      "initial_gyro_bias_std_rad_s": 0.000175
+     }
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  },
+  {
+   "label": "IDEAL_PID_seed2029",
+   "arm": "IDEAL_PID",
+   "seed": 2029,
+   "overrides": {
+    "pid.Kp": 60.0
+   },
+   "hs_m": 1.5,
+   "tp_s": 6.5,
+   "duration_s": 20.0,
+   "configuration_hash": "396447373ce68609ecdeffa7b1dcb4e26d18f17a943807117e100aa653d5cd03",
+   "input_hash": "e7a80a97a6b3b8344891371c3ae981425fb3781e7bb20039fd4c2b4ce80f2ada",
+   "status": "COMPLETED",
+   "telemetry_sha256": "f9eddf77f4ac37abfe33dd3b7a14beb293eebb7b4ecae4b4a3ea807ccc175e48",
+   "wall_s": 189.58399690000078,
+   "metrics": {
+    "pointing_error_deg__rms": 0.8625343227304259,
+    "pointing_error_deg__abs_peak": 1.5077423284002491,
+    "attitude_command_error_deg__rms": 0.0,
+    "servo_az_error_deg__rms": 0.22943060819279734,
+    "servo_el_error_deg__rms": 0.8366696390932072,
+    "pointing_error_deg__rms_late": 0.8815429508864412,
+    "attitude_command_error_deg__rms_late": 0.0,
+    "az_limit_hit_fraction": 0.0,
+    "el_limit_hit_fraction": 0.0,
+    "az_voltage_saturated_fraction": 0.0,
+    "el_voltage_saturated_fraction": 0.0,
+    "az_speed_limit_fraction": 0.0,
+    "el_speed_limit_fraction": 0.0,
+    "az_current_limit_fraction": 0.0,
+    "el_current_limit_fraction": 0.0
+   },
+   "identity": "7cddf204e36537e466d8debd970defb5a26617b4f8967d8dd801c161e12237b3",
+   "estimator_label": "GROUND_TRUTH_DIAGNOSTIC \u2014 DIAGNOSTIC ONLY \u2014 NOT A SENSOR",
+   "controller_label": "HISTORICAL_PID (core PID, angular=False)",
+   "fidelity": {
+    "az": "HISTORICAL BINDING",
+    "el": "HISTORICAL BINDING"
+   },
+   "controller_design": null,
+   "has_command_error_column": true,
+   "path": "runs/IDEAL_PID_seed2029",
+   "advanced_spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "el": {
+     "motor": null,
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": null,
+      "thermal_window_s": null
+     },
+     "gear": null,
+     "encoder": null,
+     "controller": null
+    },
+    "estimator": {
+     "kind": "GROUND_TRUTH_DIAGNOSTIC",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   }
+  }
+ ],
+ "statistics": {
+  "CF_PID": {
+   "pointing_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 2.5234551557103946,
+    "std": 0.8517734033088767,
+    "min": 1.2972303246761088,
+    "max": 3.2659655149862514,
+    "median": 2.7653123915896094,
+    "p05": 1.5102371861638766,
+    "p95": 3.198072995026012,
+    "ci95_low": 1.1680935955607625,
+    "ci95_high": 3.878816715860027,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "pointing_error_deg__abs_peak": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 4.397107419438665,
+    "std": 1.3664860481305237,
+    "min": 2.514747801013986,
+    "max": 5.558613413806142,
+    "median": 4.757534231467267,
+    "p05": 2.780041127641916,
+    "p95": 5.509576174395373,
+    "ci95_low": 2.2227231818913054,
+    "ci95_high": 6.571491656986025,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "attitude_command_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 2.575027881353022,
+    "std": 0.896160735858379,
+    "min": 1.2808731871296049,
+    "max": 3.34286014321695,
+    "median": 2.8381890975327666,
+    "p05": 1.5059841076804283,
+    "p95": 3.275645952373973,
+    "ci95_low": 1.1490361699666087,
+    "ci95_high": 4.001019592739436,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "servo_az_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.8424249165711798,
+    "std": 0.2636281989773841,
+    "min": 0.4811153668350627,
+    "max": 1.1140761670205106,
+    "median": 0.8872540662145729,
+    "p05": 0.5407758861873938,
+    "p95": 1.0813131374542153,
+    "ci95_low": 0.42293362266909273,
+    "ci95_high": 1.2619162104732669,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "servo_el_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.6990527988028057,
+    "std": 0.24117605237898396,
+    "min": 0.34238547441338785,
+    "max": 0.8749453867529413,
+    "median": 0.7894401670224467,
+    "p05": 0.40914126414802954,
+    "p95": 0.8624220179500842,
+    "ci95_low": 0.3152878803946019,
+    "ci95_high": 1.0828177172110094,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "pointing_error_deg__rms_late": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 2.5071385960176267,
+    "std": 1.0149793603424369,
+    "min": 1.087584846930775,
+    "max": 3.4762488163650156,
+    "median": 2.732360360387358,
+    "p05": 1.3145170457244875,
+    "p95": 3.3844496761931415,
+    "ci95_low": 0.8920799383871221,
+    "ci95_high": 4.122197253648132,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "attitude_command_error_deg__rms_late": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 2.5521611704854603,
+    "std": 1.0249756846121154,
+    "min": 1.101439692612152,
+    "max": 3.5105176208885416,
+    "median": 2.798343684220574,
+    "p05": 1.3468056957738574,
+    "p95": 3.412861125967904,
+    "ci95_low": 0.9211961302357274,
+    "ci95_high": 4.183126210735193,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_limit_hit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_limit_hit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_voltage_saturated_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_voltage_saturated_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_speed_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_speed_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_current_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_current_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_PID_seed2026",
+     "CF_PID_seed2027",
+     "CF_PID_seed2028",
+     "CF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   }
+  },
+  "EKF_PID": {
+   "pointing_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.6974652036527482,
+    "std": 0.22322737954432445,
+    "min": 0.37054630007788003,
+    "max": 0.8704912628038475,
+    "median": 0.7744116258646326,
+    "p05": 0.4280595278903931,
+    "p95": 0.8591458883184651,
+    "ci95_low": 0.3422606290182486,
+    "ci95_high": 1.0526697782872478,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "pointing_error_deg__abs_peak": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 1.2714859834135313,
+    "std": 0.27279309972140003,
+    "min": 0.9075696708583798,
+    "max": 1.5295839127410573,
+    "median": 1.3243951750273442,
+    "p05": 0.9556280837316927,
+    "p95": 1.513271014836032,
+    "ci95_low": 0.8374112872559014,
+    "ci95_high": 1.705560679571161,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "attitude_command_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.11248451217657496,
+    "std": 0.0022379583221883957,
+    "min": 0.11018881124967182,
+    "max": 0.1151148815371227,
+    "median": 0.11231717795975266,
+    "p05": 0.11033120979457726,
+    "p95": 0.11487208246212388,
+    "ci95_low": 0.10892342107966127,
+    "ci95_high": 0.11604560327348865,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "servo_az_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.23817932547337853,
+    "std": 0.01810347152899036,
+    "min": 0.21696524717673718,
+    "max": 0.25773877771105025,
+    "median": 0.2390066385028633,
+    "p05": 0.2189757612037598,
+    "p95": 0.25622465150171847,
+    "ci95_low": 0.20937266243325645,
+    "ci95_high": 0.26698598851350064,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "servo_el_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.6724813287941485,
+    "std": 0.22734716072453112,
+    "min": 0.33665624005856204,
+    "max": 0.8385038213940337,
+    "median": 0.7573826268619992,
+    "p05": 0.3979226528585821,
+    "p95": 0.8281781874347239,
+    "ci95_low": 0.3107212629618858,
+    "ci95_high": 1.034241394626411,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "pointing_error_deg__rms_late": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.651107800047999,
+    "std": 0.2689520078482782,
+    "min": 0.2658130604921731,
+    "max": 0.8818890903851462,
+    "median": 0.7283645246573383,
+    "p05": 0.32905099182242786,
+    "p95": 0.865005193820495,
+    "ci95_low": 0.22314513821030507,
+    "ci95_high": 1.0790704618856928,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "attitude_command_error_deg__rms_late": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.09593101933133258,
+    "std": 0.02119313122877937,
+    "min": 0.07443460289742279,
+    "max": 0.11961051838412386,
+    "median": 0.09483947802189185,
+    "p05": 0.07559131203294897,
+    "p95": 0.11779888446293324,
+    "ci95_low": 0.06220801824312174,
+    "ci95_high": 0.1296540204195434,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_limit_hit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_limit_hit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_voltage_saturated_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_voltage_saturated_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_speed_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_speed_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_current_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_current_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   }
+  },
+  "CF_LAW": {
+   "pointing_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 2.582355248378844,
+    "std": 0.8987761890145265,
+    "min": 1.2845918837710184,
+    "max": 3.353011561768572,
+    "median": 2.8459087739878925,
+    "p05": 1.5103213306027696,
+    "p95": 3.28541423030225,
+    "ci95_low": 1.1522017673757183,
+    "ci95_high": 4.0125087293819695,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "pointing_error_deg__abs_peak": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 4.426539510544221,
+    "std": 1.5807907828637364,
+    "min": 2.2903672704856666,
+    "max": 5.701729478627354,
+    "median": 4.857030646531932,
+    "p05": 2.5727119687610225,
+    "p95": 5.677679461944625,
+    "ci95_low": 1.9111486173686023,
+    "ci95_high": 6.94193040371984,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "attitude_command_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 2.575027881353022,
+    "std": 0.896160735858379,
+    "min": 1.2808731871296049,
+    "max": 3.34286014321695,
+    "median": 2.8381890975327666,
+    "p05": 1.5059841076804283,
+    "p95": 3.275645952373973,
+    "ci95_low": 1.1490361699666087,
+    "ci95_high": 4.001019592739436,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "servo_az_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.02029809677654778,
+    "std": 0.0070195834556393945,
+    "min": 0.01110825436866366,
+    "max": 0.0281855449253625,
+    "median": 0.02094929390608248,
+    "p05": 0.01252530777835522,
+    "p95": 0.02715920979339176,
+    "ci95_low": 0.009128373060032663,
+    "ci95_high": 0.0314678204930629,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "servo_el_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.020764774840379568,
+    "std": 0.007659063098346281,
+    "min": 0.010459220880778969,
+    "max": 0.028925032516148835,
+    "median": 0.021837422982295233,
+    "p05": 0.01206598169251264,
+    "p95": 0.027961860589564562,
+    "ci95_low": 0.008577496310746113,
+    "ci95_high": 0.03295205337001302,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "pointing_error_deg__rms_late": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 2.5601636247894035,
+    "std": 1.0281410343827335,
+    "min": 1.1050485664269618,
+    "max": 3.5217275217592303,
+    "median": 2.806939205485711,
+    "p05": 1.3511707200999925,
+    "p95": 3.423670716503984,
+    "ci95_low": 0.9241618066984536,
+    "ci95_high": 4.196165442880353,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "attitude_command_error_deg__rms_late": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 2.5521611704854603,
+    "std": 1.0249756846121154,
+    "min": 1.101439692612152,
+    "max": 3.5105176208885416,
+    "median": 2.798343684220574,
+    "p05": 1.3468056957738574,
+    "p95": 3.412861125967904,
+    "ci95_low": 0.9211961302357274,
+    "ci95_high": 4.183126210735193,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_limit_hit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_limit_hit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_voltage_saturated_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_voltage_saturated_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_speed_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_speed_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_current_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_current_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   }
+  },
+  "EKF_LAW": {
+   "pointing_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.1180516633977004,
+    "std": 0.004413828772909654,
+    "min": 0.11159301763864655,
+    "max": 0.12157608210152489,
+    "median": 0.11951877692531507,
+    "p05": 0.11277425003707085,
+    "p95": 0.1212751178196694,
+    "ci95_low": 0.11102827686244977,
+    "ci95_high": 0.12507504993295102,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "pointing_error_deg__abs_peak": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.254576336306233,
+    "std": 0.06612505894517189,
+    "min": 0.20909757403693727,
+    "max": 0.35274113689930864,
+    "median": 0.22823331714434303,
+    "p05": 0.21143744579745657,
+    "p95": 0.3345954536416553,
+    "ci95_low": 0.14935661154286817,
+    "ci95_high": 0.35979606106959783,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "attitude_command_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.11248451217657496,
+    "std": 0.0022379583221883957,
+    "min": 0.11018881124967182,
+    "max": 0.1151148815371227,
+    "median": 0.11231717795975266,
+    "p05": 0.11033120979457726,
+    "p95": 0.11487208246212388,
+    "ci95_low": 0.10892342107966127,
+    "ci95_high": 0.11604560327348865,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "servo_az_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.01776129591599701,
+    "std": 0.005385201320941408,
+    "min": 0.010355135948076228,
+    "max": 0.023270345709452276,
+    "median": 0.01870985100322977,
+    "p05": 0.01160528527143013,
+    "p95": 0.022589329438438027,
+    "ci95_low": 0.009192238892477547,
+    "ci95_high": 0.026330352939516473,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "servo_el_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.015131015810803977,
+    "std": 0.0038719516193129427,
+    "min": 0.009744490686408638,
+    "max": 0.018973487270729405,
+    "median": 0.015903042643038927,
+    "p05": 0.010660973138907981,
+    "p95": 0.018520220917571033,
+    "ci95_low": 0.008969876748244105,
+    "ci95_high": 0.021292154873363847,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "pointing_error_deg__rms_late": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.10113983851348912,
+    "std": 0.02267275272220084,
+    "min": 0.08156514452643487,
+    "max": 0.1269379675224794,
+    "median": 0.09802812100252109,
+    "p05": 0.08172516703261083,
+    "p95": 0.12491091450972262,
+    "ci95_low": 0.06506242944779952,
+    "ci95_high": 0.13721724757917872,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "attitude_command_error_deg__rms_late": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.09593101933133258,
+    "std": 0.02119313122877937,
+    "min": 0.07443460289742279,
+    "max": 0.11961051838412386,
+    "median": 0.09483947802189185,
+    "p05": 0.07559131203294897,
+    "p95": 0.11779888446293324,
+    "ci95_low": 0.06220801824312174,
+    "ci95_high": 0.1296540204195434,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_limit_hit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_limit_hit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_voltage_saturated_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_voltage_saturated_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_speed_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_speed_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_current_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_current_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   }
+  },
+  "IDEAL_PID": {
+   "pointing_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.7029901748963623,
+    "std": 0.22346421105158934,
+    "min": 0.3721839820433894,
+    "max": 0.8625343227304259,
+    "median": 0.7886211974058169,
+    "p05": 0.43295136661394024,
+    "p95": 0.8531455516655478,
+    "ci95_low": 0.3474087484842277,
+    "ci95_high": 1.058571601308497,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "pointing_error_deg__abs_peak": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 1.2593129889848722,
+    "std": 0.33648472603365104,
+    "min": 0.7768015082529711,
+    "max": 1.5077423284002491,
+    "median": 1.3763540596431345,
+    "p05": 0.8526095900072627,
+    "p95": 1.5021588890409148,
+    "ci95_low": 0.7238907024097755,
+    "ci95_high": 1.7947352755599688,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "attitude_command_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "servo_az_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.23483561416275964,
+    "std": 0.022012202708385286,
+    "min": 0.2065610507331443,
+    "max": 0.2570507816435224,
+    "median": 0.23786531213718587,
+    "p05": 0.20999148435209225,
+    "p95": 0.2554381668092302,
+    "ci95_low": 0.19980928757253125,
+    "ci95_high": 0.269861940752988,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "servo_el_error_deg__rms": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.6727186917548218,
+    "std": 0.2265895323220481,
+    "min": 0.33772708280920966,
+    "max": 0.8366696390932072,
+    "median": 0.7582390225584352,
+    "p05": 0.39896154853016125,
+    "p95": 0.8267473718544237,
+    "ci95_low": 0.3121641817776892,
+    "ci95_high": 1.0332732017319544,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "pointing_error_deg__rms_late": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.6535987012744042,
+    "std": 0.2658279483627472,
+    "min": 0.27218153806656253,
+    "max": 0.8815429508864412,
+    "median": 0.7303351580723066,
+    "p05": 0.3353132885950124,
+    "p95": 0.8644530744367327,
+    "ci95_low": 0.23060711522031768,
+    "ci95_high": 1.0765902873284907,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "attitude_command_error_deg__rms_late": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_limit_hit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_limit_hit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_voltage_saturated_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_voltage_saturated_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_speed_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_speed_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "az_current_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   },
+   "el_current_limit_fraction": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "median": 0.0,
+    "p05": 0.0,
+    "p95": 0.0,
+    "ci95_low": 0.0,
+    "ci95_high": 0.0,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   }
+  }
+ },
+ "paired_comparisons": {
+  "ekf_pid": {
+   "design": "PAIRED",
+   "direction": "candidate minus baseline",
+   "candidate": "EKF_PID",
+   "baseline": "CF_PID",
+   "metric_id": "pointing_error_deg__rms",
+   "unit": "deg",
+   "pairs": [
+    {
+     "seed": 2026,
+     "baseline": 2.717276067927894,
+     "candidate": 0.7539678188279669,
+     "difference": -1.963308249099927
+    },
+    {
+     "seed": 2027,
+     "baseline": 1.2972303246761088,
+     "candidate": 0.37054630007788003,
+     "difference": -0.9266840245982287
+    },
+    {
+     "seed": 2028,
+     "baseline": 2.8133487152513244,
+     "candidate": 0.7948554329012983,
+     "difference": -2.018493282350026
+    },
+    {
+     "seed": 2029,
+     "baseline": 3.2659655149862514,
+     "candidate": 0.8704912628038475,
+     "difference": -2.395474252182404
+    }
+   ],
+   "summary": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_PID_seed2026",
+     "EKF_PID_seed2027",
+     "EKF_PID_seed2028",
+     "EKF_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": -1.8259899520576464,
+    "std": 0.6295441118059103,
+    "min": -2.395474252182404,
+    "max": -0.9266840245982287,
+    "median": -1.9909007657249764,
+    "p05": -2.338927106707547,
+    "p95": -1.0821776582734839,
+    "ci95_low": -2.827735118372563,
+    "ci95_high": -0.82424478574273,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   }
+  },
+  "ideal_pid": {
+   "design": "PAIRED",
+   "direction": "candidate minus baseline",
+   "candidate": "IDEAL_PID",
+   "baseline": "CF_PID",
+   "metric_id": "pointing_error_deg__rms",
+   "unit": "deg",
+   "pairs": [
+    {
+     "seed": 2026,
+     "baseline": 2.717276067927894,
+     "candidate": 0.7772998791803949,
+     "difference": -1.939976188747499
+    },
+    {
+     "seed": 2027,
+     "baseline": 1.2972303246761088,
+     "candidate": 0.3721839820433894,
+     "difference": -0.9250463426327193
+    },
+    {
+     "seed": 2028,
+     "baseline": 2.8133487152513244,
+     "candidate": 0.799942515631239,
+     "difference": -2.0134061996200856
+    },
+    {
+     "seed": 2029,
+     "baseline": 3.2659655149862514,
+     "candidate": 0.8625343227304259,
+     "difference": -2.403431192255826
+    }
+   ],
+   "summary": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "IDEAL_PID_seed2026",
+     "IDEAL_PID_seed2027",
+     "IDEAL_PID_seed2028",
+     "IDEAL_PID_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": -1.8204649808140325,
+    "std": 0.6306434238197675,
+    "min": -2.403431192255826,
+    "max": -0.9250463426327193,
+    "median": -1.9766911941837924,
+    "p05": -2.3449274433604645,
+    "p95": -1.0772858195499366,
+    "ci95_low": -2.823959397857376,
+    "ci95_high": -0.8169705637706894,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   }
+  },
+  "law_on_cf": {
+   "design": "PAIRED",
+   "direction": "candidate minus baseline",
+   "candidate": "CF_LAW",
+   "baseline": "CF_PID",
+   "metric_id": "pointing_error_deg__rms",
+   "unit": "deg",
+   "pairs": [
+    {
+     "seed": 2026,
+     "baseline": 2.717276067927894,
+     "candidate": 2.789454862649359,
+     "difference": 0.07217879472146516
+    },
+    {
+     "seed": 2027,
+     "baseline": 1.2972303246761088,
+     "candidate": 1.2845918837710184,
+     "difference": -0.012638440905090365
+    },
+    {
+     "seed": 2028,
+     "baseline": 2.8133487152513244,
+     "candidate": 2.902362685326426,
+     "difference": 0.08901397007510159
+    },
+    {
+     "seed": 2029,
+     "baseline": 3.2659655149862514,
+     "candidate": 3.353011561768572,
+     "difference": 0.08704604678232064
+    }
+   ],
+   "summary": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "CF_LAW_seed2026",
+     "CF_LAW_seed2027",
+     "CF_LAW_seed2028",
+     "CF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": 0.058900092668449255,
+    "std": 0.04828086598059409,
+    "min": -0.012638440905090365,
+    "max": 0.08901397007510159,
+    "median": 0.0796124207518929,
+    "p05": 8.414443889296491e-05,
+    "p95": 0.08871878158118444,
+    "ci95_low": -0.017925539109470506,
+    "ci95_high": 0.13572572444636902,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   }
+  },
+  "law_on_ekf": {
+   "design": "PAIRED",
+   "direction": "candidate minus baseline",
+   "candidate": "EKF_LAW",
+   "baseline": "EKF_PID",
+   "metric_id": "pointing_error_deg__rms",
+   "unit": "deg",
+   "pairs": [
+    {
+     "seed": 2026,
+     "baseline": 0.7539678188279669,
+     "candidate": 0.11956965355582162,
+     "difference": -0.6343981652721453
+    },
+    {
+     "seed": 2027,
+     "baseline": 0.37054630007788003,
+     "candidate": 0.11159301763864655,
+     "difference": -0.2589532824392335
+    },
+    {
+     "seed": 2028,
+     "baseline": 0.7948554329012983,
+     "candidate": 0.12157608210152489,
+     "difference": -0.6732793507997734
+    },
+    {
+     "seed": 2029,
+     "baseline": 0.8704912628038475,
+     "candidate": 0.11946790029480851,
+     "difference": -0.751023362509039
+    }
+   ],
+   "summary": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": -0.5794135402550478,
+    "std": 0.2190729005840398,
+    "min": -0.751023362509039,
+    "max": -0.2589532824392335,
+    "median": -0.6538387580359594,
+    "p05": -0.7393617607526491,
+    "p95": -0.3152700148641704,
+    "ci95_low": -0.9280074117807791,
+    "ci95_high": -0.23081966872931653,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   }
+  },
+  "ekf_law": {
+   "design": "PAIRED",
+   "direction": "candidate minus baseline",
+   "candidate": "EKF_LAW",
+   "baseline": "CF_PID",
+   "metric_id": "pointing_error_deg__rms",
+   "unit": "deg",
+   "pairs": [
+    {
+     "seed": 2026,
+     "baseline": 2.717276067927894,
+     "candidate": 0.11956965355582162,
+     "difference": -2.5977064143720723
+    },
+    {
+     "seed": 2027,
+     "baseline": 1.2972303246761088,
+     "candidate": 0.11159301763864655,
+     "difference": -1.1856373070374622
+    },
+    {
+     "seed": 2028,
+     "baseline": 2.8133487152513244,
+     "candidate": 0.12157608210152489,
+     "difference": -2.6917726331497995
+    },
+    {
+     "seed": 2029,
+     "baseline": 3.2659655149862514,
+     "candidate": 0.11946790029480851,
+     "difference": -3.1464976146914427
+    }
+   ],
+   "summary": {
+    "n": 4,
+    "failed_n": 0,
+    "contributing_run_ids": [
+     "EKF_LAW_seed2026",
+     "EKF_LAW_seed2027",
+     "EKF_LAW_seed2028",
+     "EKF_LAW_seed2029"
+    ],
+    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
+    "mean": -2.4054034923126943,
+    "std": 0.8477495195362005,
+    "min": -3.1464976146914427,
+    "max": -1.1856373070374622,
+    "median": -2.644739523760936,
+    "p05": -3.0782888674601963,
+    "p95": -1.3974476731376542,
+    "ci95_low": -3.754362155439704,
+    "ci95_high": -1.0564448291856845,
+    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2"
+   }
+  }
+ }
+}

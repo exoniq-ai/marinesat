@@ -1,0 +1,19 @@
+{
+  "asset_id": "mss.read-veres-abc",
+  "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/HYDRO/utils/readdata/read_veres_ABC.m",
+  "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "retrieved_utc": "2026-09-14T11:15:45.019654+00:00",
+  "license": "MIT (repository LICENSE retained)",
+  "original_filename": "read_veres_ABC.m",
+  "path": "HYDRO/utils/readdata/read_veres_ABC.m",
+  "byte_size": 9012,
+  "sha256": "11acf4a905dd497bf71deda7539cd3428c06f534c7b8019301a4508dbfe93442",
+  "format": "m",
+  "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "processing_history": [
+    "Downloaded source bytes without conversion"
+  ],
+  "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+}

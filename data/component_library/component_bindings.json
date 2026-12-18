@@ -1,0 +1,55 @@
+{
+ "schema": "marinesat.component_library.bindings/1",
+ "note": "Additional verified datasheet facts for category-A (model-bindable) real products: envelope, mass and dimensions shown on the product card. Retrieved 2026-10-28 from the official documents named per record (text-extraction fetch). Values are not modeled unless they are the executable input (gear ratio).",
+ "records": {
+  "reference.neugart.ple080-i-5": {
+   "source_name": "Neugart PLE catalog chapter 05/2026 (DE)",
+   "source_url": "https://cdn.neugart.com/fileadmin/user_upload/Downloads/Catalog_Chapters/05_2026/PLE/PLE_2026_05_DE.pdf",
+   "envelope_m": [0.08, 0.08, 0.1335],
+   "color": "#8f7a52",
+   "specs": [
+    {"key": "housing_diameter", "label": "Gehäusedurchmesser D6", "value": 80, "unit": "mm"},
+    {"key": "total_length", "label": "Min. Gesamtlänge L1 (1-stufig)", "value": 133.5, "unit": "mm"},
+    {"key": "housing_length", "label": "Gehäuselänge L2", "value": 60, "unit": "mm"},
+    {"key": "output_shaft_diameter", "label": "Wellendurchmesser Abtrieb D3 h7", "value": 20, "unit": "mm"},
+    {"key": "output_shaft_length", "label": "Wellenlänge Abtrieb L3", "value": 40, "unit": "mm"},
+    {"key": "output_pitch_circle", "label": "Lochkreisdurchmesser Abtrieb D1", "value": 70, "unit": "mm"},
+    {"key": "output_centering", "label": "Zentrierbunddurchmesser Abtrieb D5 h7", "value": 60, "unit": "mm"},
+    {"key": "output_thread", "label": "Anschraubgewinde x Tiefe G1", "value": "M6x10", "unit": "1"}
+   ]
+  },
+  "reference.neugart.ple080-i-10": {
+   "source_name": "Neugart PLE catalog chapter 05/2026 (DE)",
+   "source_url": "https://cdn.neugart.com/fileadmin/user_upload/Downloads/Catalog_Chapters/05_2026/PLE/PLE_2026_05_DE.pdf",
+   "envelope_m": [0.08, 0.08, 0.1335],
+   "color": "#7f6c4a",
+   "specs": [
+    {"key": "housing_diameter", "label": "Gehäusedurchmesser D6", "value": 80, "unit": "mm"},
+    {"key": "total_length", "label": "Min. Gesamtlänge L1 (1-stufig)", "value": 133.5, "unit": "mm"},
+    {"key": "housing_length", "label": "Gehäuselänge L2", "value": 60, "unit": "mm"},
+    {"key": "output_shaft_diameter", "label": "Wellendurchmesser Abtrieb D3 h7", "value": 20, "unit": "mm"},
+    {"key": "output_shaft_length", "label": "Wellenlänge Abtrieb L3", "value": 40, "unit": "mm"},
+    {"key": "output_pitch_circle", "label": "Lochkreisdurchmesser Abtrieb D1", "value": 70, "unit": "mm"},
+    {"key": "output_centering", "label": "Zentrierbunddurchmesser Abtrieb D5 h7", "value": 60, "unit": "mm"},
+    {"key": "output_thread", "label": "Anschraubgewinde x Tiefe G1", "value": "M6x10", "unit": "1"}
+   ]
+  },
+  "manufacturer.maxon.203115": {
+   "source_name": "maxon GP 42 C catalog page (March 2025)",
+   "source_url": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+   "envelope_m": [0.042, 0.042, 0.0555],
+   "mass_kg": 0.36,
+   "color": "#5f7f96",
+   "specs": [
+    {"key": "absolute_reduction", "label": "Absolute reduction", "value": "49/4", "unit": "1"},
+    {"key": "stages", "label": "Number of stages", "value": 2, "unit": "1"},
+    {"key": "max_continuous_torque", "label": "Max. continuous torque", "value": 7.5, "unit": "N m"},
+    {"key": "max_efficiency", "label": "Max. efficiency", "value": 81, "unit": "%"},
+    {"key": "weight", "label": "Weight", "value": 360, "unit": "g"},
+    {"key": "mass_inertia", "label": "Mass inertia", "value": 15, "unit": "gcm²"},
+    {"key": "gearhead_length", "label": "Gearhead length L1", "value": 55.5, "unit": "mm"},
+    {"key": "diameter", "label": "Planetary Gearhead GP 42 C ∅42 mm (title)", "value": 42, "unit": "mm"}
+   ]
+  }
+ }
+}

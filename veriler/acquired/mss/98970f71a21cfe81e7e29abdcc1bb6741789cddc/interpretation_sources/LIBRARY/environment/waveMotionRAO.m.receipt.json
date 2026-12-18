@@ -1,0 +1,19 @@
+{
+  "asset_id": "mss.wavemotionrao",
+  "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/LIBRARY/environment/waveMotionRAO.m",
+  "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "retrieved_utc": "2026-09-14T12:46:26.980449+00:00",
+  "license": "MIT (repository LICENSE retained)",
+  "original_filename": "waveMotionRAO.m",
+  "path": "LIBRARY/environment/waveMotionRAO.m",
+  "byte_size": 7425,
+  "sha256": "477917f4abed3de293580c56e59d7f7a980ac64b483bc1761d3ee05c48dc5e07",
+  "format": "m",
+  "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "processing_history": [
+    "Downloaded source bytes without conversion"
+  ],
+  "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+}

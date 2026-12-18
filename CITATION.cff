@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use MarineSat, please cite the software and the article given under preferred-citation."
+title: "MarineSat: a modular simulator for shipborne satellite-antenna pointing studies"
+type: software
+authors:
+  - family-names: "Yeğin"
+    given-names: "Vedat"
+    orcid: "https://orcid.org/0000-0002-3682-3303"
+    affiliation: "Department of Mechanical Engineering, Iskenderun Technical University, Hatay, Türkiye"
+license: GPL-3.0-only
+# TO VERIFY before public release: e-mail address
+repository-code: "https://github.com/exoniq-ai/marinesat"
+url: "https://exon-iq.com"
+contact:
+  - name: "EXONIQ Bilişim Teknolojileri Elektronik Ticaret Limited Şirketi"
+    website: "https://exon-iq.com"
+    email: "marinesat@exon-iq.com"
+version: "1.0.0"
+keywords:
+  - shipborne satellite antenna
+  - moving-base simulation
+  - antenna pointing control
+  - seakeeping
+  - SGP4
+  - reproducible simulation
+preferred-citation:
+  type: article
+  status: in-preparation
+  authors:
+    - family-names: "Yeğin"
+      given-names: "Vedat"
+      orcid: "https://orcid.org/0000-0002-3682-3303"
+  title: "MarineSat: A modular Python simulator for shipborne satellite-antenna pointing studies"
+  journal: "SoftwareX"

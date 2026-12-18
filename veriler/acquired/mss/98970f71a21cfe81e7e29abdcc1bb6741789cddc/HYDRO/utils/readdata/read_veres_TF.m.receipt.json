@@ -1,0 +1,19 @@
+{
+  "asset_id": "mss.read-veres-tf",
+  "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/HYDRO/utils/readdata/read_veres_TF.m",
+  "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "retrieved_utc": "2026-09-14T11:15:45.336574+00:00",
+  "license": "MIT (repository LICENSE retained)",
+  "original_filename": "read_veres_TF.m",
+  "path": "HYDRO/utils/readdata/read_veres_TF.m",
+  "byte_size": 9267,
+  "sha256": "9a997e6b41f41a0a68c4252765859a30ac4414e91b66345e9f413613efec8cec",
+  "format": "m",
+  "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "processing_history": [
+    "Downloaded source bytes without conversion"
+  ],
+  "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+}

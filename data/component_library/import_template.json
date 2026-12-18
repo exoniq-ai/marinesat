@@ -1,0 +1,24 @@
+{
+  "component_id": "user.example.motor-reference",
+  "model": "Replace with model",
+  "component_type": "MOTOR",
+  "display_name": "User motor reference",
+  "collection": "USER COMPONENTS",
+  "parameters": {
+    "nominal_voltage": {
+      "value": null,
+      "unit": "V",
+      "availability": "UNKNOWN",
+      "evidence": {
+        "source_classification": "UNKNOWN",
+        "source_name": "Not supplied"
+      }
+    }
+  },
+  "provenance": {
+    "source_classification": "USER_DEFINED",
+    "source_name": "User supplied record; requires review"
+  },
+  "physics_model_status": "REFERENCE_ONLY",
+  "visual_status": "NO_SPECIFIC_VISUAL"
+}

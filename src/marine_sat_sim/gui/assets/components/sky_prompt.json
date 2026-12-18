@@ -1,0 +1,5 @@
+{
+  "generator": "Built-in image_gen",
+  "prompt": "Use case: product-mockup / environment asset. Create an ORIGINAL seamless equirectangular latitude-longitude environment panorama for a real-time 3D marine engineering simulator. 360 degree sky environment, 2:1 aspect ratio 3072x1536 if possible. Upper hemisphere: realistic soft fair-weather maritime cumulus clouds, rich natural daylight blue sky, soft afternoon sunshine off to one side, clear horizon at exactly vertical midpoint. Lower hemisphere: soft muted blue-grey uniform hemispherical ground gradient (it will be hidden by the actual rendered ocean mesh). No ships, no land, no objects, no text, no UI, no water surface photograph, no horizon waves. Natural restrained colors, not fantasy, broad soft lighting, no clipped white sun disk. Seamless left/right edges suitable for spherical mapping. This is a lighting/sky texture only, not an image of the application or vessel.",
+  "purpose": "Sky and image-based lighting only; not vessel/ocean scene photograph"
+}

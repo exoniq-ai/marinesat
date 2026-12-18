@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "satellite": {
+    "schema_version": 1,
+    "asset_id": "satellite.turksat-6a",
+    "version": "1.0.0",
+    "kind": "SatelliteDefinition"
+  },
+  "orbit": {
+    "schema_version": 1,
+    "asset_id": "orbit.nominal-geo",
+    "version": "1.0.0",
+    "kind": "OrbitModel"
+  },
+  "provenance": {
+    "schema_version": 1,
+    "classification": "OPERATOR_DATA",
+    "source": "Türksat published nominal orbital slot only",
+    "source_url_or_doi": "https://www.turksat.com.tr/en/satellite/satellite-fleet",
+    "retrieved_utc": null,
+    "license": "Factual slot transcription only; operator media not redistributed",
+    "units": "longitude degrees east",
+    "coordinate_convention": "ECEF equatorial nominal slot",
+    "scale": null,
+    "processing_history": [
+      "Nominal 42 degrees East transcribed from operator page on 2026-09-14; exact retrieval time not recorded"
+    ],
+    "validation_evidence": []
+  },
+  "longitude_deg": 42.0,
+  "radius_m": 42164000.0,
+  "radius_basis": "MarineSat nominal GEO approximation; NOT operator-measured radius",
+  "fidelity": "NOMINAL_GEO_NOT_EPHEMERIS"
+}

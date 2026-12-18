@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "asset_id": "orbit.nominal-geo",
+  "version": "1.0.0",
+  "kind": "OrbitModel",
+  "name": "Nominal circular equatorial GEO approximation",
+  "provenance": {
+    "schema_version": 1,
+    "classification": "SYNTHETIC",
+    "source": "Existing MarineSat GEO geometric approximation; not measured orbit",
+    "source_url_or_doi": null,
+    "retrieved_utc": null,
+    "license": null,
+    "units": null,
+    "coordinate_convention": null,
+    "scale": null,
+    "processing_history": [],
+    "validation_evidence": []
+  },
+  "dependencies": [],
+  "payloads": [],
+  "capabilities": {
+    "orbit_model": "nominal_geo",
+    "fidelity": "NOT_EPHEMERIS"
+  },
+  "requires": {},
+  "component_definition_ids": [],
+  "execution_status": "DESCRIPTOR_ONLY"
+}

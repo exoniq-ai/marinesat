@@ -1,0 +1,13 @@
+# Metrics engine
+
+Metrics consume full-resolution saved solver rows. Plots and display decimation never enter their computation. Every result records its requested analysis window, actual first/last included sample time, count, unit and status. Windows select existing samples inclusively; endpoints are not synthesized. Empty/out-of-range windows fail explicitly.
+
+Supported operations: arithmetic mean, population standard deviation within a run (`ddof=0`), sample RMS, min, max, absolute peak, peak-to-peak, linear-percentile estimate, trapezoidal integral, and time above/below a configured threshold. Threshold durations use the left-held state on each recorded sample interval; no crossing-time interpolation is claimed. Voltage saturation uses absolute applied voltage >= 24 V, the fixed existing drive limit. Current/speed durations use recorded active flags. Torque-limit duration is N/A because there is no configured torque limiter/channel.
+
+Electrical energy integrates applied motor voltage × signed current. Positive means supplied to the motor; negative means returned electrical energy. It is not a battery model. Missing voltage/current or any required channel produces N/A with a reason, never zero. Raw angular channels remain radians except the existing pointing-error channel, which is explicitly degrees.
+
+Default metrics cover vessel roll/pitch/yaw/heave, controller AZ/EL error, pointing error, motor current/torque/speed/voltage, limits and electrical energy. Additional metric definitions can be supplied through the typed API. The GUI lets users select defaults and analysis windows.
+
+Ensembles group matching scientific configurations excluding the wave seed. They report successful unique-seed n, failed/interrupted n, cancelled n, N/A count and duplicate-seed run IDs. Duplicates are not independent samples. Mean/min/max/median/p05/p95 are computed across successful run metrics; sample std uses `ddof=1`. A two-sided Student-t 95% interval for the mean is given only for n >= 2. It reflects variation across wave seeds, not model uncertainty or physical validity. Very short demo windows include startup transients.
+
+Paired comparisons calculate candidate B minus baseline A for every common seed, list both run IDs, and summarize these differences. No common seeds raises an error unless UNPAIRED is explicitly requested through the API. Unpaired analysis is rejected when common seeds exist. Percent change is omitted for a baseline with absolute magnitude below 1e-12; absolute values/differences always remain. GUI comparison is within the loaded experiment; cross-experiment comparison is possible through the API by supplying both record/metric sets.

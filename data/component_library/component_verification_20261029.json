@@ -1,0 +1,961 @@
+{
+  "schema": "marinesat.component_library.verification/1",
+  "retrieved": "2026-10-29",
+  "policy": "Additional official-manufacturer datasheet values for records of the existing real-product library (component_sources.json, component_sources_extension.json). Values are quoted as printed (SI-converted only where the unit says so); only the exact model / winding / variant named by the record; UNKNOWN fields stay absent. Derived executable inputs (viscous damping, per-sample noise, offset in amperes) are NOT stored here: they are computed by application/component_extension.binding_inputs with their formula and inputs recorded on the parameter provenance.",
+  "method": "Official PDFs / product pages read through the text-extraction fetch on 2026-10-29. A value whose column mapping was ambiguous in the extraction (maxon EC 45 flat 70 W inductance) was NOT recorded.",
+  "records": {
+    "manufacturer.adi.adis16470": {
+      "source_name": "ADIS16470 Data Sheet Rev. C, Table 1",
+      "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/adis16470.pdf",
+      "revision": "Rev. C",
+      "parameters": {
+        "accelerometer_noise_density": {
+          "label": "Accelerometer noise density",
+          "value": 100,
+          "unit": "µg/√Hz",
+          "notes": "100 μg/√Hz rms, f = 10 Hz to 40 Hz, no filtering"
+        },
+        "angular_random_walk": {
+          "label": "Angular random walk",
+          "value": 0.34,
+          "unit": "deg/√h",
+          "notes": "0.34 °/√hr (1σ)"
+        },
+        "velocity_random_walk": {
+          "label": "Velocity random walk",
+          "value": 0.037,
+          "unit": "m/s/√h",
+          "notes": "0.037 m/sec/√Hr (1σ)"
+        },
+        "gyro_bandwidth_3db": {
+          "label": "Gyro 3 dB bandwidth",
+          "value": 550,
+          "unit": "Hz",
+          "notes": "550 Hz"
+        },
+        "accelerometer_bandwidth_3db": {
+          "label": "Accelerometer 3 dB bandwidth",
+          "value": 600,
+          "unit": "Hz",
+          "notes": "600 Hz"
+        },
+        "conversion_rate": {
+          "label": "Conversion rate",
+          "value": 2000,
+          "unit": "SPS",
+          "notes": "2000 SPS"
+        },
+        "package_dimensions_approx": {
+          "label": "Package dimensions (approx.)",
+          "value": "11 x 15 x 11",
+          "unit": "mm",
+          "notes": "44-ball BGA package, approximately 11 mm × 15 mm × 11 mm (General Description)"
+        },
+        "device_weight": {
+          "label": "Device weight",
+          "value": 1.3,
+          "unit": "g",
+          "notes": "Table 4 package characteristics: 1.3 grams"
+        }
+      }
+    },
+    "reference.analog-devices.adis16505-2": {
+      "source_name": "ADIS16505 Data Sheet Rev. C, specifications table (ADIS16505-2 rows)",
+      "source_url": "https://www.analog.com/media/en/technical-documentation/data-sheets/adis16505.pdf",
+      "revision": "Rev. C",
+      "parameters": {
+        "gyro_noise_density_x_y": {
+          "label": "Gyro rate noise density x,y",
+          "value": 0.0043,
+          "unit": "deg/s/√Hz",
+          "notes": "ADIS16505-2, x-axis and y-axis 4.3 × 10−3 °/sec/√Hz rms, f = 10 Hz to 40 Hz"
+        },
+        "gyro_noise_density_z": {
+          "label": "Gyro rate noise density z",
+          "value": 0.0034,
+          "unit": "deg/s/√Hz",
+          "notes": "ADIS16505-2, z-axis 3.4 × 10−3 °/sec/√Hz rms"
+        },
+        "accel_noise_density_x_y": {
+          "label": "Accelerometer noise density x,y",
+          "value": 0.000167,
+          "unit": "m/s²/√Hz",
+          "notes": "167 × 10−6 m/sec2/√Hz rms, f = 10 Hz to 40 Hz, no filtering"
+        },
+        "accel_noise_density_z": {
+          "label": "Accelerometer noise density z",
+          "value": 0.000243,
+          "unit": "m/s²/√Hz",
+          "notes": "243 × 10−6 m/sec2/√Hz rms"
+        }
+      }
+    },
+    "manufacturer.vectornav.vn-100": {
+      "source_name": "VectorNav VN-100 product page (specifications)",
+      "source_url": "https://www.vectornav.com/products/detail/vn-100",
+      "revision": "page read 2026-10-29",
+      "parameters": {
+        "gyro_noise_density": {
+          "label": "Gyro noise density",
+          "value": 0.0035,
+          "unit": "deg/s/√Hz",
+          "notes": "0.0035°/s /√Hz"
+        },
+        "accel_noise_density": {
+          "label": "Accelerometer noise density",
+          "value": 0.14,
+          "unit": "mg/√Hz",
+          "notes": "0.14 mg/√Hz"
+        },
+        "gyro_range": {
+          "label": "Gyro range",
+          "value": 2000,
+          "unit": "deg/s",
+          "notes": "±2,000°/s"
+        },
+        "accelerometer_range": {
+          "label": "Accelerometer range",
+          "value": 16,
+          "unit": "g",
+          "notes": "±16 g"
+        },
+        "gyro_bandwidth": {
+          "label": "Gyro bandwidth",
+          "value": 265,
+          "unit": "Hz",
+          "notes": "265 Hz"
+        },
+        "accelerometer_bandwidth": {
+          "label": "Accelerometer bandwidth",
+          "value": 230,
+          "unit": "Hz",
+          "notes": "230 Hz"
+        },
+        "gyro_in_run_bias_stability_typ": {
+          "label": "Gyro in-run bias stability typ",
+          "value": 5,
+          "unit": "deg/h",
+          "notes": "< 10°/hr (5°/hr typ.)"
+        },
+        "imu_output_rate": {
+          "label": "IMU data output rate",
+          "value": 800,
+          "unit": "Hz",
+          "notes": "800 Hz IMU data"
+        },
+        "size_rugged": {
+          "label": "Size (Rugged package)",
+          "value": "36 x 33 x 9",
+          "unit": "mm",
+          "notes": "Rugged: 36 x 33 x 9 mm (SMD: 24 x 22 x 3 mm); envelope taken from the Rugged packaging option"
+        },
+        "weight_rugged": {
+          "label": "Weight (Rugged package)",
+          "value": 15,
+          "unit": "g",
+          "notes": "Rugged 15 g (SMD 3.5 g)"
+        }
+      }
+    },
+    "manufacturer.vectornav.vn-200": {
+      "source_name": "VectorNav VN-200 product page (specifications)",
+      "source_url": "https://www.vectornav.com/products/detail/vn-200",
+      "revision": "page read 2026-10-29",
+      "parameters": {
+        "gyro_noise_density": {
+          "label": "Gyro noise density",
+          "value": 0.0035,
+          "unit": "deg/s/√Hz",
+          "notes": "0.0035 °/s √Hz"
+        },
+        "accel_noise_density": {
+          "label": "Accelerometer noise density",
+          "value": 0.14,
+          "unit": "mg/√Hz",
+          "notes": "< 0.14 mg/√Hz (upper bound as printed)"
+        },
+        "gyro_range": {
+          "label": "Gyro range",
+          "value": 2000,
+          "unit": "deg/s",
+          "notes": "±2000°/s"
+        },
+        "accelerometer_range": {
+          "label": "Accelerometer range",
+          "value": 16,
+          "unit": "g",
+          "notes": "±16 g"
+        },
+        "gyro_bandwidth": {
+          "label": "Gyro bandwidth",
+          "value": 265,
+          "unit": "Hz",
+          "notes": "265 Hz"
+        },
+        "accelerometer_bandwidth": {
+          "label": "Accelerometer bandwidth",
+          "value": 230,
+          "unit": "Hz",
+          "notes": "230 Hz"
+        },
+        "size_rugged": {
+          "label": "Size (Rugged package)",
+          "value": "36 x 33 x 9.5",
+          "unit": "mm",
+          "notes": "Rugged: 36 x 33 x 9.5 mm (specifications section; packaging section says 9 mm); SMD 24 x 22 x 3 mm"
+        },
+        "weight_rugged": {
+          "label": "Weight (Rugged package)",
+          "value": 16,
+          "unit": "g",
+          "notes": "Rugged 16 g (SMD 4 g)"
+        }
+      }
+    },
+    "manufacturer.vectornav.vn-300": {
+      "source_name": "VectorNav VN-300 product page (specifications)",
+      "source_url": "https://www.vectornav.com/products/detail/vn-300",
+      "revision": "page read 2026-10-29",
+      "parameters": {
+        "gyro_noise_density": {
+          "label": "Gyro noise density",
+          "value": 0.0035,
+          "unit": "deg/s/√Hz",
+          "notes": "0.0035°/s /√Hz"
+        },
+        "accel_noise_density": {
+          "label": "Accelerometer noise density",
+          "value": 0.14,
+          "unit": "mg/√Hz",
+          "notes": "0.14 mg/√Hz"
+        },
+        "gyro_range": {
+          "label": "Gyro range",
+          "value": 2000,
+          "unit": "deg/s",
+          "notes": "±2,000°/s"
+        },
+        "accelerometer_range": {
+          "label": "Accelerometer range",
+          "value": 16,
+          "unit": "g",
+          "notes": "±16 g"
+        },
+        "gyro_bandwidth": {
+          "label": "Gyro bandwidth",
+          "value": 265,
+          "unit": "Hz",
+          "notes": "265 Hz"
+        },
+        "accelerometer_bandwidth": {
+          "label": "Accelerometer bandwidth",
+          "value": 230,
+          "unit": "Hz",
+          "notes": "230 Hz"
+        },
+        "imu_output_rate": {
+          "label": "IMU data output rate",
+          "value": 400,
+          "unit": "Hz",
+          "notes": "400 Hz IMU data"
+        },
+        "size_rugged": {
+          "label": "Size (Rugged package)",
+          "value": "45 x 44 x 11",
+          "unit": "mm",
+          "notes": "Rugged: 45 x 44 x 11 mm (SMD 24 x 22 x 3 mm)"
+        },
+        "weight_rugged": {
+          "label": "Weight (Rugged package)",
+          "value": 30,
+          "unit": "g",
+          "notes": "Rugged 30 g (SMD 5 g)"
+        }
+      }
+    },
+    "reference.allegro-microsyste.acs724llctr-20ab": {
+      "source_name": "ACS724 Datasheet ACS724-DS Rev. 25 (2026-03-31), performance characteristics",
+      "source_url": "https://www.allegromicro.com/-/media/files/datasheets/acs724-datasheet.pdf",
+      "revision": "Rev. 25, March 31, 2026",
+      "parameters": {
+        "noise_input_referred_rms": {
+          "label": "Noise input-referred rms",
+          "value": 25,
+          "unit": "mA",
+          "notes": "Noise IN 25 mA(rms), CF = 4.7 nF, CL = 1 nF, BW = 18 kHz, TA = 25°C"
+        },
+        "noise_density_input_referred": {
+          "label": "Noise density input-referred",
+          "value": 150,
+          "unit": "µA/√Hz",
+          "notes": "150 µA(rms)/√Hz, TA = 25°C, CL = 1 nF"
+        },
+        "offset_voltage_typ": {
+          "label": "Electrical offset voltage typ (3σ)",
+          "value": 5,
+          "unit": "mV",
+          "notes": "VOE typ ±5 mV (3σ), TA = 25°C to 150°C, IP = 0 A"
+        },
+        "offset_voltage_max": {
+          "label": "Electrical offset voltage max",
+          "value": 10,
+          "unit": "mV",
+          "notes": "VOE max 10 mV, TA = 25°C to 150°C"
+        },
+        "total_output_error_typ": {
+          "label": "Total output error typ",
+          "value": 0.8,
+          "unit": "%",
+          "notes": "ETOT ±0.8 %, IP = IPR(max), TA = 25°C to 150°C"
+        },
+        "nonlinearity": {
+          "label": "Nonlinearity",
+          "value": 1.5,
+          "unit": "%",
+          "notes": "ELIN ±1.5 % through the full range of IP"
+        },
+        "package_body_dimensions": {
+          "label": "Package body dimensions (LC, SOIC-8)",
+          "value": "4.90 x 3.90 x 1.75",
+          "unit": "mm",
+          "notes": "Package LC outline: body 4.90 ±0.10 × 3.90 ±0.10 mm, overall height 1.75 max (6.00 mm overall width incl. leads)"
+        }
+      }
+    },
+    "reference.allegro-microsyste.acs37002lmabtr-050b5-m": {
+      "source_name": "ACS37002 Datasheet ACS37002-DS Rev. 11 (2025-08-14), MA package 5 V ±50 A rows",
+      "source_url": "https://www.allegromicro.com/-/media/files/datasheets/acs37002-datasheet.pdf",
+      "revision": "Rev. 11, August 14, 2025",
+      "parameters": {
+        "current_range_default_gain": {
+          "label": "Current range (default gain GAIN_SEL 00)",
+          "value": 50,
+          "unit": "A",
+          "notes": "±50 A default gain (variant -050B5-M)"
+        },
+        "noise_input_referred_rms": {
+          "label": "Noise input-referred rms",
+          "value": 277,
+          "unit": "mA",
+          "notes": "277 mA_RMS at 400 kHz, TA = 25°C, CL = 6 nF, VCC = 5 V"
+        },
+        "noise_density_input_referred": {
+          "label": "Noise density input-referred",
+          "value": 350,
+          "unit": "µA/√Hz",
+          "notes": "350 µA/√Hz"
+        },
+        "offset_voltage_max": {
+          "label": "Electrical offset voltage max",
+          "value": 8,
+          "unit": "mV",
+          "notes": "VOE max ±8 mV, −40°C to 150°C (typ not listed)"
+        },
+        "total_output_error_max": {
+          "label": "Total output error max",
+          "value": 1.75,
+          "unit": "%",
+          "notes": "ETOT ±1.75 % absolute maximum"
+        }
+      }
+    },
+    "manufacturer.lem.hass-50-s": {
+      "source_name": "LEM HASS 50…600-S datasheet Version 22 (2025-12-01)",
+      "source_url": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+      "revision": "Version 22, 1 December 2025",
+      "parameters": {
+        "output_sensitivity_per_ipn": {
+          "label": "Output voltage per IPN",
+          "value": 0.625,
+          "unit": "V/IPN",
+          "notes": "0.625 V/IPN"
+        },
+        "offset_voltage": {
+          "label": "Electrical offset voltage UOE",
+          "value": 15,
+          "unit": "mV",
+          "notes": "±0.015 V at IP = 0, 25 °C"
+        },
+        "output_noise_pp": {
+          "label": "Output noise peak-to-peak",
+          "value": 40,
+          "unit": "mVpp",
+          "notes": "< 40 mVpp, DC…20 MHz"
+        },
+        "accuracy_total_error": {
+          "label": "Total error at 25 °C",
+          "value": 1,
+          "unit": "% of IPN",
+          "notes": "≤ ±1 % of IPN (excludes offset)"
+        },
+        "bandwidth_3db": {
+          "label": "Bandwidth (-3 dB)",
+          "value": 240,
+          "unit": "kHz",
+          "notes": "DC…240 kHz, small signal only"
+        },
+        "mass": {
+          "label": "Mass",
+          "value": 55,
+          "unit": "g",
+          "notes": "Mass 55 g (family value); overall dimensions are only in the drawing (not readable through the text fetch)"
+        }
+      }
+    },
+    "manufacturer.lem.hass-100-s": {
+      "source_name": "LEM HASS 50…600-S datasheet Version 22 (2025-12-01)",
+      "source_url": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+      "revision": "Version 22, 1 December 2025",
+      "parameters": {
+        "output_sensitivity_per_ipn": {
+          "label": "Output voltage per IPN",
+          "value": 0.625,
+          "unit": "V/IPN",
+          "notes": "0.625 V/IPN"
+        },
+        "offset_voltage": {
+          "label": "Electrical offset voltage UOE",
+          "value": 15,
+          "unit": "mV",
+          "notes": "±0.015 V at IP = 0, 25 °C"
+        },
+        "output_noise_pp": {
+          "label": "Output noise peak-to-peak",
+          "value": 40,
+          "unit": "mVpp",
+          "notes": "< 40 mVpp, DC…20 MHz"
+        },
+        "accuracy_total_error": {
+          "label": "Total error at 25 °C",
+          "value": 1,
+          "unit": "% of IPN",
+          "notes": "≤ ±1 % of IPN (excludes offset)"
+        },
+        "bandwidth_3db": {
+          "label": "Bandwidth (-3 dB)",
+          "value": 240,
+          "unit": "kHz",
+          "notes": "DC…240 kHz, small signal only"
+        },
+        "mass": {
+          "label": "Mass",
+          "value": 55,
+          "unit": "g",
+          "notes": "Mass 55 g (family value); overall dimensions are only in the drawing (not readable through the text fetch)"
+        }
+      }
+    },
+    "manufacturer.lem.hass-200-s": {
+      "source_name": "LEM HASS 50…600-S datasheet Version 22 (2025-12-01)",
+      "source_url": "https://www.lem.com/sites/default/files/products_datasheets/hass-50_600-s-v22.pdf",
+      "revision": "Version 22, 1 December 2025",
+      "parameters": {
+        "output_sensitivity_per_ipn": {
+          "label": "Output voltage per IPN",
+          "value": 0.625,
+          "unit": "V/IPN",
+          "notes": "0.625 V/IPN"
+        },
+        "offset_voltage": {
+          "label": "Electrical offset voltage UOE",
+          "value": 15,
+          "unit": "mV",
+          "notes": "±0.015 V at IP = 0, 25 °C"
+        },
+        "output_noise_pp": {
+          "label": "Output noise peak-to-peak",
+          "value": 40,
+          "unit": "mVpp",
+          "notes": "< 40 mVpp, DC…20 MHz"
+        },
+        "accuracy_total_error": {
+          "label": "Total error at 25 °C",
+          "value": 1,
+          "unit": "% of IPN",
+          "notes": "≤ ±1 % of IPN (excludes offset)"
+        },
+        "bandwidth_3db": {
+          "label": "Bandwidth (-3 dB)",
+          "value": 240,
+          "unit": "kHz",
+          "notes": "DC…240 kHz, small signal only"
+        },
+        "mass": {
+          "label": "Mass",
+          "value": 55,
+          "unit": "g",
+          "notes": "Mass 55 g (family value); overall dimensions are only in the drawing (not readable through the text fetch)"
+        }
+      }
+    },
+    "reference.lem.hlsr-50-p": {
+      "source_name": "LEM HLSR-P series datasheet Version 13 (2025-11-12) + HLSR 50-P product page",
+      "source_url": "https://www.lem.com/sites/default/files/products_datasheets/hlsr-p_series.pdf",
+      "revision": "Version 13, 12 November 2025",
+      "parameters": {
+        "offset_voltage_max": {
+          "label": "Electrical offset voltage max",
+          "value": 5,
+          "unit": "mV",
+          "notes": "VOE min −5 mV, max +5 mV at IP = 0, Uref = 2.5 V (typ not specified)"
+        },
+        "output_noise_pp_dc_10khz": {
+          "label": "Output noise peak-to-peak DC–10 kHz",
+          "value": 4.3,
+          "unit": "mVpp",
+          "notes": "4.3 mVpp, DC to 10 kHz"
+        },
+        "noise_spectral_density": {
+          "label": "Output noise spectral density",
+          "value": 5.6,
+          "unit": "µV/√Hz",
+          "notes": "5.6 µV/√Hz, 100 Hz to 100 kHz"
+        },
+        "bandwidth_3db": {
+          "label": "Bandwidth (-3 dB)",
+          "value": 400,
+          "unit": "kHz",
+          "notes": "400 kHz"
+        },
+        "mass_series": {
+          "label": "Mass (HLSR-P series)",
+          "value": 5,
+          "unit": "g",
+          "notes": "Mass 5 g (series-wide table); dimensions only in the drawing, h = 12 mm stated"
+        }
+      }
+    },
+    "manufacturer.maxon.203113": {
+      "source_name": "maxon catalogue March 2025, GP 42 C planetary gearhead page, p.439",
+      "source_url": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+      "revision": "March 2025",
+      "parameters": {
+        "max_continuous_torque": {
+          "label": "Max. continuous torque",
+          "value": 3.0,
+          "unit": "N m",
+          "notes": "3.0 Nm (203113, ratio 3.5; REFERENCE ONLY: ratio outside the 5-20 binding range)"
+        },
+        "max_intermittent_torque_at_gear_output": {
+          "label": "Max. intermittent torque at gear output",
+          "value": 4.5,
+          "unit": "N m",
+          "notes": "4.5 Nm (203113, ratio 3.5; REFERENCE ONLY: ratio outside the 5-20 binding range)"
+        },
+        "max_efficiency": {
+          "label": "Max. efficiency",
+          "value": 90,
+          "unit": "%",
+          "notes": "90 % (maxon states MAX. efficiency: upper bound)"
+        },
+        "mass": {
+          "label": "Mass",
+          "value": 260,
+          "unit": "g",
+          "notes": "260 g (203113, ratio 3.5; REFERENCE ONLY: ratio outside the 5-20 binding range)"
+        }
+      }
+    },
+    "manufacturer.maxon.203119": {
+      "source_name": "maxon catalogue March 2025, GP 42 C planetary gearhead page, p.439",
+      "source_url": "https://www.maxongroup.com/medias/sys_master/root/9406824972318/GP-42-C.pdf",
+      "revision": "March 2025",
+      "parameters": {
+        "max_continuous_torque": {
+          "label": "Max. continuous torque",
+          "value": 7.5,
+          "unit": "N m",
+          "notes": "7.5 Nm (203119, ratio 26; REFERENCE ONLY: ratio outside the 5-20 binding range)"
+        },
+        "max_intermittent_torque_at_gear_output": {
+          "label": "Max. intermittent torque at gear output",
+          "value": 11.3,
+          "unit": "N m",
+          "notes": "11.3 Nm (203119, ratio 26; REFERENCE ONLY: ratio outside the 5-20 binding range)"
+        },
+        "max_efficiency": {
+          "label": "Max. efficiency",
+          "value": 81,
+          "unit": "%",
+          "notes": "81 % (maxon states MAX. efficiency: upper bound)"
+        },
+        "mass": {
+          "label": "Mass",
+          "value": 360,
+          "unit": "g",
+          "notes": "360 g (203119, ratio 26; REFERENCE ONLY: ratio outside the 5-20 binding range)"
+        }
+      }
+    },
+    "reference.maxon.608148": {
+      "source_name": "maxon catalog March 2021 edition, EC 45 flat Ø43.5 mm brushless 120 W page (EN-21-301)",
+      "source_url": "https://www.maxongroup.com/medias/sys_master/root/8882564300830/EN-21-301.pdf",
+      "revision": "March 2021 edition",
+      "parameters": {
+        "terminal_inductance_phase_to_phase": {
+          "label": "Terminal inductance phase to phase",
+          "value": 0.301,
+          "unit": "mH",
+          "notes": "0.301 mH (608148 column; catalogue p.301, page marked provisional)"
+        },
+        "max_permissible_speed": {
+          "label": "Max. permissible speed",
+          "value": 10000,
+          "unit": "rpm",
+          "notes": "Max. speed 10000 rpm (listed once for the family)"
+        }
+      }
+    },
+    "reference.maxon.ec-45-flat-43-5-mm-brushless-70-w-24-v-w": {
+      "source_name": "maxon catalog March 2021 edition, EC 45 flat Ø43.5 mm brushless 70 W page (EN-21-299)",
+      "source_url": "https://www.maxongroup.com/medias/sys_master/root/8882563186718/EN-21-299.pdf",
+      "revision": "March 2021 edition",
+      "parameters": {
+        "max_permissible_speed": {
+          "label": "Max. permissible speed",
+          "value": 10000,
+          "unit": "rpm",
+          "notes": "Max. permissible speed 10000 rpm (listed once for all windings). Terminal inductance NOT recorded: the text extraction of this page repeated the 120 W column values, so the 70 W winding value could not be confirmed."
+        }
+      }
+    },
+    "manufacturer.maxon.148866": {
+      "source_name": "maxon catalog February 2025 edition, RE 40 Ø40 mm graphite brushes 150 W page (EN-163), column 1",
+      "source_url": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+      "revision": "February 2025 edition",
+      "parameters": {
+        "no_load_speed": {
+          "label": "No load speed",
+          "value": 6920,
+          "unit": "rpm",
+          "notes": "6920 rpm"
+        },
+        "no_load_current": {
+          "label": "No load current",
+          "value": 241,
+          "unit": "mA",
+          "notes": "241 mA"
+        },
+        "nominal_torque": {
+          "label": "Nominal torque (max. continuous torque)",
+          "value": 94.9,
+          "unit": "mNm",
+          "notes": "94.9 mNm"
+        },
+        "nominal_current": {
+          "label": "Nominal current (max. continuous current)",
+          "value": 6,
+          "unit": "A",
+          "notes": "6 A"
+        },
+        "terminal_resistance": {
+          "label": "Terminal resistance",
+          "value": 0.115,
+          "unit": "Ω",
+          "notes": "0.115 Ω"
+        },
+        "terminal_inductance": {
+          "label": "Terminal inductance",
+          "value": 0.024,
+          "unit": "mH",
+          "notes": "0.024 mH"
+        },
+        "torque_constant": {
+          "label": "Torque constant",
+          "value": 16.4,
+          "unit": "mNm/A",
+          "notes": "16.4 mNm/A"
+        },
+        "speed_constant": {
+          "label": "Speed constant",
+          "value": 581,
+          "unit": "rpm/V",
+          "notes": "581 rpm/V"
+        },
+        "rotor_inertia": {
+          "label": "Rotor inertia",
+          "value": 139,
+          "unit": "gcm²",
+          "notes": "139 gcm²"
+        },
+        "mechanical_time_constant": {
+          "label": "Mechanical time constant",
+          "value": 5.89,
+          "unit": "ms",
+          "notes": "5.89 ms"
+        },
+        "max_permissible_speed": {
+          "label": "Max. permissible speed",
+          "value": 12000,
+          "unit": "rpm",
+          "notes": "Max. speed 12000 rpm (mechanical data, all windings)"
+        }
+      }
+    },
+    "manufacturer.maxon.148867": {
+      "source_name": "maxon catalog February 2025 edition, RE 40 Ø40 mm graphite brushes 150 W page (EN-163), column 2",
+      "source_url": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+      "revision": "February 2025 edition",
+      "parameters": {
+        "no_load_speed": {
+          "label": "No load speed",
+          "value": 7580,
+          "unit": "rpm",
+          "notes": "7580 rpm"
+        },
+        "no_load_current": {
+          "label": "No load current",
+          "value": 137,
+          "unit": "mA",
+          "notes": "137 mA"
+        },
+        "nominal_current": {
+          "label": "Nominal current (max. continuous current)",
+          "value": 6,
+          "unit": "A",
+          "notes": "6 A"
+        },
+        "terminal_resistance": {
+          "label": "Terminal resistance",
+          "value": 0.299,
+          "unit": "Ω",
+          "notes": "0.299 Ω"
+        },
+        "terminal_inductance": {
+          "label": "Terminal inductance",
+          "value": 0.082,
+          "unit": "mH",
+          "notes": "0.082 mH"
+        },
+        "torque_constant": {
+          "label": "Torque constant",
+          "value": 30.2,
+          "unit": "mNm/A",
+          "notes": "30.2 mNm/A"
+        },
+        "speed_constant": {
+          "label": "Speed constant",
+          "value": 317,
+          "unit": "rpm/V",
+          "notes": "317 rpm/V"
+        },
+        "rotor_inertia": {
+          "label": "Rotor inertia",
+          "value": 142,
+          "unit": "gcm²",
+          "notes": "142 gcm²"
+        },
+        "mechanical_time_constant": {
+          "label": "Mechanical time constant",
+          "value": 4.67,
+          "unit": "ms",
+          "notes": "4.67 ms"
+        },
+        "max_permissible_speed": {
+          "label": "Max. permissible speed",
+          "value": 12000,
+          "unit": "rpm",
+          "notes": "Max. speed 12000 rpm (mechanical data, all windings)"
+        }
+      }
+    },
+    "manufacturer.maxon.148877": {
+      "source_name": "maxon catalog February 2025 edition, RE 40 Ø40 mm graphite brushes 150 W page (EN-163), column 3",
+      "source_url": "https://www.maxongroup.com/medias/sys_master/root/9398013394974/Cataloge-Page-EN-163.pdf",
+      "revision": "February 2025 edition",
+      "parameters": {
+        "no_load_speed": {
+          "label": "No load speed",
+          "value": 7590,
+          "unit": "rpm",
+          "notes": "7590 rpm"
+        },
+        "no_load_current": {
+          "label": "No load current",
+          "value": 68.6,
+          "unit": "mA",
+          "notes": "68.6 mA"
+        },
+        "nominal_torque": {
+          "label": "Nominal torque (max. continuous torque)",
+          "value": 187,
+          "unit": "mNm",
+          "notes": "187 mNm"
+        },
+        "nominal_current": {
+          "label": "Nominal current (max. continuous current)",
+          "value": 3.17,
+          "unit": "A",
+          "notes": "3.17 A"
+        },
+        "terminal_resistance": {
+          "label": "Terminal resistance",
+          "value": 1.13,
+          "unit": "Ω",
+          "notes": "1.13 Ω"
+        },
+        "terminal_inductance": {
+          "label": "Terminal inductance",
+          "value": 0.33,
+          "unit": "mH",
+          "notes": "0.33 mH"
+        },
+        "torque_constant": {
+          "label": "Torque constant",
+          "value": 60.3,
+          "unit": "mNm/A",
+          "notes": "60.3 mNm/A"
+        },
+        "speed_constant": {
+          "label": "Speed constant",
+          "value": 158,
+          "unit": "rpm/V",
+          "notes": "158 rpm/V"
+        },
+        "rotor_inertia": {
+          "label": "Rotor inertia",
+          "value": 137,
+          "unit": "gcm²",
+          "notes": "137 gcm²"
+        },
+        "mechanical_time_constant": {
+          "label": "Mechanical time constant",
+          "value": 4.28,
+          "unit": "ms",
+          "notes": "4.28 ms"
+        },
+        "max_permissible_speed": {
+          "label": "Max. permissible speed",
+          "value": 12000,
+          "unit": "rpm",
+          "notes": "Max. speed 12000 rpm (mechanical data, all windings)"
+        }
+      }
+    },
+    "reference.kollmorgen.kbms-35x01-a": {
+      "source_name": "Kollmorgen KBM/KBMS Selection Guide KBM-KM_SG_00073 Rev H, KBMS-35X01-A winding A row",
+      "source_url": "https://www.kollmorgen.com/sites/default/files/KBM-KM_SG_00073_RevH_EN-mobile.pdf",
+      "revision": "Rev H",
+      "parameters": {
+        "continuous_stall_current": {
+          "label": "Continuous stall current Ic",
+          "value": 5.41,
+          "unit": "Arms",
+          "notes": "5.41 Arms"
+        },
+        "peak_current": {
+          "label": "Peak current Ip",
+          "value": 21.9,
+          "unit": "Arms",
+          "notes": "21.9 Arms"
+        },
+        "torque_constant": {
+          "label": "Torque constant Kt",
+          "value": 2.37,
+          "unit": "Nm/Arms",
+          "notes": "2.37 Nm/Arms (±10%)"
+        },
+        "back_emf_constant": {
+          "label": "Back EMF constant Kb",
+          "value": 144,
+          "unit": "Vrms/kRPM",
+          "notes": "144 Vrms/kRPM (±10%)"
+        },
+        "resistance_line_line": {
+          "label": "Resistance line-to-line Rm",
+          "value": 4.13,
+          "unit": "Ω",
+          "notes": "4.13 Ohms (±10%)"
+        },
+        "inductance_line_line": {
+          "label": "Inductance line-to-line Lm",
+          "value": 32,
+          "unit": "mH",
+          "notes": "32 mH"
+        },
+        "rotor_inertia_kbms": {
+          "label": "Rotor inertia Jm (KBMS)",
+          "value": 0.00217,
+          "unit": "kg-m²",
+          "notes": "2.17E-3 kg-m²"
+        },
+        "speed_at_rated_power": {
+          "label": "Speed at rated power",
+          "value": 2700,
+          "unit": "rpm",
+          "notes": "2700 RPM (not a maximum speed; max speed not stated)"
+        }
+      }
+    },
+    "reference.kollmorgen.kbms-43x02-a": {
+      "source_name": "Kollmorgen KBM/KBMS Selection Guide KBM-KM_SG_00073 Rev H, KBMS-43X02-A winding A row",
+      "source_url": "https://www.kollmorgen.com/sites/default/files/KBM-KM_SG_00073_RevH_EN-mobile.pdf",
+      "revision": "Rev H",
+      "parameters": {
+        "continuous_stall_current": {
+          "label": "Continuous stall current Ic",
+          "value": 5.1,
+          "unit": "Arms",
+          "notes": "5.10 Arms"
+        },
+        "peak_current": {
+          "label": "Peak current Ip",
+          "value": 18.0,
+          "unit": "Arms",
+          "notes": "18.0 Arms"
+        },
+        "torque_constant": {
+          "label": "Torque constant Kt",
+          "value": 2.31,
+          "unit": "Nm/Arms",
+          "notes": "2.31 Nm/Arms (±10%)"
+        },
+        "back_emf_constant": {
+          "label": "Back EMF constant Kb",
+          "value": 139.3,
+          "unit": "Vrms/kRPM",
+          "notes": "139.3 Vrms/kRPM (±10%)"
+        },
+        "resistance_line_line": {
+          "label": "Resistance line-to-line Rm",
+          "value": 3.55,
+          "unit": "Ω",
+          "notes": "3.55 Ohms (±10%)"
+        },
+        "inductance_line_line": {
+          "label": "Inductance line-to-line Lm",
+          "value": 12,
+          "unit": "mH",
+          "notes": "12 mH"
+        },
+        "rotor_inertia_kbms": {
+          "label": "Rotor inertia Jm (KBMS)",
+          "value": 0.00373,
+          "unit": "kg-m²",
+          "notes": "3.73E-3 kg-m²"
+        },
+        "speed_at_rated_power": {
+          "label": "Speed at rated power",
+          "value": 3000,
+          "unit": "rpm",
+          "notes": "3000 RPM (not a maximum speed; max speed not stated)"
+        }
+      }
+    }
+  },
+  "not_found": {
+    "reference.heidenhain.768295-03": "System accuracy of the ECN 1313 is not stated on the official product page; the brochure page that carries it was not readable through the text fetch; non-official mirrors were not used.",
+    "reference.kollmorgen.akm2g-32e": "Kt, Ke, R, L and continuous current are not in the readable part of the AKM2G selection guide; voltage class 240 Vac.",
+    "reference.kollmorgen.akm2g-42e": "same as AKM2G-32E",
+    "reference.maxon.ec-45-flat-43-5-mm-brushless-70-w-24-v-w": "terminal inductance: extraction ambiguous (see parameters note)",
+    "manufacturer.renishaw.resolute": "counts/rev and accuracy depend on the ordered scale ring (diameter, RESA/REXA) and the readhead interface/resolution option; the family record names neither -> UNKNOWN, never filled",
+    "manufacturer.renishaw.tonic": "counts/rev and accuracy depend on the ordered scale ring (RESM/REXM diameter) and the readhead interface/resolution option; the family record names neither -> UNKNOWN, never filled",
+    "reference.renishaw.aksim-2-off-axis-rotary-absolute-magneti": "family record: resolution 17–20 bit options, exact variant not identified",
+    "reference.netzer-precision-p.ds-58-absolute-rotary-electric-encoder": "resolution stated as a range of options; exact variant not identified; accuracy figures are nominal/extended",
+    "manufacturer.lem.hass-50-s": "overall dimensions only in the datasheet drawing (not readable) → mechanical envelope not verified",
+    "manufacturer.lem.hass-100-s": "same as HASS 50-S",
+    "manufacturer.lem.hass-200-s": "same as HASS 50-S",
+    "reference.lem.hlsr-50-p": "overall dimensions only in the drawing (h = 12 mm stated) → mechanical envelope not verified",
+    "reference.allegro-microsyste.acs37002lmabtr-050b5-m": "MA (SOICW-16) package outline not readable through the text fetch → mechanical envelope not verified"
+  }
+}

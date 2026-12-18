@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "asset_id": "antenna.intellian-v100nx-ku",
+  "version": "1.0.0",
+  "kind": "AntennaDefinition",
+  "name": "Intellian v100NX Ku factual reference (not dynamic model)",
+  "provenance": {
+    "schema_version": 1,
+    "classification": "MANUFACTURER_DATA",
+    "source": "Intellian v100NX Ku variant public specifications",
+    "source_url_or_doi": "https://intelliantech.com/en/products/nx-maritime-vsat/v100nx",
+    "retrieved_utc": null,
+    "license": "Factual specification transcription only; no source media redistribution",
+    "units": "SI: m and Hz",
+    "coordinate_convention": null,
+    "scale": null,
+    "processing_history": [
+      "Retrieved 2026-09-14; exact time not recorded",
+      "Ku column only: reflector cm to m; TX/RX GHz to Hz; no Ka variant mixing",
+      "Unpublished drive, inertia, pointing accuracy, polarization and axis limits remain null"
+    ],
+    "validation_evidence": []
+  },
+  "dependencies": [],
+  "payloads": [
+    {
+      "schema_version": 1,
+      "path": "intellian-v100nx-ku.json",
+      "sha256": "be553e58650d3fa2c5baedd1008af94e3e7edccd464ddd7ac7a2ac2914d67e9b",
+      "format": "marinesat.antenna-reference.v1"
+    }
+  ],
+  "capabilities": {},
+  "requires": {},
+  "component_definition_ids": [],
+  "execution_status": "DESCRIPTOR_ONLY"
+}

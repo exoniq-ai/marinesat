@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "constellation": {
+    "schema_version": 1,
+    "asset_id": "constellation.iridium-next-handover-fixture",
+    "version": "1.0.0",
+    "kind": "ConstellationDefinition"
+  },
+  "members": [
+    {
+      "schema_version": 1,
+      "satellite": {
+        "schema_version": 1,
+        "asset_id": "satellite.iridium-121",
+        "version": "1.0.0",
+        "kind": "SatelliteDefinition"
+      },
+      "rank_priority": 0
+    },
+    {
+      "schema_version": 1,
+      "satellite": {
+        "schema_version": 1,
+        "asset_id": "satellite.iridium-118",
+        "version": "1.0.0",
+        "kind": "SatelliteDefinition"
+      },
+      "rank_priority": 1
+    }
+  ],
+  "elevation_mask_rad": 0.0,
+  "ranking": "HIGHEST_ELEVATION",
+  "handover": "KEEP_WHILE_VISIBLE_ELSE_HIGHEST",
+  "provenance": {
+    "schema_version": 1,
+    "classification": "PUBLISHED_MODEL",
+    "source": "Two-member Iridium NEXT engineering subset from the same Celestrak catalog",
+    "source_url_or_doi": "https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium-NEXT&FORMAT=tle",
+    "retrieved_utc": "2026-09-15T10:54:00+00:00",
+    "license": "Public GP element sets via Celestrak; not a MarineSat-authored ephemeris; not timeless truth",
+    "units": null,
+    "coordinate_convention": "SGP4 TEME of date; see docs/ORBIT_FRAME_CONVENTIONS.md",
+    "scale": null,
+    "processing_history": [
+      "Selected IRIDIUM 121 then IRIDIUM 118 because a natural KEEP_WHILE_VISIBLE handover occurs at 2026-09-14T08:43:55Z from 36N 30E when simulation starts 2026-09-14T08:42:15Z",
+      "Not the full Iridium constellation and not a service-availability claim"
+    ],
+    "validation_evidence": []
+  },
+  "default_simulation_start_utc": "2026-09-14T08:42:15Z"
+}

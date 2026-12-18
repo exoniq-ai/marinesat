@@ -1,0 +1,11 @@
+{
+  "source": "Celestrak GP group Iridium NEXT (public NORAD two-line elements)",
+  "source_url_or_doi": "https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium-NEXT&FORMAT=tle",
+  "retrieved_utc": "2026-09-15T10:54:00+00:00",
+  "sha256": "c51be5cce923cd1d915cac8f37fd0d2756adf186850553c5a68fe2b054483134",
+  "bytes": 13440,
+  "format": "3LE",
+  "group": "iridium-NEXT",
+  "sgp4": "sgp4==2.25 MIT Brandon Rhodes",
+  "polar_motion": "NOT_MODELED"
+}

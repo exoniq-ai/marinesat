@@ -1,0 +1,88 @@
+{
+  "source": "MSS",
+  "revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "payloads": [
+    {
+      "asset_id": "mss.license",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/LICENSE",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-15T07:53:14.012746+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "LICENSE",
+      "path": "LICENSE",
+      "byte_size": 1071,
+      "sha256": "922bb433450a9e39368009c29db7b07857520b8e3aad20797f5dc082df6dcce1",
+      "format": "text",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    },
+    {
+      "asset_id": "mss.viscous",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/HYDRO/utils/viscous.m",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-15T07:53:14.352632+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "viscous.m",
+      "path": "HYDRO/utils/viscous.m",
+      "byte_size": 3938,
+      "sha256": "f6628bf4f3fde74ee3c3e15c4621368d69501b460a31362cd3e382842a3fbd72",
+      "format": "m",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    },
+    {
+      "asset_id": "mss.veres2vessel",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/HYDRO/veres2vessel.m",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-15T07:53:14.789224+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "veres2vessel.m",
+      "path": "HYDRO/veres2vessel.m",
+      "byte_size": 6563,
+      "sha256": "e33286c6fdccb9fc675de4530014046c7e093c250c840e1e0395ec4567bac872",
+      "format": "m",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    },
+    {
+      "asset_id": "mss.dp-forcerao",
+      "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/SIMULINK/mssWamitShipXTemplates/DP_ForceRAO.slx",
+      "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+      "retrieved_utc": "2026-09-15T07:53:15.607951+00:00",
+      "license": "MIT (repository LICENSE retained)",
+      "original_filename": "DP_ForceRAO.slx",
+      "path": "SIMULINK/mssWamitShipXTemplates/DP_ForceRAO.slx",
+      "byte_size": 66039,
+      "sha256": "664194b95077c5b38d08ce6398bd2b8dbefb264bc0d5d7f0bb004be00fa0aaa9",
+      "format": "slx",
+      "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+      "processing_history": [
+        "Downloaded source bytes without conversion"
+      ],
+      "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+    }
+  ],
+  "not_distributed": [
+    {
+      "path": "FDI/FDIRadMod.m",
+      "reason": "the file header names Tristan Perez as author and states no licence"
+    }
+  ]
+}

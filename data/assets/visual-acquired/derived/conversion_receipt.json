@@ -1,0 +1,70 @@
+{
+  "retrieved_utc": "2026-09-15T17:48:01Z",
+  "originals": {
+    "sy_carola": {
+      "path": "data\\assets\\visual-acquired\\original\\SY_Carola.stl",
+      "bytes": 25065534,
+      "sha256": "4a2f970daa7e0812cd35e37805eee6292d7dfbfee1178862f987ee84c1aaa4ab",
+      "source": "https://commons.wikimedia.org/wiki/File:SY_Carola_-_3D_model_by_Scottish_Maritime_Museum_-_Sketchfab.stl",
+      "creator": "Scottish Maritime Museum / Scanning The Horizon",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "dish": {
+      "path": "data\\assets\\visual-acquired\\original\\Satelite_Dish_Large.stl",
+      "bytes": 335665,
+      "sha256": "c3295c2b911879d0e9d0cab7bf82c93a97e1eb1d87dd6ca411b73a101ee2cd5e",
+      "source": "https://commons.wikimedia.org/wiki/File:Satelite_Dish_Large.stl",
+      "creator": "RichardEdwards (BlendSwap, Wikimedia reviewed 2019-03-26)",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "label": "GENERIC_MARITIME_VISUAL \u2014 not an OEM product"
+    },
+    "sky_hdr": {
+      "path": "data\\assets\\visual-acquired\\original\\kloofendal_43d_clear_puresky_2k.hdr",
+      "bytes": 4624289,
+      "sha256": "462a3cc63bfcd9fe0299137a0f33f4ade84e237f4cb6115fe46f5ab400693fe6",
+      "source": "https://polyhaven.com/a/kloofendal_43d_clear_puresky",
+      "creator": "Poly Haven (sky-only edit of Kloofendal 43d Clear)",
+      "license": "CC0 1.0",
+      "license_url": "https://polyhaven.com/license"
+    },
+    "sky_jpg": {
+      "path": "data\\assets\\visual-acquired\\original\\kloofendal_43d_clear_puresky_tonemapped.jpg",
+      "bytes": 17733930,
+      "sha256": "56e855ee178284a83923de8cbf6c1b71d25d0b51810ced72873b44c9c7db77cc"
+    }
+  },
+  "derived": {
+    "sy_carola": {
+      "path": "data\\assets\\visual-acquired\\derived\\sy_carola_visual.npz",
+      "sha256": "e64598d3f98566f1db4459a4f11220e620e7ba40917793e3e3315519703b4e2f",
+      "vertices": 214848,
+      "triangles": 71616,
+      "bbox_min": [
+        -8.5,
+        -1.5002835988998413,
+        -2.510894775390625
+      ],
+      "bbox_max": [
+        8.5,
+        2.9123151302337646,
+        2.510894775390625
+      ],
+      "conversion": "binary STL \u2192 longest axis +X, keel down, length 17 m, waterline at 0.34 of height"
+    },
+    "dish": {
+      "path": "data\\assets\\visual-acquired\\derived\\generic_dish_visual.npz",
+      "sha256": "1b37427c1df3c39f0805be498c50bb3a4b2aad1e671c5143a1f083e4cbd1567a",
+      "vertices": 5412,
+      "triangles": 1804,
+      "conversion": "binary STL \u2192 aperture in YZ, boresight +X, diameter 1.4 m visual"
+    },
+    "sky_png": {
+      "path": "src\\marine_sat_sim\\gui\\assets\\environment\\kloofendal_43d_clear_puresky.png",
+      "sha256": "6758aab41928ca1e56caf777586b5bf285b1d422aa73411f51153d5e1879f13a",
+      "conversion": "Poly Haven tonemapped JPG scaled to 4096x2048 PNG for Qt light probe"
+    }
+  },
+  "note": "Visual scale 17 m is independent of the synthetic hydrodynamic oscillator. Not S175."
+}

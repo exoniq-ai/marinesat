@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "asset_id": "visual.satellite.generic-leo-communications-unreal-v1",
+  "version": "1.0.0",
+  "kind": "SatelliteVisualAsset",
+  "name": "GENERIC_LEO_COMMUNICATIONS_SATELLITE_UNREAL_VISUAL_V1",
+  "provenance": {
+    "schema_version": 1,
+    "classification": "VISUAL_ONLY",
+    "source": "MarineSat original parametric mesh; visualization/satellite_geometry.py",
+    "license": "Project-original; no operator logo or proprietary bus geometry",
+    "units": "Unreal centimetres (illustrative dimensions only)",
+    "coordinate_convention": "Local +X is the Earth-facing side. Separate from the GEO mesh. NON_GEOMETRY_MATCHED.",
+    "processing_history": ["Independent visual mesh. Not a scale of the GEO asset. No Iridium geometry claim."],
+    "validation_evidence": []
+  },
+  "capabilities": {
+    "visual_only": "true",
+    "generic_visual": "true",
+    "geometry_matched": "false",
+    "unreal_identity": "GENERIC_LEO_COMMUNICATIONS_SATELLITE_UNREAL_VISUAL_V1",
+    "not_iridium_geometry": "true"
+  }
+}

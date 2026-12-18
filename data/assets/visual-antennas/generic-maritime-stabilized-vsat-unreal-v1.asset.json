@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "asset_id": "visual.antenna.generic-maritime-stabilized-vsat-unreal-v1",
+  "version": "1.0.0",
+  "kind": "AntennaVisualAsset",
+  "name": "GENERIC_MARITIME_STABILIZED_VSAT_UNREAL_VISUAL_V1",
+  "provenance": {
+    "schema_version": 1,
+    "classification": "VISUAL_ONLY",
+    "source": "MarineSat original parametric maritime pedestal; visualization/antenna_geometry.py",
+    "license": "Project-original; no OEM geometry, logo or specification",
+    "units": "Unreal centimetres (illustrative dimensions only)",
+    "coordinate_convention": "X-forward Y-starboard Z-up; vessel root -> mount -> AZ yaw -> EL pitch",
+    "processing_history": ["Independent runtime mesh assembly; no scientific parameter derivation"],
+    "validation_evidence": []
+  },
+  "capabilities": {
+    "visual_only": "true",
+    "unreal_identity": "GENERIC_MARITIME_STABILIZED_VSAT_UNREAL_VISUAL_V1",
+    "actual_plant_az_el": "true",
+    "opaque_radome_option": "true",
+    "scientific_geometry_match": "false"
+  }
+}

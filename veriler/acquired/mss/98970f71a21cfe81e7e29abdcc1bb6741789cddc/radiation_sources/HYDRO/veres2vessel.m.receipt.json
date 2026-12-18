@@ -1,0 +1,19 @@
+{
+  "asset_id": "mss.veres2vessel",
+  "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/HYDRO/veres2vessel.m",
+  "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "retrieved_utc": "2026-09-15T07:53:14.789224+00:00",
+  "license": "MIT (repository LICENSE retained)",
+  "original_filename": "veres2vessel.m",
+  "path": "HYDRO/veres2vessel.m",
+  "byte_size": 6563,
+  "sha256": "e33286c6fdccb9fc675de4530014046c7e093c250c840e1e0395ec4567bac872",
+  "format": "m",
+  "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "processing_history": [
+    "Downloaded source bytes without conversion"
+  ],
+  "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+}

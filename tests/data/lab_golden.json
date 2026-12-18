@@ -1,0 +1,644 @@
+{
+ "note": "written before the Controller Lab change (U0, 2026-11-12) by a scratch script; inputs and outputs recorded together. numpy 2.3.5 / pydantic 2.14.2 / this machine float path for the fingerprints and row hashes. GOLDEN CHANGE 2026-11-12 (G-074): KBMS speed_max VERIFIED→ASSUMED label; values/rows unchanged. Changed pins: resolved_canonical_digest of phase2_aided_cf and full_mixed, fingerprints phase2_aided_cf_recomputed and new_project_full_mixed, rows.travel_aware_design_kbms.fingerprint. phase2_aided_cf_sealed keeps the historical 514a... value.",
+ "numpy": "2.3.5",
+ "axis_control_spec": {
+  "default": {
+   "input": {},
+   "python_repr": "{'kind': 'HISTORICAL_PID', 'gains': None, 'design': None, 'az_unwrap': 'OFF', 'stop_aware_anti_windup': False, 'keep_out_rad': 0.03490658503988659, 'hysteresis_rad': 0.017453292519943295}",
+   "json_mode": "{\"kind\": \"HISTORICAL_PID\", \"gains\": null, \"design\": null, \"az_unwrap\": \"OFF\", \"stop_aware_anti_windup\": false, \"keep_out_rad\": 0.03490658503988659, \"hysteresis_rad\": 0.017453292519943295}",
+   "model_dump_json": "{\"kind\":\"HISTORICAL_PID\",\"gains\":null,\"design\":null,\"az_unwrap\":\"OFF\",\"stop_aware_anti_windup\":false,\"keep_out_rad\":0.03490658503988659,\"hysteresis_rad\":0.017453292519943295}"
+  },
+  "travel_aware": {
+   "input": {
+    "kind": "TRAVEL_AWARE_PID",
+    "az_unwrap": "TRAVEL_AWARE",
+    "stop_aware_anti_windup": true
+   },
+   "python_repr": "{'kind': 'TRAVEL_AWARE_PID', 'gains': None, 'design': None, 'az_unwrap': 'TRAVEL_AWARE', 'stop_aware_anti_windup': True, 'keep_out_rad': 0.03490658503988659, 'hysteresis_rad': 0.017453292519943295}",
+   "json_mode": "{\"kind\": \"TRAVEL_AWARE_PID\", \"gains\": null, \"design\": null, \"az_unwrap\": \"TRAVEL_AWARE\", \"stop_aware_anti_windup\": true, \"keep_out_rad\": 0.03490658503988659, \"hysteresis_rad\": 0.017453292519943295}",
+   "model_dump_json": "{\"kind\":\"TRAVEL_AWARE_PID\",\"gains\":null,\"design\":null,\"az_unwrap\":\"TRAVEL_AWARE\",\"stop_aware_anti_windup\":true,\"keep_out_rad\":0.03490658503988659,\"hysteresis_rad\":0.017453292519943295}"
+  },
+  "travel_aware_gains": {
+   "input": {
+    "kind": "TRAVEL_AWARE_PID",
+    "az_unwrap": "TRAVEL_AWARE",
+    "stop_aware_anti_windup": true,
+    "gains": {
+     "kp": 219.56962025316454,
+     "ki": 516.745100973704,
+     "kd": 1.2115936689453217,
+     "lower": -831.384387633061,
+     "upper": 831.384387633061
+    }
+   },
+   "python_repr": "{'kind': 'TRAVEL_AWARE_PID', 'gains': {'kp': 219.56962025316454, 'ki': 516.745100973704, 'kd': 1.2115936689453217, 'lower': -831.384387633061, 'upper': 831.384387633061}, 'design': None, 'az_unwrap': 'TRAVEL_AWARE', 'stop_aware_anti_windup': True, 'keep_out_rad': 0.03490658503988659, 'hysteresis_rad': 0.017453292519943295}",
+   "json_mode": "{\"kind\": \"TRAVEL_AWARE_PID\", \"gains\": {\"kp\": 219.56962025316454, \"ki\": 516.745100973704, \"kd\": 1.2115936689453217, \"lower\": -831.384387633061, \"upper\": 831.384387633061}, \"design\": null, \"az_unwrap\": \"TRAVEL_AWARE\", \"stop_aware_anti_windup\": true, \"keep_out_rad\": 0.03490658503988659, \"hysteresis_rad\": 0.017453292519943295}",
+   "model_dump_json": "{\"kind\":\"TRAVEL_AWARE_PID\",\"gains\":{\"kp\":219.56962025316454,\"ki\":516.745100973704,\"kd\":1.2115936689453217,\"lower\":-831.384387633061,\"upper\":831.384387633061},\"design\":null,\"az_unwrap\":\"TRAVEL_AWARE\",\"stop_aware_anti_windup\":true,\"keep_out_rad\":0.03490658503988659,\"hysteresis_rad\":0.017453292519943295}"
+  },
+  "historical_design": {
+   "input": {
+    "design": {}
+   },
+   "python_repr": "{'kind': 'HISTORICAL_PID', 'gains': None, 'design': {'stiffness_Nm_rad': 600.0, 'zeta': 0.7, 'min_zeta': 0.5, 'stiffness_floor_Nm_rad': 100.0}, 'az_unwrap': 'OFF', 'stop_aware_anti_windup': False, 'keep_out_rad': 0.03490658503988659, 'hysteresis_rad': 0.017453292519943295}",
+   "json_mode": "{\"kind\": \"HISTORICAL_PID\", \"gains\": null, \"design\": {\"stiffness_Nm_rad\": 600.0, \"zeta\": 0.7, \"min_zeta\": 0.5, \"stiffness_floor_Nm_rad\": 100.0}, \"az_unwrap\": \"OFF\", \"stop_aware_anti_windup\": false, \"keep_out_rad\": 0.03490658503988659, \"hysteresis_rad\": 0.017453292519943295}",
+   "model_dump_json": "{\"kind\":\"HISTORICAL_PID\",\"gains\":null,\"design\":{\"stiffness_Nm_rad\":600.0,\"zeta\":0.7,\"min_zeta\":0.5,\"stiffness_floor_Nm_rad\":100.0},\"az_unwrap\":\"OFF\",\"stop_aware_anti_windup\":false,\"keep_out_rad\":0.03490658503988659,\"hysteresis_rad\":0.017453292519943295}"
+  },
+  "travel_custom_bands": {
+   "input": {
+    "kind": "TRAVEL_AWARE_PID",
+    "keep_out_rad": 0.05,
+    "hysteresis_rad": 0.02
+   },
+   "python_repr": "{'kind': 'TRAVEL_AWARE_PID', 'gains': None, 'design': None, 'az_unwrap': 'OFF', 'stop_aware_anti_windup': False, 'keep_out_rad': 0.05, 'hysteresis_rad': 0.02}",
+   "json_mode": "{\"kind\": \"TRAVEL_AWARE_PID\", \"gains\": null, \"design\": null, \"az_unwrap\": \"OFF\", \"stop_aware_anti_windup\": false, \"keep_out_rad\": 0.05, \"hysteresis_rad\": 0.02}",
+   "model_dump_json": "{\"kind\":\"TRAVEL_AWARE_PID\",\"gains\":null,\"design\":null,\"az_unwrap\":\"OFF\",\"stop_aware_anti_windup\":false,\"keep_out_rad\":0.05,\"hysteresis_rad\":0.02}"
+  }
+ },
+ "advanced_spec": {
+  "default": {
+   "input": {},
+   "python_repr": "{'schema_id': 'marinesat.advanced-spec.v1', 'az': {'motor': None, 'drive': {'model': 'AUTO', 'bus_voltage_V': None, 'supply_line_line_rms_V': None, 'thermal_window_s': None}, 'gear': None, 'encoder': None, 'controller': None}, 'el': {'motor': None, 'drive': {'model': 'AUTO', 'bus_voltage_V': None, 'supply_line_line_rms_V': None, 'thermal_window_s': None}, 'gear': None, 'encoder': None, 'controller': None}, 'estimator': None, 'numerics': {'integrator': 'AUTO', 'substeps': None}}",
+   "json_mode": "{\"schema_id\": \"marinesat.advanced-spec.v1\", \"az\": {\"motor\": null, \"drive\": {\"model\": \"AUTO\", \"bus_voltage_V\": null, \"supply_line_line_rms_V\": null, \"thermal_window_s\": null}, \"gear\": null, \"encoder\": null, \"controller\": null}, \"el\": {\"motor\": null, \"drive\": {\"model\": \"AUTO\", \"bus_voltage_V\": null, \"supply_line_line_rms_V\": null, \"thermal_window_s\": null}, \"gear\": null, \"encoder\": null, \"controller\": null}, \"estimator\": null, \"numerics\": {\"integrator\": \"AUTO\", \"substeps\": null}}",
+   "model_dump_json": "{\"schema_id\":\"marinesat.advanced-spec.v1\",\"az\":{\"motor\":null,\"drive\":{\"model\":\"AUTO\",\"bus_voltage_V\":null,\"supply_line_line_rms_V\":null,\"thermal_window_s\":null},\"gear\":null,\"encoder\":null,\"controller\":null},\"el\":{\"motor\":null,\"drive\":{\"model\":\"AUTO\",\"bus_voltage_V\":null,\"supply_line_line_rms_V\":null,\"thermal_window_s\":null},\"gear\":null,\"encoder\":null,\"controller\":null},\"estimator\":null,\"numerics\":{\"integrator\":\"AUTO\",\"substeps\":null}}",
+   "resolved_canonical_digest": "a3717cec749fcd2e8369583854ff36c1898551aa16a9e2fa8df8019a3872f4fb"
+  },
+  "controllers": {
+   "input": {
+    "az": {
+     "controller": {
+      "kind": "TRAVEL_AWARE_PID",
+      "az_unwrap": "TRAVEL_AWARE",
+      "stop_aware_anti_windup": true
+     }
+    },
+    "el": {
+     "controller": {
+      "kind": "TRAVEL_AWARE_PID",
+      "stop_aware_anti_windup": true
+     }
+    }
+   },
+   "python_repr": "{'schema_id': 'marinesat.advanced-spec.v1', 'az': {'motor': None, 'drive': {'model': 'AUTO', 'bus_voltage_V': None, 'supply_line_line_rms_V': None, 'thermal_window_s': None}, 'gear': None, 'encoder': None, 'controller': {'kind': 'TRAVEL_AWARE_PID', 'gains': None, 'design': None, 'az_unwrap': 'TRAVEL_AWARE', 'stop_aware_anti_windup': True, 'keep_out_rad': 0.03490658503988659, 'hysteresis_rad': 0.017453292519943295}}, 'el': {'motor': None, 'drive': {'model': 'AUTO', 'bus_voltage_V': None, 'supply_line_line_rms_V': None, 'thermal_window_s': None}, 'gear': None, 'encoder': None, 'controller': {'kind': 'TRAVEL_AWARE_PID', 'gains': None, 'design': None, 'az_unwrap': 'OFF', 'stop_aware_anti_windup': True, 'keep_out_rad': 0.03490658503988659, 'hysteresis_rad': 0.017453292519943295}}, 'estimator': None, 'numerics': {'integrator': 'AUTO', 'substeps': None}}",
+   "json_mode": "{\"schema_id\": \"marinesat.advanced-spec.v1\", \"az\": {\"motor\": null, \"drive\": {\"model\": \"AUTO\", \"bus_voltage_V\": null, \"supply_line_line_rms_V\": null, \"thermal_window_s\": null}, \"gear\": null, \"encoder\": null, \"controller\": {\"kind\": \"TRAVEL_AWARE_PID\", \"gains\": null, \"design\": null, \"az_unwrap\": \"TRAVEL_AWARE\", \"stop_aware_anti_windup\": true, \"keep_out_rad\": 0.03490658503988659, \"hysteresis_rad\": 0.017453292519943295}}, \"el\": {\"motor\": null, \"drive\": {\"model\": \"AUTO\", \"bus_voltage_V\": null, \"supply_line_line_rms_V\": null, \"thermal_window_s\": null}, \"gear\": null, \"encoder\": null, \"controller\": {\"kind\": \"TRAVEL_AWARE_PID\", \"gains\": null, \"design\": null, \"az_unwrap\": \"OFF\", \"stop_aware_anti_windup\": true, \"keep_out_rad\": 0.03490658503988659, \"hysteresis_rad\": 0.017453292519943295}}, \"estimator\": null, \"numerics\": {\"integrator\": \"AUTO\", \"substeps\": null}}",
+   "model_dump_json": "{\"schema_id\":\"marinesat.advanced-spec.v1\",\"az\":{\"motor\":null,\"drive\":{\"model\":\"AUTO\",\"bus_voltage_V\":null,\"supply_line_line_rms_V\":null,\"thermal_window_s\":null},\"gear\":null,\"encoder\":null,\"controller\":{\"kind\":\"TRAVEL_AWARE_PID\",\"gains\":null,\"design\":null,\"az_unwrap\":\"TRAVEL_AWARE\",\"stop_aware_anti_windup\":true,\"keep_out_rad\":0.03490658503988659,\"hysteresis_rad\":0.017453292519943295}},\"el\":{\"motor\":null,\"drive\":{\"model\":\"AUTO\",\"bus_voltage_V\":null,\"supply_line_line_rms_V\":null,\"thermal_window_s\":null},\"gear\":null,\"encoder\":null,\"controller\":{\"kind\":\"TRAVEL_AWARE_PID\",\"gains\":null,\"design\":null,\"az_unwrap\":\"OFF\",\"stop_aware_anti_windup\":true,\"keep_out_rad\":0.03490658503988659,\"hysteresis_rad\":0.017453292519943295}},\"estimator\":null,\"numerics\":{\"integrator\":\"AUTO\",\"substeps\":null}}",
+   "resolved_canonical_digest": "ac3ce7874654ce91df72a0462de0e64b2f62ec05e0e9786892ff05c6b3484689"
+  },
+  "phase2_aided_cf": {
+   "input": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": {
+      "record_id": "reference.kollmorgen.kbms-35x01-a",
+      "fidelity": "AUTO",
+      "overrides": {}
+     },
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": 480.0,
+      "thermal_window_s": null
+     },
+     "gear": {
+      "record_id": "reference.neugart.ple080-i-5",
+      "ratio": null,
+      "ratio_reason": null,
+      "inertia": "ON",
+      "efficiency": "OFF"
+     },
+     "encoder": null,
+     "controller": {
+      "kind": "HISTORICAL_PID",
+      "gains": null,
+      "design": {
+       "stiffness_Nm_rad": 600.0,
+       "zeta": 0.7,
+       "min_zeta": 0.5,
+       "stiffness_floor_Nm_rad": 100.0
+      },
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295
+     }
+    },
+    "el": {
+     "motor": {
+      "record_id": "reference.kollmorgen.kbms-35x01-a",
+      "fidelity": "AUTO",
+      "overrides": {}
+     },
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": 480.0,
+      "thermal_window_s": null
+     },
+     "gear": {
+      "record_id": "reference.neugart.ple080-i-5",
+      "ratio": null,
+      "ratio_reason": null,
+      "inertia": "ON",
+      "efficiency": "OFF"
+     },
+     "encoder": null,
+     "controller": {
+      "kind": "HISTORICAL_PID",
+      "gains": null,
+      "design": {
+       "stiffness_Nm_rad": 600.0,
+       "zeta": 0.7,
+       "min_zeta": 0.5,
+       "stiffness_floor_Nm_rad": 100.0
+      },
+      "az_unwrap": "OFF",
+      "stop_aware_anti_windup": false,
+      "keep_out_rad": 0.03490658503988659,
+      "hysteresis_rad": 0.017453292519943295
+     }
+    },
+    "estimator": {
+     "kind": "AIDED_CF",
+     "tau_s": 5.0,
+     "ki": null,
+     "accel_aid": "SIMULATED_SHIP_KINEMATICS",
+     "accel_aid_error_fraction": 0.1,
+     "init": "AIDED_ALIGNMENT",
+     "ideal_command_columns": true
+    },
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   },
+   "python_repr": "{'schema_id': 'marinesat.advanced-spec.v1', 'az': {'motor': {'record_id': 'reference.kollmorgen.kbms-35x01-a', 'fidelity': 'AUTO', 'overrides': {}}, 'drive': {'model': 'AUTO', 'bus_voltage_V': None, 'supply_line_line_rms_V': 480.0, 'thermal_window_s': None}, 'gear': {'record_id': 'reference.neugart.ple080-i-5', 'ratio': None, 'ratio_reason': None, 'inertia': 'ON', 'efficiency': 'OFF'}, 'encoder': None, 'controller': {'kind': 'HISTORICAL_PID', 'gains': None, 'design': {'stiffness_Nm_rad': 600.0, 'zeta': 0.7, 'min_zeta': 0.5, 'stiffness_floor_Nm_rad': 100.0}, 'az_unwrap': 'OFF', 'stop_aware_anti_windup': False, 'keep_out_rad': 0.03490658503988659, 'hysteresis_rad': 0.017453292519943295}}, 'el': {'motor': {'record_id': 'reference.kollmorgen.kbms-35x01-a', 'fidelity': 'AUTO', 'overrides': {}}, 'drive': {'model': 'AUTO', 'bus_voltage_V': None, 'supply_line_line_rms_V': 480.0, 'thermal_window_s': None}, 'gear': {'record_id': 'reference.neugart.ple080-i-5', 'ratio': None, 'ratio_reason': None, 'inertia': 'ON', 'efficiency': 'OFF'}, 'encoder': None, 'controller': {'kind': 'HISTORICAL_PID', 'gains': None, 'design': {'stiffness_Nm_rad': 600.0, 'zeta': 0.7, 'min_zeta': 0.5, 'stiffness_floor_Nm_rad': 100.0}, 'az_unwrap': 'OFF', 'stop_aware_anti_windup': False, 'keep_out_rad': 0.03490658503988659, 'hysteresis_rad': 0.017453292519943295}}, 'estimator': {'kind': 'AIDED_CF', 'tau_s': 5.0, 'ki': None, 'accel_aid': 'SIMULATED_SHIP_KINEMATICS', 'accel_aid_error_fraction': 0.1, 'init': 'AIDED_ALIGNMENT', 'ideal_command_columns': True}, 'numerics': {'integrator': 'AUTO', 'substeps': None}}",
+   "json_mode": "{\"schema_id\": \"marinesat.advanced-spec.v1\", \"az\": {\"motor\": {\"record_id\": \"reference.kollmorgen.kbms-35x01-a\", \"fidelity\": \"AUTO\", \"overrides\": {}}, \"drive\": {\"model\": \"AUTO\", \"bus_voltage_V\": null, \"supply_line_line_rms_V\": 480.0, \"thermal_window_s\": null}, \"gear\": {\"record_id\": \"reference.neugart.ple080-i-5\", \"ratio\": null, \"ratio_reason\": null, \"inertia\": \"ON\", \"efficiency\": \"OFF\"}, \"encoder\": null, \"controller\": {\"kind\": \"HISTORICAL_PID\", \"gains\": null, \"design\": {\"stiffness_Nm_rad\": 600.0, \"zeta\": 0.7, \"min_zeta\": 0.5, \"stiffness_floor_Nm_rad\": 100.0}, \"az_unwrap\": \"OFF\", \"stop_aware_anti_windup\": false, \"keep_out_rad\": 0.03490658503988659, \"hysteresis_rad\": 0.017453292519943295}}, \"el\": {\"motor\": {\"record_id\": \"reference.kollmorgen.kbms-35x01-a\", \"fidelity\": \"AUTO\", \"overrides\": {}}, \"drive\": {\"model\": \"AUTO\", \"bus_voltage_V\": null, \"supply_line_line_rms_V\": 480.0, \"thermal_window_s\": null}, \"gear\": {\"record_id\": \"reference.neugart.ple080-i-5\", \"ratio\": null, \"ratio_reason\": null, \"inertia\": \"ON\", \"efficiency\": \"OFF\"}, \"encoder\": null, \"controller\": {\"kind\": \"HISTORICAL_PID\", \"gains\": null, \"design\": {\"stiffness_Nm_rad\": 600.0, \"zeta\": 0.7, \"min_zeta\": 0.5, \"stiffness_floor_Nm_rad\": 100.0}, \"az_unwrap\": \"OFF\", \"stop_aware_anti_windup\": false, \"keep_out_rad\": 0.03490658503988659, \"hysteresis_rad\": 0.017453292519943295}}, \"estimator\": {\"kind\": \"AIDED_CF\", \"tau_s\": 5.0, \"ki\": null, \"accel_aid\": \"SIMULATED_SHIP_KINEMATICS\", \"accel_aid_error_fraction\": 0.1, \"init\": \"AIDED_ALIGNMENT\", \"ideal_command_columns\": true}, \"numerics\": {\"integrator\": \"AUTO\", \"substeps\": null}}",
+   "model_dump_json": "{\"schema_id\":\"marinesat.advanced-spec.v1\",\"az\":{\"motor\":{\"record_id\":\"reference.kollmorgen.kbms-35x01-a\",\"fidelity\":\"AUTO\",\"overrides\":{}},\"drive\":{\"model\":\"AUTO\",\"bus_voltage_V\":null,\"supply_line_line_rms_V\":480.0,\"thermal_window_s\":null},\"gear\":{\"record_id\":\"reference.neugart.ple080-i-5\",\"ratio\":null,\"ratio_reason\":null,\"inertia\":\"ON\",\"efficiency\":\"OFF\"},\"encoder\":null,\"controller\":{\"kind\":\"HISTORICAL_PID\",\"gains\":null,\"design\":{\"stiffness_Nm_rad\":600.0,\"zeta\":0.7,\"min_zeta\":0.5,\"stiffness_floor_Nm_rad\":100.0},\"az_unwrap\":\"OFF\",\"stop_aware_anti_windup\":false,\"keep_out_rad\":0.03490658503988659,\"hysteresis_rad\":0.017453292519943295}},\"el\":{\"motor\":{\"record_id\":\"reference.kollmorgen.kbms-35x01-a\",\"fidelity\":\"AUTO\",\"overrides\":{}},\"drive\":{\"model\":\"AUTO\",\"bus_voltage_V\":null,\"supply_line_line_rms_V\":480.0,\"thermal_window_s\":null},\"gear\":{\"record_id\":\"reference.neugart.ple080-i-5\",\"ratio\":null,\"ratio_reason\":null,\"inertia\":\"ON\",\"efficiency\":\"OFF\"},\"encoder\":null,\"controller\":{\"kind\":\"HISTORICAL_PID\",\"gains\":null,\"design\":{\"stiffness_Nm_rad\":600.0,\"zeta\":0.7,\"min_zeta\":0.5,\"stiffness_floor_Nm_rad\":100.0},\"az_unwrap\":\"OFF\",\"stop_aware_anti_windup\":false,\"keep_out_rad\":0.03490658503988659,\"hysteresis_rad\":0.017453292519943295}},\"estimator\":{\"kind\":\"AIDED_CF\",\"tau_s\":5.0,\"ki\":null,\"accel_aid\":\"SIMULATED_SHIP_KINEMATICS\",\"accel_aid_error_fraction\":0.1,\"init\":\"AIDED_ALIGNMENT\",\"ideal_command_columns\":true},\"numerics\":{\"integrator\":\"AUTO\",\"substeps\":null}}",
+   "resolved_canonical_digest": "28c6c6691957bfd84a0cb6b3e75625a452a8499de6da47c51a7af96c60299b60"
+  },
+  "full_mixed": {
+   "input": {
+    "az": {
+     "motor": {
+      "record_id": "manufacturer.maxon.148877",
+      "fidelity": "A"
+     },
+     "drive": {
+      "bus_voltage_V": 48.0
+     },
+     "gear": {
+      "ratio": 50.0,
+      "ratio_reason": "golden case"
+     },
+     "encoder": {
+      "noise_std_rad": 1e-05,
+      "noise_reason": "golden case"
+     },
+     "controller": {
+      "kind": "TRAVEL_AWARE_PID",
+      "az_unwrap": "TRAVEL_AWARE",
+      "stop_aware_anti_windup": true,
+      "design": {
+       "stiffness_Nm_rad": 400.0
+      }
+     }
+    },
+    "el": {
+     "motor": {
+      "record_id": "reference.kollmorgen.kbms-35x01-a",
+      "fidelity": "B"
+     },
+     "drive": {
+      "supply_line_line_rms_V": 480.0
+     },
+     "gear": {
+      "record_id": "reference.neugart.ple080-i-5"
+     },
+     "controller": {
+      "kind": "TRAVEL_AWARE_PID",
+      "stop_aware_anti_windup": true,
+      "gains": {
+       "kp": 600.0,
+       "ki": 60.0,
+       "kd": 20.0,
+       "lower": -10.0,
+       "upper": 10.0
+      }
+     }
+    },
+    "estimator": {
+     "kind": "AIDED_CF"
+    },
+    "numerics": {
+     "integrator": "AUTO"
+    }
+   },
+   "python_repr": "{'schema_id': 'marinesat.advanced-spec.v1', 'az': {'motor': {'record_id': 'manufacturer.maxon.148877', 'fidelity': 'A', 'overrides': {}}, 'drive': {'model': 'AUTO', 'bus_voltage_V': 48.0, 'supply_line_line_rms_V': None, 'thermal_window_s': None}, 'gear': {'record_id': None, 'ratio': 50.0, 'ratio_reason': 'golden case', 'inertia': 'ON', 'efficiency': 'OFF'}, 'encoder': {'record_id': None, 'resolution_bits': None, 'mounting': 'JOINT', 'noise_std_rad': 1e-05, 'noise_reason': 'golden case'}, 'controller': {'kind': 'TRAVEL_AWARE_PID', 'gains': None, 'design': {'stiffness_Nm_rad': 400.0, 'zeta': 0.7, 'min_zeta': 0.5, 'stiffness_floor_Nm_rad': 100.0}, 'az_unwrap': 'TRAVEL_AWARE', 'stop_aware_anti_windup': True, 'keep_out_rad': 0.03490658503988659, 'hysteresis_rad': 0.017453292519943295}}, 'el': {'motor': {'record_id': 'reference.kollmorgen.kbms-35x01-a', 'fidelity': 'B', 'overrides': {}}, 'drive': {'model': 'AUTO', 'bus_voltage_V': None, 'supply_line_line_rms_V': 480.0, 'thermal_window_s': None}, 'gear': {'record_id': 'reference.neugart.ple080-i-5', 'ratio': None, 'ratio_reason': None, 'inertia': 'ON', 'efficiency': 'OFF'}, 'encoder': None, 'controller': {'kind': 'TRAVEL_AWARE_PID', 'gains': {'kp': 600.0, 'ki': 60.0, 'kd': 20.0, 'lower': -10.0, 'upper': 10.0}, 'design': None, 'az_unwrap': 'OFF', 'stop_aware_anti_windup': True, 'keep_out_rad': 0.03490658503988659, 'hysteresis_rad': 0.017453292519943295}}, 'estimator': {'kind': 'AIDED_CF', 'tau_s': 5.0, 'ki': None, 'accel_aid': 'SIMULATED_SHIP_KINEMATICS', 'accel_aid_error_fraction': 0.1, 'init': 'AIDED_ALIGNMENT', 'ideal_command_columns': True}, 'numerics': {'integrator': 'AUTO', 'substeps': None}}",
+   "json_mode": "{\"schema_id\": \"marinesat.advanced-spec.v1\", \"az\": {\"motor\": {\"record_id\": \"manufacturer.maxon.148877\", \"fidelity\": \"A\", \"overrides\": {}}, \"drive\": {\"model\": \"AUTO\", \"bus_voltage_V\": 48.0, \"supply_line_line_rms_V\": null, \"thermal_window_s\": null}, \"gear\": {\"record_id\": null, \"ratio\": 50.0, \"ratio_reason\": \"golden case\", \"inertia\": \"ON\", \"efficiency\": \"OFF\"}, \"encoder\": {\"record_id\": null, \"resolution_bits\": null, \"mounting\": \"JOINT\", \"noise_std_rad\": 1e-05, \"noise_reason\": \"golden case\"}, \"controller\": {\"kind\": \"TRAVEL_AWARE_PID\", \"gains\": null, \"design\": {\"stiffness_Nm_rad\": 400.0, \"zeta\": 0.7, \"min_zeta\": 0.5, \"stiffness_floor_Nm_rad\": 100.0}, \"az_unwrap\": \"TRAVEL_AWARE\", \"stop_aware_anti_windup\": true, \"keep_out_rad\": 0.03490658503988659, \"hysteresis_rad\": 0.017453292519943295}}, \"el\": {\"motor\": {\"record_id\": \"reference.kollmorgen.kbms-35x01-a\", \"fidelity\": \"B\", \"overrides\": {}}, \"drive\": {\"model\": \"AUTO\", \"bus_voltage_V\": null, \"supply_line_line_rms_V\": 480.0, \"thermal_window_s\": null}, \"gear\": {\"record_id\": \"reference.neugart.ple080-i-5\", \"ratio\": null, \"ratio_reason\": null, \"inertia\": \"ON\", \"efficiency\": \"OFF\"}, \"encoder\": null, \"controller\": {\"kind\": \"TRAVEL_AWARE_PID\", \"gains\": {\"kp\": 600.0, \"ki\": 60.0, \"kd\": 20.0, \"lower\": -10.0, \"upper\": 10.0}, \"design\": null, \"az_unwrap\": \"OFF\", \"stop_aware_anti_windup\": true, \"keep_out_rad\": 0.03490658503988659, \"hysteresis_rad\": 0.017453292519943295}}, \"estimator\": {\"kind\": \"AIDED_CF\", \"tau_s\": 5.0, \"ki\": null, \"accel_aid\": \"SIMULATED_SHIP_KINEMATICS\", \"accel_aid_error_fraction\": 0.1, \"init\": \"AIDED_ALIGNMENT\", \"ideal_command_columns\": true}, \"numerics\": {\"integrator\": \"AUTO\", \"substeps\": null}}",
+   "model_dump_json": "{\"schema_id\":\"marinesat.advanced-spec.v1\",\"az\":{\"motor\":{\"record_id\":\"manufacturer.maxon.148877\",\"fidelity\":\"A\",\"overrides\":{}},\"drive\":{\"model\":\"AUTO\",\"bus_voltage_V\":48.0,\"supply_line_line_rms_V\":null,\"thermal_window_s\":null},\"gear\":{\"record_id\":null,\"ratio\":50.0,\"ratio_reason\":\"golden case\",\"inertia\":\"ON\",\"efficiency\":\"OFF\"},\"encoder\":{\"record_id\":null,\"resolution_bits\":null,\"mounting\":\"JOINT\",\"noise_std_rad\":0.00001,\"noise_reason\":\"golden case\"},\"controller\":{\"kind\":\"TRAVEL_AWARE_PID\",\"gains\":null,\"design\":{\"stiffness_Nm_rad\":400.0,\"zeta\":0.7,\"min_zeta\":0.5,\"stiffness_floor_Nm_rad\":100.0},\"az_unwrap\":\"TRAVEL_AWARE\",\"stop_aware_anti_windup\":true,\"keep_out_rad\":0.03490658503988659,\"hysteresis_rad\":0.017453292519943295}},\"el\":{\"motor\":{\"record_id\":\"reference.kollmorgen.kbms-35x01-a\",\"fidelity\":\"B\",\"overrides\":{}},\"drive\":{\"model\":\"AUTO\",\"bus_voltage_V\":null,\"supply_line_line_rms_V\":480.0,\"thermal_window_s\":null},\"gear\":{\"record_id\":\"reference.neugart.ple080-i-5\",\"ratio\":null,\"ratio_reason\":null,\"inertia\":\"ON\",\"efficiency\":\"OFF\"},\"encoder\":null,\"controller\":{\"kind\":\"TRAVEL_AWARE_PID\",\"gains\":{\"kp\":600.0,\"ki\":60.0,\"kd\":20.0,\"lower\":-10.0,\"upper\":10.0},\"design\":null,\"az_unwrap\":\"OFF\",\"stop_aware_anti_windup\":true,\"keep_out_rad\":0.03490658503988659,\"hysteresis_rad\":0.017453292519943295}},\"estimator\":{\"kind\":\"AIDED_CF\",\"tau_s\":5.0,\"ki\":null,\"accel_aid\":\"SIMULATED_SHIP_KINEMATICS\",\"accel_aid_error_fraction\":0.1,\"init\":\"AIDED_ALIGNMENT\",\"ideal_command_columns\":true},\"numerics\":{\"integrator\":\"AUTO\",\"substeps\":null}}",
+   "resolved_canonical_digest": "ee1265ff8ad9bbfda161086f85418543528d9b182190e12a8de3eacb4c6e3bfa"
+  }
+ },
+ "fingerprints": {
+  "phase2_aided_cf_sealed": {
+   "value": "514a3320069f01f3bff741781396692de83f2c7579454a1a75b97e97d10061ea",
+   "source": "tests/test_sensor_aid.py PHASE2_AIDED_FINGERPRINT, sealed in RUN-20261102-012544-bbf31754 (outputs/phase2_20261101/redteam_gui_adv_clean3)"
+  },
+  "phase2_aided_cf_recomputed": {
+   "project": "phase2 config_A_225_15.json",
+   "spec": "phase2_aided_cf",
+   "value": "e399c43329f712ecff6dca920727b61b3edcf19a354cf3b498ce477a7d32efe9"
+  },
+  "new_project_default": {
+   "project": "new_project()",
+   "spec": "default",
+   "value": "f6c459055ba841a062ec9def57777a101a39cda823b7f6ed9a19a4f1a72ec2c9"
+  },
+  "new_project_controllers": {
+   "project": "new_project()",
+   "spec": "controllers",
+   "value": "d3851b6c2541a94fe28d76e53119638bc43f739fe19083806da7d3cc23d5d65a"
+  },
+  "new_project_full_mixed": {
+   "project": "new_project()",
+   "spec": "full_mixed",
+   "value": "fc765e9f06fe656626e459ab0884940c289d001eb3dfc5dba4a6c7b29d190b97"
+  }
+ },
+ "manifest_ids": {
+  "historical_new_project": {
+   "mode": "HISTORICAL",
+   "spec": null,
+   "value": "ef41cd98bd73f5e0d5a05248996248da9a076677d1995518869b23c3a2e29926"
+  },
+  "advanced_default": {
+   "mode": "ADVANCED",
+   "spec": "default",
+   "value": "d3460c62a000811e7fc807215ea0c38bd56a6ea60dc423c3225a4b7cd755976f"
+  },
+  "advanced_controllers": {
+   "mode": "ADVANCED",
+   "spec": "controllers",
+   "value": "e3016e6608577732ba315c5e354a4fabca476eca117be49e9a8cd6ce0ec4db8f"
+  },
+  "advanced_phase2_aided_cf": {
+   "mode": "ADVANCED",
+   "spec": "phase2_aided_cf",
+   "value": "55eddc77c1bd22b5d00fe917f2e8e5451b44061753eb060720b78cca532cc381"
+  },
+  "advanced_full_mixed": {
+   "mode": "ADVANCED",
+   "spec": "full_mixed",
+   "value": "c65ce3600ca20fb8d0bfe4ad49b402e26e82c8e9b11324110b6d8fade5fb3cd0"
+  }
+ },
+ "rows": {
+  "travel_aware_historical_binding": {
+   "scenario": [
+    "HIGHEST",
+    20.0,
+    225.0,
+    null,
+    1.0
+   ],
+   "spec": {
+    "az": {
+     "controller": {
+      "kind": "TRAVEL_AWARE_PID",
+      "az_unwrap": "TRAVEL_AWARE",
+      "stop_aware_anti_windup": true
+     }
+    },
+    "el": {
+     "controller": {
+      "kind": "TRAVEL_AWARE_PID",
+      "stop_aware_anti_windup": true
+     }
+    }
+   },
+   "sha256": "d119230a8809d89c33b3776b029bc2e7ff2b0acd70edd9abd94e1e34c8e83171",
+   "n_rows": 501,
+   "columns": [
+    "time_s",
+    "wave_elevation_m",
+    "wind_speed_mps",
+    "ship_roll_rad",
+    "ship_pitch_rad",
+    "ship_yaw_rad",
+    "target_azimuth_rad",
+    "target_elevation_rad",
+    "command_target_azimuth_rad",
+    "command_target_elevation_rad",
+    "antenna_azimuth_rad",
+    "antenna_elevation_rad",
+    "pointing_error_rad",
+    "pointing_error_deg",
+    "imu_roll_measurement",
+    "imu_pitch_measurement",
+    "encoder_az_measurement",
+    "encoder_el_measurement",
+    "satellite_visible",
+    "sensor_sample_time_s",
+    "az_motor_current_A",
+    "az_motor_voltage_V",
+    "az_motor_torque_Nm",
+    "az_motor_speed_rad_s",
+    "az_motor_position_rad",
+    "az_motor_electrical_power_W",
+    "az_motor_mechanical_power_W",
+    "az_current_measurement_A",
+    "az_current_sensor_saturated",
+    "az_limit_hit",
+    "el_motor_current_A",
+    "el_motor_voltage_V",
+    "el_motor_torque_Nm",
+    "el_motor_speed_rad_s",
+    "el_motor_position_rad",
+    "el_motor_electrical_power_W",
+    "el_motor_mechanical_power_W",
+    "el_current_measurement_A",
+    "el_current_sensor_saturated",
+    "el_limit_hit",
+    "mount_accel_x_m_s2",
+    "reaction_force_x_N",
+    "reaction_moment_x_Nm",
+    "mount_accel_y_m_s2",
+    "reaction_force_y_N",
+    "reaction_moment_y_Nm",
+    "mount_accel_z_m_s2",
+    "reaction_force_z_N",
+    "reaction_moment_z_Nm",
+    "ship_p_rad_s",
+    "ship_p_dot_rad_s2",
+    "ship_q_rad_s",
+    "ship_q_dot_rad_s2",
+    "ship_r_rad_s",
+    "ship_r_dot_rad_s2",
+    "az_base_disturbance_torque_Nm",
+    "az_gravity_torque_Nm",
+    "az_wind_torque_Nm",
+    "az_joint_required_torque_Nm",
+    "az_effective_inertia_kg_m2",
+    "az_current_limit_active",
+    "az_speed_limit_active",
+    "az_voltage_saturated",
+    "el_base_disturbance_torque_Nm",
+    "el_gravity_torque_Nm",
+    "el_wind_torque_Nm",
+    "el_joint_required_torque_Nm",
+    "el_effective_inertia_kg_m2",
+    "el_current_limit_active",
+    "el_speed_limit_active",
+    "el_voltage_saturated",
+    "mechanical_energy_J",
+    "vessel_surge_m",
+    "wave_force_surge_N",
+    "radiation_force_surge_N",
+    "restoring_force_surge_N",
+    "vessel_sway_m",
+    "wave_force_sway_N",
+    "radiation_force_sway_N",
+    "restoring_force_sway_N",
+    "vessel_heave_m",
+    "wave_force_heave_N",
+    "radiation_force_heave_N",
+    "restoring_force_heave_N",
+    "vessel_roll_rad",
+    "wave_moment_roll_Nm",
+    "radiation_moment_roll_Nm",
+    "restoring_moment_roll_Nm",
+    "vessel_pitch_rad",
+    "wave_moment_pitch_Nm",
+    "radiation_moment_pitch_Nm",
+    "restoring_moment_pitch_Nm",
+    "vessel_yaw_rad",
+    "wave_moment_yaw_Nm",
+    "radiation_moment_yaw_Nm",
+    "restoring_moment_yaw_Nm",
+    "vessel_u_m_s",
+    "vessel_v_m_s",
+    "vessel_w_m_s",
+    "vessel_p_rad_s",
+    "vessel_q_rad_s",
+    "vessel_r_rad_s",
+    "wave_frequency_rad_s",
+    "encounter_frequency_rad_s",
+    "advanced_engineering_mode",
+    "az_fidelity_code",
+    "az_integrator_code",
+    "az_drive_model_code",
+    "el_fidelity_code",
+    "el_integrator_code",
+    "el_drive_model_code",
+    "az_travel_margin_rad",
+    "az_kinematic_unreachable",
+    "az_integrator_frozen",
+    "az_commanded_joint_rad",
+    "az_command_valid",
+    "el_travel_margin_rad",
+    "el_kinematic_unreachable",
+    "el_integrator_frozen",
+    "el_commanded_joint_rad",
+    "el_command_valid"
+   ],
+   "fingerprint": "3826f5541dcf10f11505c86eb22aca866a559e429c6e23d53bcc6c8577ec4354"
+  },
+  "travel_aware_design_kbms": {
+   "scenario": [
+    "HIGHEST",
+    20.0,
+    225.0,
+    null,
+    1.0
+   ],
+   "spec": {
+    "schema_id": "marinesat.advanced-spec.v1",
+    "az": {
+     "motor": {
+      "record_id": "reference.kollmorgen.kbms-35x01-a",
+      "fidelity": "AUTO",
+      "overrides": {}
+     },
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": 480.0,
+      "thermal_window_s": null
+     },
+     "gear": {
+      "record_id": "reference.neugart.ple080-i-5",
+      "ratio": null,
+      "ratio_reason": null,
+      "inertia": "ON",
+      "efficiency": "OFF"
+     },
+     "encoder": null,
+     "controller": {
+      "kind": "TRAVEL_AWARE_PID",
+      "az_unwrap": "TRAVEL_AWARE",
+      "stop_aware_anti_windup": true,
+      "design": {}
+     }
+    },
+    "el": {
+     "motor": {
+      "record_id": "reference.kollmorgen.kbms-35x01-a",
+      "fidelity": "AUTO",
+      "overrides": {}
+     },
+     "drive": {
+      "model": "AUTO",
+      "bus_voltage_V": null,
+      "supply_line_line_rms_V": 480.0,
+      "thermal_window_s": null
+     },
+     "gear": {
+      "record_id": "reference.neugart.ple080-i-5",
+      "ratio": null,
+      "ratio_reason": null,
+      "inertia": "ON",
+      "efficiency": "OFF"
+     },
+     "encoder": null,
+     "controller": {
+      "kind": "TRAVEL_AWARE_PID",
+      "stop_aware_anti_windup": true,
+      "design": {}
+     }
+    },
+    "estimator": null,
+    "numerics": {
+     "integrator": "AUTO",
+     "substeps": null
+    }
+   },
+   "sha256": "60e19155a2c4f61c602844f0b9f3257836aadf7b7bc3f7484008eb2d3604e301",
+   "n_rows": 501,
+   "columns": [
+    "time_s",
+    "wave_elevation_m",
+    "wind_speed_mps",
+    "ship_roll_rad",
+    "ship_pitch_rad",
+    "ship_yaw_rad",
+    "target_azimuth_rad",
+    "target_elevation_rad",
+    "command_target_azimuth_rad",
+    "command_target_elevation_rad",
+    "antenna_azimuth_rad",
+    "antenna_elevation_rad",
+    "pointing_error_rad",
+    "pointing_error_deg",
+    "imu_roll_measurement",
+    "imu_pitch_measurement",
+    "encoder_az_measurement",
+    "encoder_el_measurement",
+    "satellite_visible",
+    "sensor_sample_time_s",
+    "az_motor_current_A",
+    "az_motor_voltage_V",
+    "az_motor_torque_Nm",
+    "az_motor_speed_rad_s",
+    "az_motor_position_rad",
+    "az_motor_electrical_power_W",
+    "az_motor_mechanical_power_W",
+    "az_current_measurement_A",
+    "az_current_sensor_saturated",
+    "az_limit_hit",
+    "el_motor_current_A",
+    "el_motor_voltage_V",
+    "el_motor_torque_Nm",
+    "el_motor_speed_rad_s",
+    "el_motor_position_rad",
+    "el_motor_electrical_power_W",
+    "el_motor_mechanical_power_W",
+    "el_current_measurement_A",
+    "el_current_sensor_saturated",
+    "el_limit_hit",
+    "mount_accel_x_m_s2",
+    "reaction_force_x_N",
+    "reaction_moment_x_Nm",
+    "mount_accel_y_m_s2",
+    "reaction_force_y_N",
+    "reaction_moment_y_Nm",
+    "mount_accel_z_m_s2",
+    "reaction_force_z_N",
+    "reaction_moment_z_Nm",
+    "ship_p_rad_s",
+    "ship_p_dot_rad_s2",
+    "ship_q_rad_s",
+    "ship_q_dot_rad_s2",
+    "ship_r_rad_s",
+    "ship_r_dot_rad_s2",
+    "az_base_disturbance_torque_Nm",
+    "az_gravity_torque_Nm",
+    "az_wind_torque_Nm",
+    "az_joint_required_torque_Nm",
+    "az_effective_inertia_kg_m2",
+    "az_current_limit_active",
+    "az_speed_limit_active",
+    "az_voltage_saturated",
+    "el_base_disturbance_torque_Nm",
+    "el_gravity_torque_Nm",
+    "el_wind_torque_Nm",
+    "el_joint_required_torque_Nm",
+    "el_effective_inertia_kg_m2",
+    "el_current_limit_active",
+    "el_speed_limit_active",
+    "el_voltage_saturated",
+    "mechanical_energy_J",
+    "vessel_surge_m",
+    "wave_force_surge_N",
+    "radiation_force_surge_N",
+    "restoring_force_surge_N",
+    "vessel_sway_m",
+    "wave_force_sway_N",
+    "radiation_force_sway_N",
+    "restoring_force_sway_N",
+    "vessel_heave_m",
+    "wave_force_heave_N",
+    "radiation_force_heave_N",
+    "restoring_force_heave_N",
+    "vessel_roll_rad",
+    "wave_moment_roll_Nm",
+    "radiation_moment_roll_Nm",
+    "restoring_moment_roll_Nm",
+    "vessel_pitch_rad",
+    "wave_moment_pitch_Nm",
+    "radiation_moment_pitch_Nm",
+    "restoring_moment_pitch_Nm",
+    "vessel_yaw_rad",
+    "wave_moment_yaw_Nm",
+    "radiation_moment_yaw_Nm",
+    "restoring_moment_yaw_Nm",
+    "vessel_u_m_s",
+    "vessel_v_m_s",
+    "vessel_w_m_s",
+    "vessel_p_rad_s",
+    "vessel_q_rad_s",
+    "vessel_r_rad_s",
+    "wave_frequency_rad_s",
+    "encounter_frequency_rad_s",
+    "advanced_engineering_mode",
+    "az_fidelity_code",
+    "az_integrator_code",
+    "az_drive_model_code",
+    "el_fidelity_code",
+    "el_integrator_code",
+    "el_drive_model_code",
+    "az_speed_exceeded",
+    "el_speed_exceeded",
+    "az_travel_margin_rad",
+    "az_kinematic_unreachable",
+    "az_integrator_frozen",
+    "az_commanded_joint_rad",
+    "az_command_valid",
+    "el_travel_margin_rad",
+    "el_kinematic_unreachable",
+    "el_integrator_frozen",
+    "el_commanded_joint_rad",
+    "el_command_valid"
+   ],
+   "fingerprint": "9d5f0c3dbd33cb451373747c6c54539d39eb7751c9fe9f63b8f7b7fe8c6c5c59"
+  }
+ }
+}

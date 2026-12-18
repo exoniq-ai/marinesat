@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "asset_id": "visual.vessel.generic-high-detail-offshore-unreal-v3",
+  "version": "3.0.0",
+  "kind": "VesselVisualAsset",
+  "name": "GENERIC_HIGH_DETAIL_OFFSHORE_VESSEL_UNREAL_VISUAL_V3",
+  "provenance": {
+    "schema_version": 1,
+    "classification": "VISUAL_ONLY",
+    "source": "USS Marijem Bet - Military Cargo Ship by Mixmamo.studio. Military cargo ship visual asset. MarineSat use does NOT imply that the scientific vessel model represents this real vessel.",
+    "source_url_or_doi": "https://skfb.ly/pCMv8",
+    "retrieved_utc": "2026-09-17T00:00:00+00:00",
+    "license": "CC_BY_4_0",
+    "units": "Unreal centimetres",
+    "coordinate_convention": "Unreal Z-up",
+    "scale": "1",
+    "processing_history": [
+      "Downloaded GLB converted 4K from Sketchfab. Original archived on D: untouched.",
+      "World-matrix bake + merge-by-material intermediate on D: only.",
+      "EXTERNAL_VISUAL_ASSET. HIGH_DETAIL candidate. VISUAL_ONLY. NON_GEOMETRY_MATCHED.",
+      "Not a digital twin. Physical S175_REFERENCE may be visualized with this mesh without changing hydrodynamics."
+    ],
+    "validation_evidence": []
+  },
+  "dependencies": [],
+  "payloads": [],
+  "capabilities": {
+    "visual_only": "true",
+    "quality": "HIGH_DETAIL",
+    "geometry_matched": "false",
+    "digital_twin": "false",
+    "unreal_identity": "GENERIC_HIGH_DETAIL_OFFSHORE_VESSEL_UNREAL_VISUAL_V3"
+  },
+  "requires": {},
+  "component_definition_ids": [],
+  "execution_status": "DESCRIPTOR_ONLY"
+}

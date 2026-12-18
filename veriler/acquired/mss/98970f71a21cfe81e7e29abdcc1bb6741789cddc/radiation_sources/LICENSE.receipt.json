@@ -1,0 +1,19 @@
+{
+  "asset_id": "mss.license",
+  "source_url": "https://raw.githubusercontent.com/cybergalactic/MSS/98970f71a21cfe81e7e29abdcc1bb6741789cddc/LICENSE",
+  "source_revision": "98970f71a21cfe81e7e29abdcc1bb6741789cddc",
+  "retrieved_utc": "2026-09-15T07:53:14.012746+00:00",
+  "license": "MIT (repository LICENSE retained)",
+  "original_filename": "LICENSE",
+  "path": "LICENSE",
+  "byte_size": 1071,
+  "sha256": "922bb433450a9e39368009c29db7b07857520b8e3aad20797f5dc082df6dcce1",
+  "format": "text",
+  "units": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "coordinate_convention": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "scale": "SOURCE_CONVENTION_REVIEW_PENDING",
+  "processing_history": [
+    "Downloaded source bytes without conversion"
+  ],
+  "validation_status": "ACQUIRED_NOT_NUMERICALLY_VALIDATED"
+}
