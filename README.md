@@ -139,7 +139,6 @@ Copyright (C) 2026 EXONIQ Bilişim Teknolojileri Elektronik Ticaret Limited Şir
 
 As declared by the author, all original MarineSat source code, algorithms, architecture, intellectual property and
 commercial rights belong to EXONIQ.
-<!-- TO VERIFY before upload: the assignment document (author to EXONIQ) is not yet available -->
 Authorship of the accompanying article (see `CITATION.cff`) is separate from this ownership.
 
 MarineSat is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
@@ -148,8 +147,7 @@ hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied 
 FITNESS FOR A PARTICULAR PURPOSE. See `LICENSE.txt`.
 
 A commercial licence for uses that the GPL does not allow is planned by EXONIQ (none has been granted yet)
-(https://exon-iq.com; planned contact: licensing@exon-iq.com, not yet active).
-<!-- TO VERIFY before upload: licensing@exon-iq.com -->
+(https://exon-iq.com; licensing and intellectual-property enquiries: licensing@exon-iq.com).
 
 The commercial licence does not cover third-party components. Third-party material distributed with the repository
 keeps its own licence; see `THIRD_PARTY_NOTICES.md`. In particular, the optional graphical interface uses Qt Quick 3D,
@@ -165,6 +163,5 @@ Please cite the software and the accompanying article; `CITATION.cff` holds the 
 
 ## Support
 
-Questions and bug reports: the issue tracker of the repository (planned e-mail address marinesat@exon-iq.com, not yet active). Code contributions are not
+Questions and bug reports: the issue tracker of the repository, or marinesat@exon-iq.com for technical support and general enquiries. Code contributions are not
 accepted at this time; see `CONTRIBUTING.md`.
-<!-- TO VERIFY before upload: marinesat@exon-iq.com -->

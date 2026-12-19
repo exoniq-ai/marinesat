@@ -8,7 +8,6 @@ authors:
     orcid: "https://orcid.org/0000-0002-3682-3303"
     affiliation: "Department of Mechanical Engineering, Iskenderun Technical University, Hatay, Türkiye"
 license: GPL-3.0-only
-# TO VERIFY before public release: e-mail address
 repository-code: "https://github.com/exoniq-ai/marinesat"
 url: "https://exon-iq.com"
 contact:
