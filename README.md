@@ -127,7 +127,8 @@ an external renderer, the third-party vessel model or third-party vessel data, w
 - The geostationary target is a point fixed in the Earth frame; the SGP4 frame conversion uses sidereal time only.
 - Azimuth travel is limited to ±180° and the baseline PID law does not unwrap azimuth, so a commanded azimuth that
   crosses the stop causes long-way slews.
-- The shipped two-line element sets are dated (September 2026); replace them for other epochs.
+- The shipped two-line element sets are dated (September 2026); replace them for other epochs. Element sets:
+  18th Space Defense Squadron, USSPACECOM, via Space-Track.org (see `THIRD_PARTY_NOTICES.md`).
 - The interface offers a fixed model template, and a general command-line runner for project files is not yet
   provided.
 - The catalogue pictures of the component panel are not part of the repository; the interface shows a placeholder

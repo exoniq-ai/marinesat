@@ -87,7 +87,7 @@ def _handover_report(store, record, rows):
 def run_handover():
     composition = constellation_composition()
     p = project_for(composition, 104., 'Handover closeout / IRIDIUM 121 then 118')
-    notes = ('Closeout rerun with same-timestamp observe(t) cache. Natural Celestrak handover. Orbits not edited.')
+    notes = ('Closeout rerun with same-timestamp observe(t) cache. Natural Iridium NEXT handover. Orbits not edited.')
     store, record = run_once(CLOSE/'handover', p, notes, 900)
     rows = store.rows(record)
     report = _handover_report(store, record, rows)

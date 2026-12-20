@@ -15,7 +15,7 @@ def run():
                     'SYNTHETIC_HYDRO_SGP4_REFERENCE / IRIDIUM 105')
     save_project(p, OUT/'iridium105.msatproj')
     assert load_project(OUT/'iridium105.msatproj').asset_composition == p.asset_composition
-    notes = ('Celestrak Iridium NEXT TLE, sgp4==2.25 TEME, ECEF_PEF_NO_POLAR_MOTION. '
+    notes = ('Space-Track Iridium NEXT TLE, sgp4==2.25 TEME, ECEF_PEF_NO_POLAR_MOTION. '
              'Synthetic hydro + generic coupled antenna. Not service availability. '
              'Not comparable as identical numbers to SYNTHETIC_HYDRO_GEO_REFERENCE.')
     store, original = run_once(OUT/'experiments', p, notes, 90)
@@ -25,11 +25,11 @@ def run():
         run_id=original.run_id, reproduction=repro, **metrics_from_rows(rows),
         scientific_manifest=original.scientific_manifest,
         target='satellite.iridium-105', norad=41921,
-        source='Celestrak GP GROUP=iridium-NEXT',
-        retrieval_utc='2026-09-15T10:54:00+00:00',
+        source='Space-Track.org gp_history, Iridium NEXT element sets',
+        retrieval_utc='2026-12-20T10:20:09+00:00',
         element_epoch_utc='2026-09-14T07:40:25.244831+00:00',
         simulation_start_utc=p.asset_composition.simulation_start_utc,
-        catalog_sha256='c51be5cce923cd1d915cac8f37fd0d2756adf186850553c5a68fe2b054483134',
+        catalog_sha256='1653b17f5fb285ad9b4d9e197fb7c966cd1d3896642e4765ed3909a36a90661a',
         duration_s=2., dt_s=.002,
         physical_model='SYNTHETIC hydro + executable generic antenna',
         validation='LEVEL 0 deterministic reproduction; not experimental validation',

@@ -7,10 +7,10 @@
   "provenance": {
     "schema_version": 1,
     "classification": "PUBLISHED_MODEL",
-    "source": "Two-member Iridium NEXT engineering subset from the same Celestrak catalog",
-    "source_url_or_doi": "https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium-NEXT&FORMAT=tle",
-    "retrieved_utc": "2026-09-15T10:54:00+00:00",
-    "license": "Public GP element sets via Celestrak; not a MarineSat-authored ephemeris; not timeless truth",
+    "source": "Two-member Iridium NEXT engineering subset from the same Space-Track element sets",
+    "source_url_or_doi": "https://www.space-track.org/basicspacedata/query/class/gp_history/NORAD_CAT_ID/41917--41926,42803--42812,42955--42964,43070--43079,43249--43258,43478--43482,43569--43578,43922--43931,56726--56730/EPOCH/2026-09-13--2026-09-16/orderby/NORAD_CAT_ID,EPOCH/format/tle",
+    "retrieved_utc": "2026-12-20T10:20:09+00:00",
+    "license": "Basic SSA data redistributed under the USSPACECOM blanket approval for data accessed via Space-Track.org, with citation; not under the GPL; not a MarineSat-authored ephemeris; not timeless truth",
     "units": null,
     "coordinate_convention": "SGP4 TEME of date; see docs/ORBIT_FRAME_CONVENTIONS.md",
     "scale": null,
@@ -44,7 +44,7 @@
     {
       "schema_version": 1,
       "path": "iridium-next-handover.json",
-      "sha256": "10a4ae036292dde4b8825068ef3b252d7b42ff0bf156f7e228065fc39fdf7fff",
+      "sha256": "961a063e5d4d9281c3595042bbffe35c4dd2566f6249783c487333fe8aa4e63a",
       "format": "marinesat.constellation.v1"
     }
   ],

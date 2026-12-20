@@ -1,4 +1,4 @@
-"""Register verified Celestrak Iridium NEXT TLEs. Does not fabricate elements."""
+"""Register the Iridium NEXT element sets retrieved from Space-Track.org. Does not fabricate elements."""
 import hashlib
 import json
 from datetime import datetime, timezone
@@ -10,8 +10,10 @@ from marine_sat_sim.satellite.constellation import ConstellationPayload, Constel
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / 'data/assets/orbit-sgp4'
 CATALOG = FOLDER / 'iridium-next.tle.txt'
-RETRIEVED = '2026-09-15T10:54:00+00:00'
-URL = 'https://celestrak.org/NORAD/elements/gp.php?GROUP=iridium-NEXT&FORMAT=tle'
+RETRIEVED = '2026-12-20T10:20:09+00:00'
+URL = ('https://www.space-track.org/basicspacedata/query/class/gp_history/NORAD_CAT_ID/'
+       '41917--41926,42803--42812,42955--42964,43070--43079,43249--43258,43478--43482,'
+       '43569--43578,43922--43931,56726--56730/EPOCH/2026-09-13--2026-09-16/orderby/NORAD_CAT_ID,EPOCH/format/tle')
 ORBIT = AssetReference(asset_id='orbit.sgp4-teme', version='1.0.0', kind='OrbitModel')
 SELECTED = {
     'IRIDIUM 105': dict(asset_id='satellite.iridium-105', start='2026-09-14T11:41:25+00:00',
@@ -35,14 +37,20 @@ def run():
     digest = hashlib.sha256(raw).hexdigest()
     provenance = DatasetProvenance(
         classification='PUBLISHED_MODEL',
-        source='Celestrak GP group Iridium NEXT (public NORAD two-line elements)',
+        source='18th Space Defense Squadron (USSPACECOM) element sets of the Iridium NEXT satellites, via Space-Track.org',
         source_url_or_doi=URL,
         retrieved_utc=RETRIEVED,
-        license='Public GP element sets via Celestrak; not a MarineSat-authored ephemeris; not timeless truth',
+        license=('Basic SSA data redistributed under the USSPACECOM blanket approval for data accessed via '
+                 'Space-Track.org, with citation; not under the GPL; not a MarineSat-authored ephemeris; '
+                 'not timeless truth'),
         units='SGP4 TLE: km internally in sgp4, converted to metres; angles degrees in TLE',
         coordinate_convention='SGP4 TEME of date; see docs/ORBIT_FRAME_CONVENTIONS.md',
         processing_history=[
-            'Downloaded as 3LE text from Celestrak GROUP=iridium-NEXT FORMAT=tle',
+            'Element sets first obtained from CelesTrak (GROUP=iridium-NEXT) on 2026-09-15; replaced on '
+            '2026-12-20 by the Space-Track gp_history records with the same NORAD numbers and the same epochs',
+            'Lines 1 and 2 copied unchanged from Space-Track; name lines are the Space-Track object names',
+            'Largest SGP4 position difference between the two copies over +-2 days: 1.43 m; the paper example '
+            'satellite IRIDIUM 165 is numerically identical',
             'Individual satellites extracted without altering line contents',
             'Element epoch is TLE epoch, not retrieval time',
         ])
@@ -98,7 +106,7 @@ def run():
         constellation=constellation_ref, members=members, elevation_mask_rad=0.,
         provenance=DatasetProvenance(
             classification='PUBLISHED_MODEL',
-            source='Two-member Iridium NEXT engineering subset from the same Celestrak catalog',
+            source='Two-member Iridium NEXT engineering subset from the same Space-Track element sets',
             source_url_or_doi=URL, retrieved_utc=RETRIEVED,
             license=provenance.license, coordinate_convention=provenance.coordinate_convention,
             processing_history=['Selected IRIDIUM 121 then IRIDIUM 118 because a natural KEEP_WHILE_VISIBLE handover occurs at 2026-09-14T08:43:55Z from 36N 30E when simulation starts 2026-09-14T08:42:15Z',

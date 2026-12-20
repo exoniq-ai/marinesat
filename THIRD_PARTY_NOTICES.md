@@ -12,7 +12,7 @@ parties and keeps the licence stated for it.
 | Satellite dish model (`Satelite_Dish_Large.stl`) and its converted display mesh | `data/assets/visual-acquired/original/`, `data/assets/visual-acquired/derived/` | RichardEdwards, via Wikimedia Commons | CC0 1.0 |
 | "Kloofendal 43d Clear Puresky" sky image (HDR, tone-mapped JPEG, converted PNG) | `data/assets/visual-acquired/original/`, `src/marine_sat_sim/gui/assets/environment/` | Poly Haven, https://polyhaven.com/a/kloofendal_43d_clear_puresky | CC0 1.0 |
 | Kenney "Space Kit" and "Watercraft Kit" | `data/assets/visual-acquired/original/kenney_*` | Kenney, https://www.kenney.nl | CC0 1.0 (`License.txt` in each folder) |
-| Iridium NEXT two-line element sets, unchanged | `data/assets/orbit-sgp4/` | Orbital element sets (TLE) of the 18th Space Defense Squadron (U.S. Space Force), obtained from CelesTrak (T. S. Kelso, https://celestrak.org) on 2026-09-15, which redistributes data from Space-Track.org. | no licence text is published with the data; see the note below |
+| Iridium NEXT two-line element sets, unchanged | `data/assets/orbit-sgp4/` | Element sets: 18th Space Defense Squadron, United States Space Command (USSPACECOM), via Space-Track.org (https://www.space-track.org), retrieved 2026-12-20 (gp_history, epochs 13-14 September 2026) | basic SSA data, redistributed under the USSPACECOM blanket approval with citation; not under the GPL; see the note below |
 | Files of the Marine Systems Simulator (MSS) at a pinned revision | `veriler/acquired/mss/` | Marine Systems Simulator, https://github.com/cybergalactic/MSS | MIT, Copyright (c) 2004 Thor I. Fossen (`LICENSE` in the folder); file headers are kept |
 | `Wave_init.m` of the MSS (exception to the MIT row above) | `veriler/acquired/mss/98970f71a21cfe81e7e29abdcc1bb6741789cddc/interpretation_sources/SIMULINK/init/` | Thor I. Fossen and Tristan Perez, Marine Systems Simulator | GPL-3.0-or-later, Copyright (C) 2008 Thor I. Fossen and Tristan Perez (file header); compatible with the GPL-3.0-only release, not covered by any EXONIQ commercial licence |
 | 19 WAV sound files of the interface | `src/marine_sat_sim/gui/assets/audio/` | synthesised by the project's own code (see `manifest.json` in the folder); no recorded or third-party sound | GPL-3.0-only, as the code that generates them |
@@ -20,14 +20,20 @@ parties and keeps the licence stated for it.
 | Component reference values (motors, gearboxes, encoders, inertial units, wind sensors, antennas) | `data/component_library/` | numeric values transcribed from the manufacturers' public pages; the source link is stored with each value | factual data; no datasheet or CAD file is redistributed |
 | Geostationary slot and antenna reference values | `data/assets/geo-reference/`, `data/assets/antenna-reference/` | values transcribed from operator and manufacturer pages | factual data; no source media are redistributed |
 
+Note on the element sets:
+
+- **Space-Track element sets.** The 80 element sets in `data/assets/orbit-sgp4/iridium-next.tle.txt` are data of the
+  18th Space Defense Squadron, USSPACECOM, retrieved from Space-Track.org on 2026-12-20 (class `gp_history`, the query
+  URL is in `iridium-next.receipt.json`). Lines 1 and 2 are copied unchanged. They are not covered by the GPL-3.0-only
+  licence of this repository. Space-Track's documentation (https://www.space-track.org/documentation#/odr) states that
+  USSPACECOM has given express blanket approval to redistribute basic SSA data, such as TLEs, accessed via
+  Space-Track.org, conditioned on appropriate citation; the citation is the table row above. Users of these data
+  should cite the same source. Earlier development versions used the same element sets from CelesTrak
+  (https://celestrak.org); the Space-Track records have the same NORAD numbers and epochs and differ only in the
+  rounding of the last printed digit, which moves SGP4 positions by at most 1.43 m within two days of the epoch.
+
 Notes on provenance that are not yet settled:
 
-- **CelesTrak / Space-Track element sets.** The element sets in `data/assets/orbit-sgp4/` are data of the 18th Space
-  Defense Squadron (U.S. Space Force), obtained from CelesTrak, and are not covered by the GPL-3.0-only licence of this
-  repository. CelesTrak publishes no licence or redistribution terms for them. Space-Track's public documentation
-  describes a blanket approval to redistribute basic SSA data such as TLEs with appropriate citation, but the verbatim
-  user agreement (https://www.space-track.org/documentation#/user_agree) has not yet been checked, nor whether it applies
-  to data obtained through CelesTrak. The redistribution right is therefore not yet verified.
 - **Qt Quick 3D.** The graphical interface uses the QtQuick3D, QtQuick3D.Helpers and QtQuick3D.Particles3D modules of
   Qt. These modules are available only under GPL-3.0 (with the Qt GPL exception where stated) or a Qt commercial
   licence; they are not available under the LGPL. Distributing the interface under the GPL-3.0-only licence of this

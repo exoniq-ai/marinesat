@@ -71,7 +71,9 @@ When code is added, each model's docstring/design note must reference the exact 
     not GCRF and not ITRF. MarineSat uses `sgp4.propagation.gstime` for the
     TEME→PEF rotation; polar motion is not modeled. See
     [ORBIT_FRAME_CONVENTIONS.md](ORBIT_FRAME_CONVENTIONS.md).
-17. Celestrak GP element sets, https://celestrak.org/NORAD/elements/. Public
+17. Element sets: 18th Space Defense Squadron, USSPACECOM, via Space-Track.org,
+    https://www.space-track.org (retrieved 2026-12-20; first obtained from
+    CelesTrak, https://celestrak.org/NORAD/elements/). Public
     two-line elements are time-tagged mean elements, not timeless truth. Each
     MarineSat orbital asset records source URL, retrieval time, TLE epoch, and
     payload SHA-256.

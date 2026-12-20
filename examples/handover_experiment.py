@@ -12,7 +12,7 @@ except ImportError:
 def run():
     composition = constellation_composition()
     p = project_for(composition, 104., 'Constellation handover fixture / IRIDIUM 121 then 118')
-    notes = ('Natural visibility handover from Celestrak Iridium NEXT members 121→118. '
+    notes = ('Natural visibility handover from Iridium NEXT members 121→118. '
              'Policy KEEP_WHILE_VISIBLE_ELSE_HIGHEST. Not a service-availability claim. '
              'Orbits were not edited to force the event.')
     store, record = run_once(OUT/'handover_experiments', p, notes, 900)

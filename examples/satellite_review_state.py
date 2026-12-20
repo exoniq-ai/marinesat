@@ -150,7 +150,7 @@ def build_payloads():
     epoch = datetime.fromisoformat(observed_constellation['orbit_epoch_utc'])
     selected_position = tuple(float(x) for x in observed_constellation['position_pef_m'])
     provenance = DatasetProvenance(
-        classification='PUBLISHED_MODEL', source='archived Celestrak Iridium NEXT TLE')
+        classification='PUBLISHED_MODEL', source='archived Space-Track Iridium NEXT TLE')
     members = []
     selected_provider = None
     for tle in parse_tle_catalog(TLE.read_text(encoding='ascii'), provenance):

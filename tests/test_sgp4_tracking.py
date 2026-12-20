@@ -19,13 +19,13 @@ from sgp4.propagation import gstime
 def test_catalog_parse_and_registered_tle_epoch():
     from pathlib import Path
     text = (Path(__file__).resolve().parents[1]/'data/assets/orbit-sgp4/iridium-next.tle.txt').read_text(encoding='ascii')
-    tles = parse_tle_catalog(text, DatasetProvenance(classification='PUBLISHED_MODEL', source='Celestrak test'))
+    tles = parse_tle_catalog(text, DatasetProvenance(classification='PUBLISHED_MODEL', source='Space-Track test'))
     assert len(tles) == 80
     payload = load_tle_satellite(
         reference_registry(),
         AssetReference(asset_id='satellite.iridium-105', version='1.0.0', kind='SatelliteDefinition'))
     assert payload.norad_cat_id == 41921
-    assert payload.catalog_sha256 == 'c51be5cce923cd1d915cac8f37fd0d2756adf186850553c5a68fe2b054483134'
+    assert payload.catalog_sha256 == '1653b17f5fb285ad9b4d9e197fb7c966cd1d3896642e4765ed3909a36a90661a'
     provider = SGP4OrbitProvider.from_tle(payload.tle(), payload.orbit)
     assert provider.epoch_utc.tzinfo is not None
     assert provider.element_type == 'TLE'
