@@ -16,7 +16,8 @@
     "scale": null,
     "processing_history": [
       "Element sets first obtained from CelesTrak (GROUP=iridium-NEXT) on 2026-09-15; replaced on 2026-12-20 by the Space-Track gp_history records with the same NORAD numbers and the same epochs",
-      "Lines 1 and 2 copied unchanged from Space-Track; name lines are the Space-Track object names",
+      "The query returns every record in the epoch range; for each NORAD number the record with the epoch of the earlier CelesTrak copy was kept (80 records)",
+      "Lines 1 and 2 copied unchanged from Space-Track; name lines are the Space-Track object names (same query with format/3le, without the leading \"0 \", padded to 24 characters)",
       "Largest SGP4 position difference between the two copies over +-2 days: 1.43 m; the paper example satellite IRIDIUM 165 is numerically identical",
       "Individual satellites extracted without altering line contents",
       "Element epoch is TLE epoch, not retrieval time"
@@ -35,7 +36,7 @@
     {
       "schema_version": 1,
       "path": "iridium-118.json",
-      "sha256": "0aadc80ac170bed1c78ff5f0590f051a78770228cccb6f91edcaefb38b5d4191",
+      "sha256": "3c30ccdce88ea33e109b495cf05e21a45541c4088b3f6cbd35529607407221b8",
       "format": "marinesat.tle.v1"
     }
   ],

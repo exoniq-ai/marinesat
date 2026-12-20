@@ -30,7 +30,7 @@ Note on the element sets:
   Space-Track.org, conditioned on appropriate citation; the citation is the table row above. Users of these data
   should cite the same source. Earlier development versions used the same element sets from CelesTrak
   (https://celestrak.org); the Space-Track records have the same NORAD numbers and epochs and differ only in the
-  rounding of the last printed digit, which moves SGP4 positions by at most 1.43 m within two days of the epoch.
+  formatting of the printed values (last-digit rounding, the sign of a zero exponent and the checksum), which moves SGP4 positions by at most 1.43 m within two days of the epoch.
 
 Notes on provenance that are not yet settled:
 

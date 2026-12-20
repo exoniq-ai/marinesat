@@ -1,7 +1,7 @@
 {
- "experiment_id": "23534c55-39ab-4a57-9f91-e82edac63801",
+ "experiment_id": "bd5627a4-c5ff-487b-b75d-16ca0f33d7aa",
  "name": "SoftwareX example 1: GEO tracking in a synthetic irregular sea",
- "wall_clock_s": 936.8240540000006,
+ "wall_clock_s": 1353.2027915000217,
  "simulated_s": 60.0,
  "analysis_window": {
   "schema_version": 1,
@@ -29,7 +29,7 @@
    }
   },
   "source": {
-   "sha256": "79f2dd9d0e05e42746c1ad591f9ed22f5b98608d78a7d0ed2c5f0ec2f13cf334",
+   "sha256": "9ed188debe5f823eccae213272036ec1c3bb7c9257b634bced5e9257fb4d113c",
    "files": 263,
    "status": "COMPUTED",
    "method": "sha256 over sorted lines \"<POSIX path relative to src/marine_sat_sim>\\0<sha256 of the file bytes, CRLF/CR -> LF>\\n\" of every *.py and *.qml file of the package, __pycache__ excluded; tests, examples, data, assets and third-party code not hashed",
@@ -92,7 +92,7 @@
  "runs": [
   {
    "label": "RUN-000001",
-   "run_id": "733eb589-2090-410f-8b1f-0e650e15ac5b",
+   "run_id": "1f25a81b-1c89-42fd-a958-ccb42f61ceb9",
    "seed": 2026,
    "overrides": {},
    "hs_m": 1.5,
@@ -152,7 +152,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 22.697356511581262,
@@ -176,7 +176,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.43607089818606176,
@@ -200,7 +200,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 1.900597099872558,
@@ -224,7 +224,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 11.401467022806031,
@@ -248,7 +248,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.3033567568972828,
@@ -272,7 +272,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 1.318692620215985,
@@ -296,7 +296,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 8.622161346828834,
@@ -320,7 +320,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 5.669693663100199,
@@ -344,7 +344,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 2.961592103164022,
@@ -368,7 +368,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.03194665543560407,
@@ -392,7 +392,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "733eb589-2090-410f-8b1f-0e650e15ac5b"
+    "1f25a81b-1c89-42fd-a958-ccb42f61ceb9"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.028102552668891747,

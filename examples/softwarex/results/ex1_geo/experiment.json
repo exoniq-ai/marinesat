@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "id": "23534c55-39ab-4a57-9f91-e82edac63801",
+  "id": "bd5627a4-c5ff-487b-b75d-16ca0f33d7aa",
   "name": "SoftwareX example 1: GEO tracking in a synthetic irregular sea",
   "description": "",
   "research_question": "What do the vessel motion, the commanded and achieved pedestal angles and the pointing error look like in one run?",
@@ -464,7 +464,7 @@
   "scenarios": [
     {
       "schema_version": 1,
-      "id": "608bd426-1bd7-4926-a3dd-b68bdf60d420",
+      "id": "95f3fd5f-897e-4eda-81a7-eba7972f1340",
       "name": "Hs 1.5 m, Tp 6.5 s",
       "hs_m": 1.5,
       "tp_s": 6.5,
@@ -1006,8 +1006,8 @@
   },
   "tags": [],
   "notes": "",
-  "created_utc": "2026-12-16T12:36:55.838793+00:00",
-  "modified_utc": "2026-12-16T12:36:55.838793+00:00",
+  "created_utc": "2026-12-20T11:16:25.370240+00:00",
+  "modified_utc": "2026-12-20T11:16:25.370240+00:00",
   "software_version": "0.5.0",
   "revision_of": null,
   "safety_threshold": 100

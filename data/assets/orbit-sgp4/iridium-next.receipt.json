@@ -5,7 +5,6 @@
   "sha256": "1653b17f5fb285ad9b4d9e197fb7c966cd1d3896642e4765ed3909a36a90661a",
   "bytes": 13440,
   "format": "3LE",
-  "group": "iridium-NEXT",
   "sgp4": "sgp4==2.25 MIT Brandon Rhodes",
   "polar_motion": "NOT_MODELED"
 }

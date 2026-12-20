@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "id": "d2511261-b730-4e4d-9ea7-5e5b591f1358",
+  "id": "1ed1744a-3845-4182-96ed-7ef167cc5651",
   "name": "SoftwareX example 4: estimator and controller comparison in ADVANCED mode, Hs 1.5 m, Tp 6.5 s",
   "description": "",
   "research_question": "Does an aided attitude estimator or a different controller family reduce the pointing error left by the default configuration?",
@@ -466,7 +466,7 @@
   "scenarios": [
     {
       "schema_version": 1,
-      "id": "03d9dad6-6161-4f79-86d8-cb29c032bd2a",
+      "id": "0e673181-0e79-4c13-8570-e9ec405e3c18",
       "name": "Hs 1.5 m, Tp 6.5 s",
       "hs_m": 1.5,
       "tp_s": 6.5,
@@ -1008,8 +1008,8 @@
   },
   "tags": [],
   "notes": "",
-  "created_utc": "2026-12-16T12:36:55.831812+00:00",
-  "modified_utc": "2026-12-16T12:36:55.831812+00:00",
+  "created_utc": "2026-12-20T11:16:25.878044+00:00",
+  "modified_utc": "2026-12-20T11:16:25.878044+00:00",
   "software_version": "0.5.0",
   "revision_of": null,
   "safety_threshold": 100

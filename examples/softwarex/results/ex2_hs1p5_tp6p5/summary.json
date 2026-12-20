@@ -1,7 +1,7 @@
 {
- "experiment_id": "6e0fbc9b-99ca-489c-958e-a99751639e66",
+ "experiment_id": "d0857c4a-5721-43d7-8cb4-959c6face5d2",
  "name": "SoftwareX example 2: PID gain sweep, Hs 1.5 m, Tp 6.5 s",
- "wall_clock_s": 1493.7283499000005,
+ "wall_clock_s": 2805.736800899962,
  "simulated_s": 160.0,
  "analysis_window": {
   "schema_version": 1,
@@ -29,7 +29,7 @@
    }
   },
   "source": {
-   "sha256": "79f2dd9d0e05e42746c1ad591f9ed22f5b98608d78a7d0ed2c5f0ec2f13cf334",
+   "sha256": "9ed188debe5f823eccae213272036ec1c3bb7c9257b634bced5e9257fb4d113c",
    "files": 263,
    "status": "COMPUTED",
    "method": "sha256 over sorted lines \"<POSIX path relative to src/marine_sat_sim>\\0<sha256 of the file bytes, CRLF/CR -> LF>\\n\" of every *.py and *.qml file of the package, __pycache__ excluded; tests, examples, data, assets and third-party code not hashed",
@@ -92,7 +92,7 @@
  "runs": [
   {
    "label": "RUN-000001",
-   "run_id": "af221a72-ca60-4b22-94f4-a9f7b116d799",
+   "run_id": "f7ebd601-82b1-4e0f-834a-05c724cec014",
    "seed": 2026,
    "overrides": {
     "pid.Kp": 60.0
@@ -150,7 +150,7 @@
   },
   {
    "label": "RUN-000002",
-   "run_id": "00e36779-9230-43a0-b56f-e9f353025d17",
+   "run_id": "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
    "seed": 2027,
    "overrides": {
     "pid.Kp": 60.0
@@ -208,7 +208,7 @@
   },
   {
    "label": "RUN-000003",
-   "run_id": "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
+   "run_id": "c80b0ba5-53f6-4f66-bace-9721b70012c2",
    "seed": 2028,
    "overrides": {
     "pid.Kp": 60.0
@@ -266,7 +266,7 @@
   },
   {
    "label": "RUN-000004",
-   "run_id": "9049cc1a-7602-4074-9c6b-bbb285270ded",
+   "run_id": "9b41f204-28ce-44c5-a039-b3bb2161e6c5",
    "seed": 2029,
    "overrides": {
     "pid.Kp": 60.0
@@ -324,7 +324,7 @@
   },
   {
    "label": "RUN-000005",
-   "run_id": "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
+   "run_id": "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
    "seed": 2026,
    "overrides": {
     "pid.Kp": 120.0
@@ -382,7 +382,7 @@
   },
   {
    "label": "RUN-000006",
-   "run_id": "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
+   "run_id": "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
    "seed": 2027,
    "overrides": {
     "pid.Kp": 120.0
@@ -440,7 +440,7 @@
   },
   {
    "label": "RUN-000007",
-   "run_id": "977d64e4-416b-4626-86fe-f020ae76e4aa",
+   "run_id": "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
    "seed": 2028,
    "overrides": {
     "pid.Kp": 120.0
@@ -498,7 +498,7 @@
   },
   {
    "label": "RUN-000008",
-   "run_id": "2c7cb11c-d46a-4003-97fd-c70e972cc428",
+   "run_id": "fd902224-fa9a-4b05-8744-674b9b2f3e9d",
    "seed": 2029,
    "overrides": {
     "pid.Kp": 120.0
@@ -560,10 +560,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 7.113605927446215,
@@ -587,10 +587,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.43792639989019644,
@@ -614,10 +614,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 1.4143103987953207,
@@ -641,10 +641,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 2.992078738098958,
@@ -668,10 +668,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.27898171281303674,
@@ -695,10 +695,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 1.0487259338003097,
@@ -722,10 +722,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 4.397107419438665,
@@ -749,10 +749,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 4.029846047126132,
@@ -776,10 +776,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 2.5234551557103946,
@@ -803,10 +803,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.031083321100654836,
@@ -830,10 +830,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.02763105635055782,
@@ -857,10 +857,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 6.941667603188612,
@@ -884,10 +884,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.4326610410721916,
@@ -911,10 +911,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 1.3839050169383136,
@@ -938,10 +938,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 2.8839199725073894,
@@ -965,10 +965,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.27445674026388445,
@@ -992,10 +992,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 1.0211183070065497,
@@ -1019,10 +1019,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 4.337814576350424,
@@ -1046,10 +1046,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 4.002957256405507,
@@ -1073,10 +1073,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 2.5111258685484277,
@@ -1100,10 +1100,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.031083321100654836,
@@ -1127,10 +1127,10 @@
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.02763105635055782,
@@ -1173,8 +1173,8 @@
     "candidate": 2.7020646027844575,
     "difference": -0.01521146514343652,
     "percent_change": -0.5598056569583777,
-    "baseline_run_id": "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "candidate_run_id": "9d439933-b66a-49c1-9d6a-b4e4ac370aee"
+    "baseline_run_id": "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "candidate_run_id": "ab897d52-2949-4ab3-ab35-40f4d0ac7fad"
    },
    {
     "seed": 2027,
@@ -1182,8 +1182,8 @@
     "candidate": 1.2782978698111098,
     "difference": -0.01893245486499895,
     "percent_change": -1.459452072994515,
-    "baseline_run_id": "00e36779-9230-43a0-b56f-e9f353025d17",
-    "candidate_run_id": "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a"
+    "baseline_run_id": "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "candidate_run_id": "a18a4b08-a5f8-4d79-931b-001dcf26c84c"
    },
    {
     "seed": 2028,
@@ -1191,8 +1191,8 @@
     "candidate": 2.808796999645528,
     "difference": -0.004551715605796147,
     "percent_change": -0.16178995448097266,
-    "baseline_run_id": "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "candidate_run_id": "977d64e4-416b-4626-86fe-f020ae76e4aa"
+    "baseline_run_id": "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "candidate_run_id": "dbafc28b-0f98-4a66-9a6a-faed2d05126a"
    },
    {
     "seed": 2029,
@@ -1200,22 +1200,22 @@
     "candidate": 3.255344001952615,
     "difference": -0.010621513033636454,
     "percent_change": -0.3252181624361446,
-    "baseline_run_id": "9049cc1a-7602-4074-9c6b-bbb285270ded",
-    "candidate_run_id": "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "baseline_run_id": "9b41f204-28ce-44c5-a039-b3bb2161e6c5",
+    "candidate_run_id": "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    }
   ],
   "summary": {
    "n": 4,
    "failed_n": 0,
    "contributing_run_ids": [
-    "af221a72-ca60-4b22-94f4-a9f7b116d799",
-    "9d439933-b66a-49c1-9d6a-b4e4ac370aee",
-    "00e36779-9230-43a0-b56f-e9f353025d17",
-    "8f1b5938-feea-4e9a-9ac8-bf87b8e2523a",
-    "1ea6762c-08d6-4377-b432-9dc7ece6cf16",
-    "977d64e4-416b-4626-86fe-f020ae76e4aa",
-    "9049cc1a-7602-4074-9c6b-bbb285270ded",
-    "2c7cb11c-d46a-4003-97fd-c70e972cc428"
+    "f7ebd601-82b1-4e0f-834a-05c724cec014",
+    "ab897d52-2949-4ab3-ab35-40f4d0ac7fad",
+    "70d73a99-ef69-46e9-bcfb-f96ef2c756ba",
+    "a18a4b08-a5f8-4d79-931b-001dcf26c84c",
+    "c80b0ba5-53f6-4f66-bace-9721b70012c2",
+    "dbafc28b-0f98-4a66-9a6a-faed2d05126a",
+    "9b41f204-28ce-44c5-a039-b3bb2161e6c5",
+    "fd902224-fa9a-4b05-8744-674b9b2f3e9d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": -0.012329287161967017,

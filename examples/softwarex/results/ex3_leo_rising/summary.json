@@ -1,7 +1,7 @@
 {
- "experiment_id": "310fa160-748d-4342-8b56-40213d60e565",
+ "experiment_id": "fd116ba3-af47-48fe-ae22-5b8d486824e6",
  "name": "SoftwareX example 3: SGP4 pass segment rising",
- "wall_clock_s": 991.6206488999997,
+ "wall_clock_s": 664.8593221000046,
  "simulated_s": 60.0,
  "analysis_window": {
   "schema_version": 1,
@@ -29,7 +29,7 @@
    }
   },
   "source": {
-   "sha256": "79f2dd9d0e05e42746c1ad591f9ed22f5b98608d78a7d0ed2c5f0ec2f13cf334",
+   "sha256": "9ed188debe5f823eccae213272036ec1c3bb7c9257b634bced5e9257fb4d113c",
    "files": 263,
    "status": "COMPUTED",
    "method": "sha256 over sorted lines \"<POSIX path relative to src/marine_sat_sim>\\0<sha256 of the file bytes, CRLF/CR -> LF>\\n\" of every *.py and *.qml file of the package, __pycache__ excluded; tests, examples, data, assets and third-party code not hashed",
@@ -92,14 +92,14 @@
  "runs": [
   {
    "label": "RUN-000001",
-   "run_id": "5b84cb49-c194-4870-8d74-97a43892628c",
+   "run_id": "731f8728-554d-49b2-9af6-9feaddd7bdd8",
    "seed": 2026,
    "overrides": {},
    "hs_m": 1.5,
    "tp_s": 6.5,
    "duration_s": 60.0,
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
-   "input_hash": "7531f0b9c262c376027f94e33bc257edcb13ebecb27d635fbdad5b4b89792352",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
+   "input_hash": "7b3990a11bbe06fc532fc2770f98ae15f48f5e3fe061421cfd4442d09c4a267e",
    "status": "COMPLETED",
    "telemetry_sha256": "f2d534dca90d64bf2d3775d0628fca8dfdeb1608ecb337d94dadb471995cf106",
    "metrics": {
@@ -159,7 +159,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 8.968475007877887,
@@ -172,7 +172,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "az_electrical_energy",
    "unit": "J",
    "na_n": 0,
@@ -183,7 +183,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.2576865639673414,
@@ -196,7 +196,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "az_motor_current_A__rms",
    "unit": "A",
    "na_n": 0,
@@ -207,7 +207,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 2.3936584584731504,
@@ -220,7 +220,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "az_motor_voltage_V__abs_peak",
    "unit": "V",
    "na_n": 0,
@@ -231,7 +231,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.0,
@@ -244,7 +244,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "az_speed_limit_fraction",
    "unit": "1",
    "na_n": 0,
@@ -255,7 +255,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.0,
@@ -268,7 +268,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "az_voltage_saturated_fraction",
    "unit": "1",
    "na_n": 0,
@@ -279,7 +279,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 315.3273974823933,
@@ -292,7 +292,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "el_electrical_energy",
    "unit": "J",
    "na_n": 0,
@@ -303,7 +303,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.0,
@@ -316,7 +316,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "el_limit_hit_fraction",
    "unit": "1",
    "na_n": 0,
@@ -327,7 +327,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 1.6470412982850844,
@@ -340,7 +340,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "el_motor_current_A__rms",
    "unit": "A",
    "na_n": 0,
@@ -351,7 +351,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 3.997218703177233,
@@ -364,7 +364,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "el_motor_voltage_V__abs_peak",
    "unit": "V",
    "na_n": 0,
@@ -375,7 +375,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.0055083250132605,
@@ -388,7 +388,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "los_rate_max",
    "unit": "rad/s",
    "na_n": 0,
@@ -399,7 +399,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 10.352816384640965,
@@ -412,7 +412,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "pointing_error_deg__abs_peak",
    "unit": "deg",
    "na_n": 0,
@@ -423,7 +423,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 7.1334927675039514,
@@ -436,7 +436,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "pointing_error_deg__percentile",
    "unit": "deg",
    "na_n": 0,
@@ -447,7 +447,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 3.545666651670523,
@@ -460,7 +460,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "pointing_error_deg__rms",
    "unit": "deg",
    "na_n": 0,
@@ -471,7 +471,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.12224753557806325,
@@ -484,7 +484,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "required_az_rate_peak",
    "unit": "rad/s",
    "na_n": 0,
@@ -495,7 +495,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.08168104461694521,
@@ -508,7 +508,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "required_el_rate_peak",
    "unit": "rad/s",
    "na_n": 0,
@@ -519,7 +519,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.1705458432467846,
@@ -532,7 +532,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "tracking_available_fraction",
    "unit": "1",
    "na_n": 0,
@@ -543,7 +543,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.03194665543560407,
@@ -556,7 +556,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "vessel_pitch_rad__rms",
    "unit": "rad",
    "na_n": 0,
@@ -567,7 +567,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "5b84cb49-c194-4870-8d74-97a43892628c"
+    "731f8728-554d-49b2-9af6-9feaddd7bdd8"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.028102552668891747,
@@ -580,7 +580,7 @@
    "ci95_low": null,
    "ci95_high": null,
    "ci_method": "Student t, two-sided 95% mean interval; independent unique wave seeds; no CI for n<2",
-   "configuration_hash": "76719f5ad947654cfb624f0fe06ff4728b75c4ced5bef1cce57aa5cbfc7e247d",
+   "configuration_hash": "44be9b0eb84be8b7d952d7c6a5b72be810ffe4d21f0731b65eaf3385e6046cbc",
    "metric_id": "vessel_roll_rad__rms",
    "unit": "rad",
    "na_n": 0,
@@ -602,8 +602,8 @@
    "schema": "marinesat.identity",
    "version": 2,
    "physics_schema": "marinesat.physics-inputs.v1",
-   "physics_identity": "d599ecfffa2df448d5e8bd3cadf6b37916861fd04f12f51212681b3b85c36b8f",
-   "experiment_identity": "5dde800894e186237f393787f4195e6e475c7b0a1f50c41313b4edc3f38376f5",
+   "physics_identity": "372ae9c37bdfcf0c82fc22619b249a98de77b324f30fd2dca5f1b38965786ddc",
+   "experiment_identity": "1423b32bdb53ee2f15bfb87c316e9bf08d59f9a5ac33de10911e1adb1a3628e6",
    "output_identity": "b2955b17d7f48fbdf43bec6e1eda528eac1b06c926a8a92df3a5b2d4ebf05516",
    "output": {
     "schema": "marinesat.observation.v1",
@@ -615,17 +615,17 @@
    "presentation_identity": "677e9881f47078d30315462160f85bd6c2f248566f730cabe3d0843aef783653",
    "legacy": {
     "schema": "experiment-project-legacy-v1",
-    "input_hash": "7531f0b9c262c376027f94e33bc257edcb13ebecb27d635fbdad5b4b89792352"
+    "input_hash": "7b3990a11bbe06fc532fc2770f98ae15f48f5e3fe061421cfd4442d09c4a267e"
    }
   },
-  "experiment_id": "310fa160-748d-4342-8b56-40213d60e565",
+  "experiment_id": "fd116ba3-af47-48fe-ae22-5b8d486824e6",
   "asset_ids": {
    "SatelliteDefinition": "satellite.iridium-165@1.0.0",
    "OrbitModel": "orbit.sgp4-teme@1.0.0"
   },
   "payload_hashes": {
-   "orbit.sgp4-teme@1.0.0": "aaabc394c50d09c711485a161e6e0aeb23ce3797691e9b4d7adcb47a76e28a0e",
-   "satellite.iridium-165@1.0.0": "784e62617a058184fa9477a42c301ca2707756800b64ed22fd76587f8f163492"
+   "orbit.sgp4-teme@1.0.0": "3412f648842fa0becad7c5491ef4bf55df2369c1219b5d5f1e848c6493020ff0",
+   "satellite.iridium-165@1.0.0": "38941d6178457da2835cc026f004b99344ece3996cf2f1ffae5d8bbb47dd56de"
   },
   "orbit_epoch_utc": "2026-09-14T11:29:35+00:00",
   "random_seed": 2026,

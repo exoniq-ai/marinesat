@@ -36,7 +36,6 @@ dev = [
   "pytest-cov>=5,<7",
 ]
 
-# Repository address confirmed 2026-12-17; e-mail addresses elsewhere still to verify
 [project.urls]
 Homepage = "https://exon-iq.com"
 Repository = "https://github.com/exoniq-ai/marinesat"

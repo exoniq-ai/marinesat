@@ -48,14 +48,17 @@ def run():
         processing_history=[
             'Element sets first obtained from CelesTrak (GROUP=iridium-NEXT) on 2026-09-15; replaced on '
             '2026-12-20 by the Space-Track gp_history records with the same NORAD numbers and the same epochs',
-            'Lines 1 and 2 copied unchanged from Space-Track; name lines are the Space-Track object names',
+            'The query returns every record in the epoch range; for each NORAD number the record with the epoch of '
+            'the earlier CelesTrak copy was kept (80 records)',
+            'Lines 1 and 2 copied unchanged from Space-Track; name lines are the Space-Track object names '
+            '(same query with format/3le, without the leading "0 ", padded to 24 characters)',
             'Largest SGP4 position difference between the two copies over +-2 days: 1.43 m; the paper example '
             'satellite IRIDIUM 165 is numerically identical',
             'Individual satellites extracted without altering line contents',
             'Element epoch is TLE epoch, not retrieval time',
         ])
     receipt = dict(source=provenance.source, source_url_or_doi=URL, retrieved_utc=RETRIEVED,
-                   sha256=digest, bytes=len(raw), format='3LE', group='iridium-NEXT',
+                   sha256=digest, bytes=len(raw), format='3LE',
                    sgp4='sgp4==2.25 MIT Brandon Rhodes', polar_motion='NOT_MODELED')
     receipt_path = FOLDER / 'iridium-next.receipt.json'
     receipt_path.write_text(json.dumps(receipt, indent=2)+'\n', encoding='utf-8')
