@@ -1,6 +1,19 @@
 // PARAMETER_LINKED_VISUAL_OCEAN WATER_CONTACT_20260924. Not the scientific wave realization or CFD.
 struct OceanNoise {
-    float hash(float2 v) {return frac(sin(dot(v,float2(127.1,311.7)))*43758.5453);}
+    // Pseudo-random lattice value in [0,1) written for MarineSat (docs/SHADER_PROVENANCE.md): two-lane 32-bit
+    // integer multiply / xorshift mixer; v holds integer-valued coordinates (callers pass floor() results).
+    float hash(float2 v) {
+        uint2 q=(uint2)(int2)v;
+        uint a=q.x*0x9c7d3befu;
+        a^=a>>13;
+        a+=q.y*0xc3c14963u;
+        a^=a>>14;
+        a*=0x4b2dd079u;
+        a^=a>>13;
+        a*=0x63b19cbfu;
+        a^=a>>15;
+        return (a>>8)*(1.0/16777216.0);
+    }
     float value(float2 v) {
         float2 i=floor(v),f=frac(v);f=f*f*(3.-2.*f);
         return lerp(lerp(hash(i),hash(i+float2(1,0)),f.x),lerp(hash(i+float2(0,1)),hash(i+1),f.x),f.y);

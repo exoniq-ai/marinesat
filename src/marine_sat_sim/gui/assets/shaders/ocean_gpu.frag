@@ -16,9 +16,26 @@ VARYING vec2 vDisp;
 VARYING float vHull;
 VARYING float vAlong;
 
+// Pseudo-random hash written for MarineSat (see docs/SHADER_PROVENANCE.md): a two-lane 32-bit integer
+// multiply / xorshift mixer. The constants were drawn from a seeded generator and kept for the best
+// avalanche over 2 x 32 input bits (work record: hash_design.py in the provenance note).
+uint msHash(uvec2 q)
+{
+    uint a = q.x * 0x9c7d3befu;
+    a ^= a >> 13;
+    a += q.y * 0xc3c14963u;
+    a ^= a >> 14;
+    a *= 0x4b2dd079u;
+    a ^= a >> 13;
+    a *= 0x63b19cbfu;
+    a ^= a >> 15;
+    return a;
+}
+
+// Lattice value in [0, 1): p holds integer-valued coordinates (the caller passes floor() results).
 float hash12(vec2 p)
 {
-    return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453);
+    return float(msHash(uvec2(ivec2(p))) >> 8) * (1.0 / 16777216.0);
 }
 
 float vnoise(vec2 p)

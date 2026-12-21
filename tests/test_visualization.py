@@ -114,7 +114,7 @@ def test_default_routes_avoid_all_node_interiors():
 
 
 def test_asset_provenance_is_present():
-    assert Path('docs/ASSET_PROVENANCE.md').is_file()
+    assert (Path(__file__).resolve().parents[1]/'docs/ASSET_PROVENANCE.md').is_file()
 
 
 def test_water_tint_foam_bounded_and_display_only():
