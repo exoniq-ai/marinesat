@@ -5,10 +5,10 @@ hull crosses mean sea level at Y=0; no correction is applied to truth heave.
 """
 from pathlib import Path
 import numpy as np
+from marine_sat_sim.locations import resource_root
 
 QUALITY = {'LOW': 65, 'MEDIUM': 129, 'HIGH': 193}
-_ROOT = Path(__file__).resolve().parents[3]
-ACQUIRED_DERIVED = _ROOT / 'data' / 'assets' / 'visual-acquired' / 'derived'
+ACQUIRED_DERIVED = resource_root() / 'assets' / 'visual-acquired' / 'derived'
 GUI_ENV = Path(__file__).resolve().parents[1] / 'gui' / 'assets' / 'environment'
 GUI_COMPONENTS = Path(__file__).resolve().parents[1] / 'gui' / 'assets' / 'components'
 

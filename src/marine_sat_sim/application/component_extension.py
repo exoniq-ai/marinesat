@@ -1,6 +1,6 @@
 """Official-datasheet reference products added beside the original 15-record evidence library.
 
-Records live in data/component_library/component_sources_extension.json and are validated with
+Records live in resources/component_library/component_sources_extension.json and are validated with
 the same evidence rules as components.library (manufacturer provenance with an https reference,
 KNOWN values need a value, UNKNOWN stays null). Two deliberate differences: units are kept exactly
 as printed in the datasheet (no conversion into the library's SI unit vocabulary) and three
@@ -16,7 +16,7 @@ from marine_sat_sim.components.library import CATEGORIES, Evidence, LibraryParam
 
 EXTRA_CATEGORIES = ('WIND SENSOR', 'INCLINOMETER', 'CONNECTOR')
 ALL_CATEGORIES = tuple(CATEGORIES) + EXTRA_CATEGORIES
-PATH = ROOT/'data/component_library/component_sources_extension.json'
+PATH = ROOT/'component_library/component_sources_extension.json'
 
 
 class DatasheetParameter(LibraryParameter):
@@ -88,7 +88,7 @@ def representation(record):
 #   D  UNSUPPORTED FAMILY     MarineSat has no executable model for this family
 ELIGIBILITY_LABELS = {'A': 'A · MODEL-BINDABLE NOW', 'B': 'B · PARTIALLY VERIFIED',
                       'C': 'C · REFERENCE ONLY', 'D': 'D · UNSUPPORTED FAMILY'}
-BINDINGS_PATH = ROOT/'data/component_library/component_bindings.json'
+BINDINGS_PATH = ROOT/'component_library/component_bindings.json'
 _SOFTWARE = {'tilt_filter_time_s': 'MarineSat complementary-filter time constant (software setting, not a product property)'}
 
 

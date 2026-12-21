@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 import pytest
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.components.catalog import generic_catalog
 from marine_sat_sim.components.library import load_library,validate_import,import_component,install,LibraryRecord,ROOT
 from marine_sat_sim.parametric.assembly import from_project,compile_configuration
@@ -18,7 +19,7 @@ def setup():
 
 
 def template():
-    return json.loads((ROOT/'data/component_library/import_template.json').read_text())
+    return json.loads((resource_root()/'component_library/import_template.json').read_text())
 
 
 def test_traceable_manufacturer_records(setup):

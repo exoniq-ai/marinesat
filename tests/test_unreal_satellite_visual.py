@@ -6,6 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.application.modular import (
     constellation_composition, reference_registry, resolve_tracking)
 from marine_sat_sim.application.render_scene_state import (
@@ -27,8 +28,8 @@ from marine_sat_sim.visualization.satellite_state import (
 )
 
 ROOT = Path(__file__).resolve().parents[1]
-GEO_ASSET = ROOT / 'data' / 'assets' / 'visual-satellites' / 'generic-geo-communications-unreal-v1.asset.json'
-LEO_ASSET = ROOT / 'data' / 'assets' / 'visual-satellites' / 'generic-leo-communications-unreal-v1.asset.json'
+GEO_ASSET = resource_root() / 'assets' / 'visual-satellites' / 'generic-geo-communications-unreal-v1.asset.json'
+LEO_ASSET = resource_root() / 'assets' / 'visual-satellites' / 'generic-leo-communications-unreal-v1.asset.json'
 
 
 def test_visual_assets_are_generic_and_not_geometry_matched():

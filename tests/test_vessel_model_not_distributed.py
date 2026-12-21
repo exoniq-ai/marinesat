@@ -7,6 +7,7 @@ import pytest
 
 pytest.importorskip('PySide6')
 
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.visualization.research_vessel_mesh import (
     LEGACY_ID, SOURCE_ZIP, repository_root, runtime_cache, texture_dir)
 
@@ -36,7 +37,7 @@ def _row(t=1.0):
 def test_no_model_file_is_distributed():
     assert not (ROOT / SOURCE_ZIP).exists()
     assert not texture_dir(ROOT).exists() and not runtime_cache(ROOT).exists()
-    assert not list((ROOT / 'data' / 'assets').rglob('research-vessel-ii*'))
+    assert not list((resource_root() / 'assets').rglob('research-vessel-ii*'))
 
 
 @no_model

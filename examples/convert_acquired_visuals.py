@@ -9,8 +9,8 @@ from pathlib import Path
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-ORIG = ROOT / 'data/assets/visual-acquired/original'
-DERIVED = ROOT / 'data/assets/visual-acquired/derived'
+ORIG = ROOT / 'src/marine_sat_sim/resources/assets/visual-acquired/original'
+DERIVED = ROOT / 'src/marine_sat_sim/resources/assets/visual-acquired/derived'
 GUI_ENV = ROOT / 'src/marine_sat_sim/gui/assets/environment'
 
 

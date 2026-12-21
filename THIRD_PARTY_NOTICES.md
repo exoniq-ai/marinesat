@@ -8,21 +8,21 @@ parties and keeps the licence stated for it.
 
 | Material | Where | Origin | Licence |
 | --- | --- | --- | --- |
-| SY Carola hull scan (`SY_Carola.stl`) and its converted display mesh | `data/assets/visual-acquired/original/`, `data/assets/visual-acquired/derived/` | Scottish Maritime Museum, Scanning The Horizon, via Wikimedia Commons | CC0 1.0 |
-| Satellite dish model (`Satelite_Dish_Large.stl`) and its converted display mesh | `data/assets/visual-acquired/original/`, `data/assets/visual-acquired/derived/` | RichardEdwards, via Wikimedia Commons | CC0 1.0 |
-| "Kloofendal 43d Clear Puresky" sky image (HDR, tone-mapped JPEG, converted PNG) | `data/assets/visual-acquired/original/`, `src/marine_sat_sim/gui/assets/environment/` | Poly Haven, https://polyhaven.com/a/kloofendal_43d_clear_puresky | CC0 1.0 |
-| Kenney "Space Kit" and "Watercraft Kit" | `data/assets/visual-acquired/original/kenney_*` | Kenney, https://www.kenney.nl | CC0 1.0 (`License.txt` in each folder) |
-| Iridium NEXT two-line element sets, unchanged | `data/assets/orbit-sgp4/` | Element sets: 18th Space Defense Squadron, United States Space Command (USSPACECOM), via Space-Track.org (https://www.space-track.org), retrieved 2026-12-20 (gp_history, epochs 13-14 September 2026) | basic SSA data, redistributed under the USSPACECOM blanket approval with citation; not under the GPL; see the note below |
+| SY Carola hull scan (`SY_Carola.stl`) and its converted display mesh | `src/marine_sat_sim/resources/assets/visual-acquired/original/`, `src/marine_sat_sim/resources/assets/visual-acquired/derived/` | Scottish Maritime Museum, Scanning The Horizon, via Wikimedia Commons | CC0 1.0 |
+| Satellite dish model (`Satelite_Dish_Large.stl`) and its converted display mesh | `src/marine_sat_sim/resources/assets/visual-acquired/original/`, `src/marine_sat_sim/resources/assets/visual-acquired/derived/` | RichardEdwards, via Wikimedia Commons | CC0 1.0 |
+| "Kloofendal 43d Clear Puresky" sky image (HDR, tone-mapped JPEG, converted PNG) | `src/marine_sat_sim/resources/assets/visual-acquired/original/`, `src/marine_sat_sim/gui/assets/environment/` | Poly Haven, https://polyhaven.com/a/kloofendal_43d_clear_puresky | CC0 1.0 |
+| Kenney "Space Kit" and "Watercraft Kit" | `src/marine_sat_sim/resources/assets/visual-acquired/original/kenney_*` | Kenney, https://www.kenney.nl | CC0 1.0 (`License.txt` in each folder) |
+| Iridium NEXT two-line element sets, unchanged | `src/marine_sat_sim/resources/assets/orbit-sgp4/` | Element sets: 18th Space Defense Squadron, United States Space Command (USSPACECOM), via Space-Track.org (https://www.space-track.org), retrieved 2026-12-20 (gp_history, epochs 13-14 September 2026) | basic SSA data, redistributed under the USSPACECOM blanket approval with citation; not under the GPL; see the note below |
 | Files of the Marine Systems Simulator (MSS) at a pinned revision | `veriler/acquired/mss/` | Marine Systems Simulator, https://github.com/cybergalactic/MSS | MIT, Copyright (c) 2004 Thor I. Fossen (`LICENSE` in the folder); file headers are kept |
 | `Wave_init.m` of the MSS (exception to the MIT row above) | `veriler/acquired/mss/98970f71a21cfe81e7e29abdcc1bb6741789cddc/interpretation_sources/SIMULINK/init/` | Thor I. Fossen and Tristan Perez, Marine Systems Simulator | GPL-3.0-or-later, Copyright (C) 2008 Thor I. Fossen and Tristan Perez (file header); compatible with the GPL-3.0-only release, not covered by any EXONIQ commercial licence |
 | 19 WAV sound files of the interface | `src/marine_sat_sim/gui/assets/audio/` | synthesised by the project's own code (see `manifest.json` in the folder); no recorded or third-party sound | GPL-3.0-only, as the code that generates them |
 | Shader sources (GLSL, QML, HLSL) | `src/marine_sat_sim/gui/assets/shaders/`, `src/marine_sat_sim/gui/*.qml`, `src/marine_sat_sim/visualization/*.hlsl` | written for the project; the origin of each file is not recorded. A three-line hash function in `ocean_gpu.frag` that matched a published third-party function was replaced in v1.0.0 by the common one-line sine hash | GPL-3.0-only (author to confirm originality) |
-| Component reference values (motors, gearboxes, encoders, inertial units, wind sensors, antennas) | `data/component_library/` | numeric values transcribed from the manufacturers' public pages; the source link is stored with each value | factual data; no datasheet or CAD file is redistributed |
-| Geostationary slot and antenna reference values | `data/assets/geo-reference/`, `data/assets/antenna-reference/` | values transcribed from operator and manufacturer pages | factual data; no source media are redistributed |
+| Component reference values (motors, gearboxes, encoders, inertial units, wind sensors, antennas) | `src/marine_sat_sim/resources/component_library/` | numeric values transcribed from the manufacturers' public pages; the source link is stored with each value | factual data; no datasheet or CAD file is redistributed |
+| Geostationary slot and antenna reference values | `src/marine_sat_sim/resources/assets/geo-reference/`, `src/marine_sat_sim/resources/assets/antenna-reference/` | values transcribed from operator and manufacturer pages | factual data; no source media are redistributed |
 
 Note on the element sets:
 
-- **Space-Track element sets.** The 80 element sets in `data/assets/orbit-sgp4/iridium-next.tle.txt` are data of the
+- **Space-Track element sets.** The 80 element sets in `src/marine_sat_sim/resources/assets/orbit-sgp4/iridium-next.tle.txt` are data of the
   18th Space Defense Squadron, USSPACECOM, retrieved from Space-Track.org on 2026-12-20 (class `gp_history`, the query
   URL is in `iridium-next.receipt.json`). Lines 1 and 2 are copied unchanged. They are not covered by the GPL-3.0-only
   licence of this repository. Space-Track's documentation (https://www.space-track.org/documentation#/odr) states that

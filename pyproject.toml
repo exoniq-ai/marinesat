@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "marine-sat-sim"
-version = "1.0.0"
+version = "1.0.1.dev0"
 description = "MarineSat: a modular simulator for shipborne satellite-antenna pointing studies"
 readme = "README.md"
 requires-python = ">=3.12"
 license = "GPL-3.0-only"
-license-files = ["LICENSE.txt"]
+license-files = ["LICENSE.txt", "THIRD_PARTY_NOTICES.md"]
 authors = [{ name = "Vedat Yeğin" }]
 keywords = ["satellite antenna", "moving-base simulation", "pointing control", "seakeeping", "SGP4"]
 classifiers = [
@@ -41,14 +41,18 @@ Homepage = "https://exon-iq.com"
 Repository = "https://github.com/exoniq-ai/marinesat"
 Issues = "https://github.com/exoniq-ai/marinesat/issues"
 
+[tool.setuptools]
+include-package-data = false
+
 [tool.setuptools.packages.find]
 where = ["src"]
+namespaces = false
 
 [project.gui-scripts]
 marinesat = "marine_sat_sim.gui.main:main"
 
 [tool.setuptools.package-data]
-marine_sat_sim = ["gui/*.qml", "gui/assets/components/*.png", "gui/assets/components/*.json", "gui/assets/*.png", "gui/assets/environment/*.png", "gui/assets/shaders/*", "gui/assets/audio/*", "visualization/*.hlsl"]
+marine_sat_sim = ["gui/*.qml", "gui/assets/components/*.png", "gui/assets/components/*.json", "gui/assets/*.png", "gui/assets/environment/*.png", "gui/assets/shaders/*", "gui/assets/audio/*", "visualization/*.hlsl", "resources/assets/*.json", "resources/assets/*/*.json", "resources/assets/*/*.txt", "resources/assets/visual-acquired/derived/*", "resources/assets/visual-acquired/original/kenney_*/License.txt", "resources/component_library/*.json"]
 
 [tool.pytest.ini_options]
 addopts = "--strict-config --strict-markers"

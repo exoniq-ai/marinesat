@@ -5,6 +5,7 @@ import math
 import sys
 import time
 from pathlib import Path
+from marine_sat_sim.locations import workspace_root
 from PySide6.QtCore import Qt,QTimer,QAbstractTableModel,QModelIndex,QUrl,Signal
 from PySide6.QtGui import QAction,QColor,QShortcut,QKeySequence,QDesktopServices
 from PySide6.QtWidgets import (QApplication,QMainWindow,QDockWidget,QWidget,QVBoxLayout,QHBoxLayout,QLabel,
@@ -24,7 +25,7 @@ from .viewport import Viewport
 from .icons import icon
 from marine_sat_sim.application.presentation import (property_label,PROPERTY_HELP,display_unit,to_display,from_display,signal_label,display_settings,DISPLAY_DEFAULTS)
 
-ROOT=Path(__file__).resolve().parents[3]
+ROOT=workspace_root()
 OUTPUT=ROOT/'outputs/milestone_0_5_1/interactive'
 OPEN_PROJECT_FILTER='MarineSat project (*.msatproj *.json);;All files (*)'     # a saved project may carry either extension (e.g. design_project.json)
 from .theme import THEME,COLORS,VERSION

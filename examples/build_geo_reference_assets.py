@@ -9,7 +9,7 @@ from pathlib import Path
 from marine_sat_sim.assets.models import AssetDefinition, AssetReference, DatasetProvenance, PayloadReference
 from marine_sat_sim.satellite.reference import NominalGEOReference
 
-ROOT = Path(__file__).resolve().parents[1] / 'data/assets/geo-reference'
+ROOT = Path(__file__).resolve().parents[1] / 'src/marine_sat_sim/resources/assets/geo-reference'
 
 def save_immutable(path, data):
     if path.exists():

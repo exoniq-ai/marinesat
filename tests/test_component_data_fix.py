@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pytest
 
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.advanced import motor_models as mm
 from marine_sat_sim.application import component_extension as ce
 from marine_sat_sim.drive_design import capability as C, products
@@ -64,7 +65,7 @@ def test_gp42c_fields_are_filled_but_stay_reference_only(rid, tc, ti, eff, mass_
 
 @pytest.mark.parametrize('rid', ['manufacturer.renishaw.tonic', 'manufacturer.renishaw.resolute'])
 def test_encoders_keep_counts_and_accuracy_unknown_with_a_reason(rid):
-    data = json.loads((Path(ce.__file__).resolve().parents[3]/'data'/'component_library'/'component_verification_20261029.json').read_text(encoding='utf8'))
+    data = json.loads((resource_root()/'component_library'/'component_verification_20261029.json').read_text(encoding='utf8'))
     assert 'counts/rev and accuracy depend on the ordered scale ring' in data['not_found'][rid]
     record = ce.real_records()[rid]
     assert not any(k for k in record.parameters if 'count' in k or 'accuracy' in k or 'resolution' in k)

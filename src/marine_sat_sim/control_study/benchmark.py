@@ -10,6 +10,7 @@ another directory. This module does not write golden CSVs.
 from dataclasses import dataclass
 import json
 from pathlib import Path
+from marine_sat_sim.locations import workspace_root
 import numpy as np
 from marine_sat_sim.application.project import new_project
 from marine_sat_sim.application.service import build_scenario, run_metadata
@@ -51,7 +52,7 @@ CASES = (
 
 def repo_root() -> Path:
     """Workspace root that contains ``src`` and ``outputs``."""
-    return Path(__file__).resolve().parents[3]
+    return workspace_root()
 
 
 def default_output_dir() -> Path:

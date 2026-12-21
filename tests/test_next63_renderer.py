@@ -1,6 +1,7 @@
 """NEXT-6.3 renderer architecture contracts. Display-only; no physics mutation."""
 from pathlib import Path
 import numpy as np
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.application.presentation import display_settings
 from marine_sat_sim.application.project import new_project
 from marine_sat_sim.application.modular import composition_summary
@@ -16,7 +17,7 @@ from marine_sat_sim.application.service import build_scenario
 from marine_sat_sim.core.simulation_engine import SimulationEngine
 
 ROOT = Path(__file__).resolve().parents[1]
-KENNEY_OBJ = ROOT / 'data/assets/visual-acquired/original/kenney_watercraft-pack/Models/OBJ format/ship-small.obj'
+KENNEY_OBJ = resource_root() / 'assets/visual-acquired/original/kenney_watercraft-pack/Models/OBJ format/ship-small.obj'
 
 
 def test_production_backend_is_qt_quick_3d():

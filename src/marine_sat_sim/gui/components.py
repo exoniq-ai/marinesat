@@ -1,6 +1,7 @@
 """Native offline catalog, explicit compatibility and transactional replacement UI."""
 import json
 from pathlib import Path
+from marine_sat_sim.locations import workspace_root
 import numpy as np
 from PySide6.QtCore import Qt,QSize,Signal
 from PySide6.QtGui import QIcon
@@ -349,7 +350,7 @@ class ComponentsWorkspace(QWidget):
         if confirm is not None and not confirm('EXPERIMENT'):return
         self.refuse_experiment()                 # APPLY AND RUN may have applied a design
         from marine_sat_sim.components.experiments import ComponentComparisonJob
-        root=Path(output_root) if output_root is not None else Path(__file__).resolve().parents[3]/'outputs/component_experiments'
+        root=Path(output_root) if output_root is not None else workspace_root()/'outputs/component_experiments'
         self.comparison_job=ComponentComparisonJob(self.main.project,self.selected_id,candidate,root,duration,seeds)
         self.comparison_text.setPlainText(f'Running installed/candidate comparison: same {seeds} wave seeds; {duration:g} s each.\nShort transient software demonstration, not a steady-state performance estimate.\nNo automatic component installation or tuning.');self.tabs.setCurrentIndex(3)
         self.comparison_job.start();self.comparison_timer.start()

@@ -2,9 +2,10 @@
 import logging
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
+from marine_sat_sim.locations import workspace_root
 import tempfile
 
-LOG_DIR=Path(__file__).resolve().parents[3]/'launcher/logs'
+LOG_DIR=workspace_root()/'launcher/logs'
 
 
 def application_log():

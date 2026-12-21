@@ -11,6 +11,7 @@ import hashlib
 import json
 import shutil
 from pathlib import Path
+from marine_sat_sim.locations import workspace_root
 
 from marine_sat_sim.research_extension.discrete_pid import PIDGains, replay_held_commands
 from marine_sat_sim.research_extension.linear_axis import closed_loop_step, reflected_plant
@@ -30,7 +31,7 @@ TOLERANCES = {
 
 
 def repo_root() -> Path:
-    return Path(__file__).resolve().parents[3]
+    return workspace_root()
 
 
 def pointing_statistics(error_deg: list[float]) -> dict:

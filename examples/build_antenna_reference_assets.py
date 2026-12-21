@@ -6,7 +6,7 @@ from marine_sat_sim.assets.models import AssetDefinition, AssetReference, Datase
 from build_geo_reference_assets import save_immutable
 
 def run():
-    root=Path(__file__).resolve().parents[1]/'data/assets/antenna-reference'
+    root=Path(__file__).resolve().parents[1]/'src/marine_sat_sim/resources/assets/antenna-reference'
     root.mkdir(parents=True,exist_ok=True)
     identity=AssetReference(asset_id='antenna.intellian-v100nx-ku',version='1.0.0',kind='AntennaDefinition')
     provenance=DatasetProvenance(classification='MANUFACTURER_DATA',source='Intellian v100NX Ku variant public specifications',

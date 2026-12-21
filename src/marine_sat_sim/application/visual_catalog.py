@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 from marine_sat_sim.assets.models import VisualAssetMetadata
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.application.visual_geometry import (
     resolved_sky_path, acquired_vessel_npz, acquired_dish_npz, production_hull, production_dish)
 
@@ -10,7 +11,7 @@ from marine_sat_sim.application.visual_geometry import (
 # AntennaDynamics, Controller, or AntennaRFModel.
 
 GUI_ASSETS=Path(__file__).resolve().parents[1]/'gui'/'assets'/'components'
-RECEIPT=Path(__file__).resolve().parents[3]/'data'/'assets'/'visual-acquired'/'derived'/'conversion_receipt.json'
+RECEIPT=resource_root()/'assets'/'visual-acquired'/'derived'/'conversion_receipt.json'
 
 
 def conversion_receipt():

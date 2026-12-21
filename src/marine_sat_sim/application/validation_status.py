@@ -6,8 +6,9 @@ stays available under an explicit HISTORICAL EVIDENCE heading.
 from __future__ import annotations
 import json
 from pathlib import Path
+from marine_sat_sim.locations import workspace_root
 
-_ROOT = Path(__file__).resolve().parents[3]
+_ROOT = workspace_root()
 
 CURRENT_FALLBACK = dict(
     pytest_passed=315, pytest_failed=0, pytest_skipped=0,

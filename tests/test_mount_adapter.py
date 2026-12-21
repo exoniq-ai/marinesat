@@ -1,6 +1,7 @@
 import copy
 import math
 import pytest
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.visualization.mount_adapter import surface_adapter, SITES
 from marine_sat_sim.visualization.vessel_runtime import IDS
 from marine_sat_sim.visualization.antenna_geometry import HIERARCHY
@@ -53,7 +54,7 @@ def test_sloped_deck_uses_surface_rotation_without_clearance_offset():
 def test_measured_adapters_are_complete_and_carry_asset_hashes():
     import json
     from pathlib import Path
-    data=json.loads((Path(__file__).resolve().parents[1]/'data/assets/visual-mount-adapters.json').read_text())
+    data=json.loads((resource_root()/'assets/visual-mount-adapters.json').read_text())
     assert set(data['mounts'])==set(IDS)
     assert not data['native_visual_acceptance']
     for adapter in data['mounts'].values():

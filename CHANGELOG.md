@@ -2,6 +2,18 @@
 
 All notable changes to MarineSat are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased] - 1.0.1.dev0
+
+- Packaging: the component library and the reference, satellite and visual assets moved from `data/` to
+  `src/marine_sat_sim/resources/` (bytes unchanged) and are installed with the package, so a regular
+  (`pip install .`), wheel or sdist installation finds them like an editable one. Files are resolved through
+  `marine_sat_sim.locations`; `outputs/` and `launcher/logs/` are created in the source checkout, in
+  `MARINESAT_WORKSPACE` if set, or otherwise in the working directory (previously in the folder above
+  `site-packages` for a regular installation).
+- The wheel ships the derived visual meshes and the Kenney `License.txt` files; the original third-party model files stay
+  in the repository and the source distribution only. `THIRD_PARTY_NOTICES.md` is a licence file of the wheel.
+- `MANIFEST.in` added; the source distribution now contains tests, examples, docs and `veriler/`.
+
 ## [1.0.0] - 2026-12-20
 
 First public release.

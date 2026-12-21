@@ -1,6 +1,7 @@
 from datetime import datetime, timezone
 import numpy as np
 import pytest
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.satellite.reference import NominalGEOReference, OrbitState
 from marine_sat_sim.satellite.geo import GEOSatellite
 
@@ -49,7 +50,7 @@ def test_registered_operator_slot_assets():
     from marine_sat_sim.assets.registry import AssetRegistry
     from marine_sat_sim.assets.models import AssetReference
     from marine_sat_sim.satellite.reference import load_nominal_geo
-    registry=AssetRegistry().discover(Path(__file__).resolve().parents[1]/'data/assets/geo-reference')
+    registry=AssetRegistry().discover(resource_root()/'assets/geo-reference')
     for name in ('5b','6a'):
         ref=AssetReference(asset_id='satellite.turksat-'+name,version='1.0.0',kind='SatelliteDefinition')
         result=load_nominal_geo(registry,ref)

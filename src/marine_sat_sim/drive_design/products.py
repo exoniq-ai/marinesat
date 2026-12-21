@@ -248,7 +248,7 @@ BINDING_EFFICIENCY_KEYS = ('max_efficiency',)
 
 
 def _binding_value(rid, keys, unit):
-    """Sourced datasheet row of data/component_library/component_bindings.json for a record (value, source text) or (None, None).
+    """Sourced datasheet row of resources/component_library/component_bindings.json for a record (value, source text) or (None, None).
     Used only for a field the library record itself does not carry; the unit must match exactly."""
     from marine_sat_sim.application.component_extension import _bindings
     extra = _bindings().get(rid) or {}

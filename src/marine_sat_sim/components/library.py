@@ -4,6 +4,7 @@ from pathlib import Path
 from typing import Literal
 from pydantic import Field, StrictFloat, StrictInt, StrictStr, model_validator
 from .models import Model
+from marine_sat_sim.locations import resource_root
 
 SourceClass = Literal['MANUFACTURER_DATASHEET','MANUFACTURER_CAD','MEASURED','DERIVED',
                       'USER_DEFINED','GENERIC_SYNTHETIC','REFERENCE_ONLY','UNKNOWN']
@@ -113,7 +114,7 @@ class LibraryRecord(Model):
         return self
 
 
-ROOT=Path(__file__).resolve().parents[3]
+ROOT=resource_root()
 
 
 def load_library(catalog):
@@ -129,12 +130,12 @@ def load_library(catalog):
             executable_definition_id=d.id if active else None,visual_status='GENERIC_VISUAL',
             visual_source=d.visual.source,cad_rights='PROJECT_ORIGINAL',
             provenance=Evidence(source_classification='GENERIC_SYNTHETIC' if d.provenance.origin=='SYNTHETIC' else 'USER_DEFINED',source_name=d.provenance.source))
-    data=json.loads((ROOT/'data/component_library/component_sources.json').read_text(encoding='utf-8'))
+    data=json.loads((ROOT/'component_library/component_sources.json').read_text(encoding='utf-8'))
     for item in data['components']:
         record=LibraryRecord.model_validate(item)
         if record.component_id in records: raise ValueError('Duplicate library ID')
         records[record.component_id]=record
-    user_dir=ROOT/'data/component_library/user'
+    user_dir=ROOT/'component_library/user'
     if user_dir.exists():
         for path in sorted(user_dir.glob('*.json')):
             record=validate_import(path.read_text(encoding='utf-8'),records)
@@ -155,7 +156,7 @@ def validate_import(text, existing):
 
 def import_component(path, existing, destination=None):
     record=validate_import(Path(path).read_text(encoding='utf-8'),existing)
-    directory=Path(destination) if destination else ROOT/'data/component_library/user'
+    directory=Path(destination) if destination else ROOT/'component_library/user'
     directory.mkdir(parents=True,exist_ok=True)
     with (directory/(record.component_id+'.json')).open('x',encoding='utf-8') as stream:
         stream.write(record.model_dump_json(indent=2))

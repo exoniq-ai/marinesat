@@ -27,8 +27,8 @@ from marine_sat_sim.visualization.satellite_state import (
 
 ROOT = Path(__file__).resolve().parents[1]
 GEO_RESULTS = ROOT / 'outputs' / 'geo_tracking' / 'experiments' / 'cd0c98ab-e01e-4743-bd0b-91953619444d' / 'runs' / '560d47e0-0a00-4f93-853f-0278c1a8f79e' / 'payload' / 'RUN-20260914-125249-983804ec' / 'results.csv'
-TURKSAT = ROOT / 'data' / 'assets' / 'geo-reference' / 'turksat-5b.json'
-TLE = ROOT / 'data' / 'assets' / 'orbit-sgp4' / 'iridium-next.tle.txt'
+TURKSAT = ROOT / 'src' / 'marine_sat_sim' / 'resources' / 'assets' / 'geo-reference' / 'turksat-5b.json'
+TLE = ROOT / 'src' / 'marine_sat_sim' / 'resources' / 'assets' / 'orbit-sgp4' / 'iridium-next.tle.txt'
 # Existing synthetic scenario geodetic origin. Not inferred from Unreal.
 OBSERVER = (math.radians(36.0), math.radians(30.0), 0.0)
 

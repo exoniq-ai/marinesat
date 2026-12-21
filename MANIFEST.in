@@ -1,0 +1,10 @@
+graft src
+graft tests
+graft examples
+graft docs
+graft launcher
+graft veriler
+include README.md CHANGELOG.md CITATION.cff CONTRIBUTING.md LICENSE.txt THIRD_PARTY_NOTICES.md constraints-reference.txt requirements.txt launch_marinesat.ps1
+global-exclude __pycache__
+global-exclude *.py[cod]
+prune src/marine_sat_sim/resources/component_library/user

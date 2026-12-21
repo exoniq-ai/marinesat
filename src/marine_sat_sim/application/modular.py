@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 import hashlib
 from marine_sat_sim.assets.registry import AssetRegistry
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.assets.models import AssetComposition, AssetReference
 from marine_sat_sim.satellite.reference import load_nominal_geo
 from marine_sat_sim.satellite.sgp4_provider import SGP4OrbitProvider, load_tle_satellite
@@ -15,7 +16,7 @@ ALLOWED_TRACKING_ROLES = {'SatelliteDefinition', 'OrbitModel', 'AntennaDefinitio
 
 
 def reference_registry():
-    return AssetRegistry().discover(Path(__file__).resolve().parents[3]/'data/assets')
+    return AssetRegistry().discover(resource_root()/'assets')
 
 
 def fingerprint(definition):

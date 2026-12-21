@@ -40,7 +40,7 @@ Bit-identical results: `softwarex_examples.py` sets `OPENBLAS_NUM_THREADS`, `OMP
 | --- | --- | --- | --- | --- | --- |
 | 1 `ex1_geo` | geostationary, 50° E | 1.5 m, 6.5 s | 2026 | 60 s | 2–60 s |
 | 2 `ex2_*` | geostationary, 50° E | 0.5 m, 5.5 s; 1.5 m, 6.5 s; 2.5 m, 7.5 s | 2026–2029 for both gains (common random numbers) | 20 s | 2–20 s |
-| 3 `ex3_leo_rising`, `ex3_leo_zenith` | Iridium 165, SGP4, element set in the repository (`data/assets/orbit-sgp4`) | 1.5 m, 6.5 s | 2026 | 60 s | 2–60 s |
+| 3 `ex3_leo_rising`, `ex3_leo_zenith` | Iridium 165, SGP4, element set in the repository (`src/marine_sat_sim/resources/assets/orbit-sgp4`) | 1.5 m, 6.5 s | 2026 | 60 s | 2–60 s |
 | 4 `ex4_advanced` | geostationary, 50° E | 1.5 m, 6.5 s | 2026–2029 for all five arms | 20 s | 2–20 s |
 
 Common to all: default project (two-axis pedestal, PID gains 60, 12, 12), steady wind 6 m/s, observer at 36° N, 30° E. Example 2 sweeps `pid.Kp` over 60 and 120. Example 4 runs the advanced mode at Kp 60 with five arms (baseline filter, aided extended Kalman filter or true attitude, each with the PID or an LQI law, except true attitude with PID only): `results/ex4_advanced/summary.json` holds the per-arm statistics and the paired differences against the baseline arm; the baseline arm equals Example 2 at Kp 60. The comparison is a demonstration of the experiment tools, not a ranking: the arms share wave and sensor realizations, but the PID keeps its untuned library gains while the LQI law is derived from the plant model, the aided filter receives simulated GNSS velocity and heading that the baseline filter does not, and the values depend on the 2 s settling window and the target geometry.

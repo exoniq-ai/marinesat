@@ -1,4 +1,5 @@
 import pytest
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.antenna.definition import AntennaReference, FrequencyRange, TrackingRequirement, compatibility
 
 def antenna():
@@ -28,7 +29,7 @@ def test_manufacturer_reference_keeps_unknown_dynamics():
     from marine_sat_sim.assets.registry import AssetRegistry
     from marine_sat_sim.assets.models import AssetReference
     from marine_sat_sim.antenna.definition import load_antenna_reference
-    registry=AssetRegistry().discover(Path(__file__).resolve().parents[1]/'data/assets/antenna-reference')
+    registry=AssetRegistry().discover(resource_root()/'assets/antenna-reference')
     a=load_antenna_reference(registry,AssetReference(asset_id='antenna.intellian-v100nx-ku',version='1.0.0',kind='AntennaDefinition'))
     assert a.dynamics is None and a.visual is None and a.rf is None
     assert a.reflector_diameter_m==1.05

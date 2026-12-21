@@ -2,6 +2,7 @@
 from datetime import datetime, timezone, timedelta
 import numpy as np
 import pytest
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.application.project import new_project, save_project, load_project
 from marine_sat_sim.application.modular import (
     sgp4_composition, constellation_composition, tracking_composition, resolve_tracking, reference_registry)
@@ -18,7 +19,7 @@ from sgp4.propagation import gstime
 
 def test_catalog_parse_and_registered_tle_epoch():
     from pathlib import Path
-    text = (Path(__file__).resolve().parents[1]/'data/assets/orbit-sgp4/iridium-next.tle.txt').read_text(encoding='ascii')
+    text = (resource_root()/'assets/orbit-sgp4/iridium-next.tle.txt').read_text(encoding='ascii')
     tles = parse_tle_catalog(text, DatasetProvenance(classification='PUBLISHED_MODEL', source='Space-Track test'))
     assert len(tles) == 80
     payload = load_tle_satellite(

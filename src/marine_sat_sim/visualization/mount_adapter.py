@@ -8,6 +8,7 @@ import hashlib
 import json
 from pathlib import Path
 from .vessel_runtime import IDS
+from marine_sat_sim.locations import resource_root
 
 SITES = {
     IDS[0]: ('bridge', None),  # center of the actual procedural bridge roof
@@ -45,7 +46,7 @@ def source_signature(u, actor):
 
 def reviewed_mount(u,vessel_backend,identity):
     """Small verified lookup during replay; expensive BVH work is audit-only."""
-    path=Path(__file__).resolve().parents[3]/'data/assets/visual-mount-adapters.json'
+    path=resource_root()/'assets/visual-mount-adapters.json'
     if not path.exists():raise RuntimeError('Reviewed visual mount data unavailable; run scene audit')
     data=json.loads(path.read_text(encoding='utf-8'))['mounts'][identity]
     label,_xy=SITES[identity]

@@ -11,7 +11,7 @@ dist/
 outputs/
 runs/
 launcher/logs/
-data/component_library/user/
+src/marine_sat_sim/resources/component_library/user/
 *.log
 *.lnk
 examples/softwarex/fig*.png

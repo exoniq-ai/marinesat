@@ -8,7 +8,7 @@ from marine_sat_sim.satellite.sgp4_provider import TLESatellitePayload, parse_tl
 from marine_sat_sim.satellite.constellation import ConstellationPayload, ConstellationMember
 
 ROOT = Path(__file__).resolve().parents[1]
-FOLDER = ROOT / 'data/assets/orbit-sgp4'
+FOLDER = ROOT / 'src/marine_sat_sim/resources/assets/orbit-sgp4'
 CATALOG = FOLDER / 'iridium-next.tle.txt'
 RETRIEVED = '2026-12-20T10:20:09+00:00'
 URL = ('https://www.space-track.org/basicspacedata/query/class/gp_history/NORAD_CAT_ID/'

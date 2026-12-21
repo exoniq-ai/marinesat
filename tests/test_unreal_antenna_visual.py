@@ -6,6 +6,7 @@ from pathlib import Path
 
 import pytest
 
+from marine_sat_sim.locations import resource_root
 from marine_sat_sim.application.antenna_visual_selection import (
     catalog, radome_visible, selected_visual, set_radome, set_visual)
 from marine_sat_sim.application.project import new_project
@@ -19,7 +20,7 @@ from marine_sat_sim.visualization.antenna_runtime import (
 from marine_sat_sim.visualization.vessel_runtime import IDS as VESSELS
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSET = ROOT / 'data' / 'assets' / 'visual-antennas' / 'generic-maritime-stabilized-vsat-unreal-v1.asset.json'
+ASSET = resource_root() / 'assets' / 'visual-antennas' / 'generic-maritime-stabilized-vsat-unreal-v1.asset.json'
 
 
 class Backend:

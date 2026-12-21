@@ -39,9 +39,9 @@ python -m venv .venv
 pip install -e ".[gui,dev]"
 ```
 
-Use the editable install shown above: component, satellite and visual asset registries are read from the `data/`
-folder of the repository, which is not copied into a regular (non-editable) installation. Leave out `gui` for
-headless use and `dev` if you do not run the tests.
+Component, satellite and visual asset registries are read from `src/marine_sat_sim/resources/`, which is installed
+with the package. Leave out `gui` for headless use and `dev` if you do not run the tests (the tests need the
+repository checkout).
 
 The dependency ranges install the newest releases. To install the versions with which the reference results were
 produced, add `-c constraints-reference.txt` to the `pip install` line. Stored hashes of computed values and the run
@@ -111,7 +111,7 @@ an external renderer, the third-party vessel model or third-party vessel data, w
 | `tests/` | pytest suite and its reference data |
 | `examples/softwarex/` | examples, figure script and result summaries of the SoftwareX article |
 | `examples/` | development and acceptance scripts (see `examples/README.md`) |
-| `data/` | component library, satellite element sets, reference and visual assets |
+| `src/marine_sat_sim/resources/` | component library, satellite element sets, reference and visual assets |
 | `veriler/acquired/mss/` | pinned MIT files of the Marine Systems Simulator; the S175 ShipX data and `FDIRadMod.m` are not distributed |
 | `docs/` | design notes written during development |
 | `launcher/` | Windows launcher scripts |
