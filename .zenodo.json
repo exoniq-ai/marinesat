@@ -1,7 +1,7 @@
 {
   "title": "MarineSat: a modular simulator for shipborne satellite-antenna pointing studies",
   "upload_type": "software",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MarineSat is an open-source Python package that simulates, in one time-domain run, the chain that determines the pointing error of a shipborne satellite antenna: irregular waves, six-degree-of-freedom vessel response with radiation memory, a two-axis moving-base pedestal with drives and sensors, a controller, and a geostationary or SGP4-propagated satellite target. It provides typed project files, seeded batch experiments with replicate statistics, hashed run records and an optional graphical interface. The bundled vessel data are synthetic; no hardware validation is claimed. Released under GPL-3.0-only; EXONIQ plans a separate commercial licence. Third-party components keep their own licences (see THIRD_PARTY_NOTICES.md). An earlier snapshot of the physics core (10.5281/zenodo.24305339) was released under the MIT licence and remains under it.",
   "creators": [
     {

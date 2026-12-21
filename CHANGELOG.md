@@ -2,7 +2,10 @@
 
 All notable changes to MarineSat are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
-## [Unreleased] - 1.0.1.dev0
+## [1.0.1] - 2026-12-21 (release candidate)
+
+Packaging fix. No change to the physical models, equations, controllers, estimators, solvers, default parameters,
+metrics or results: the article examples reproduce the raw telemetry of 1.0.0 bit for bit.
 
 - Packaging: the component library and the reference, satellite and visual assets moved from `data/` to
   `src/marine_sat_sim/resources/` (bytes unchanged) and are installed with the package, so a regular

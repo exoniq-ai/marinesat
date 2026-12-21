@@ -14,16 +14,16 @@ contact:
   - name: "EXONIQ Bilişim Teknolojileri Elektronik Ticaret Limited Şirketi"
     website: "https://exon-iq.com"
     email: "marinesat@exon-iq.com"
-version: "1.0.0"
-doi: "10.5281/zenodo.25452742"
+version: "1.0.1"
+doi: "10.5281/zenodo.25452741"
 date-released: "2026-12-20"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25452742"
-    description: "Zenodo archive of release 1.0.0"
-  - type: doi
     value: "10.5281/zenodo.25452741"
     description: "Zenodo concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25452742"
+    description: "Zenodo archive of the previous release 1.0.0"
 keywords:
   - shipborne satellite antenna
   - moving-base simulation

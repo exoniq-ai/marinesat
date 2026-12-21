@@ -36,6 +36,13 @@ git clone https://github.com/exoniq-ai/marinesat.git
 cd marinesat
 python -m venv .venv
 .venv\Scripts\activate
+pip install ".[gui,dev]"
+```
+
+`pip install .` installs the package, with its data files, into the environment. For development (edits take effect
+without reinstalling, and the tests run from the checkout) use an editable installation instead:
+
+```
 pip install -e ".[gui,dev]"
 ```
 
@@ -161,7 +168,8 @@ licence and remains under MIT.
 ## Citation
 
 Please cite the software and the accompanying article; `CITATION.cff` holds the current reference. Release 1.0.0 is
-archived at Zenodo: https://doi.org/10.5281/zenodo.25452742 (all versions: https://doi.org/10.5281/zenodo.25452741).
+archived at Zenodo: https://doi.org/10.5281/zenodo.25452742. All versions: https://doi.org/10.5281/zenodo.25452741
+(the version DOI of release 1.0.1 is added when the record exists).
 
 ## Support
 
