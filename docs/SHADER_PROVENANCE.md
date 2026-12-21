@@ -1,9 +1,12 @@
 # Shader, QML and HLSL provenance
 
-Scope: the eleven GLSL, QML and HLSL source files of MarineSat. All of them are display code. None is read by the
+Scope: the eleven GLSL, QML and HLSL source files of MarineSat, and the HLSL embedded as a string in
+`visualization/antenna_unreal.py`. All of them are display code. None is read by the
 simulation (`core`, `control`, `sensors`, `satellite`, `vessel`, `hydrodynamics`, ...): the shaders are loaded only by
-`gui/scene.qml` (Qt Quick 3D) and `visualization/ocean_surface.hlsl` only by the optional Unreal bridge
-(`visualization/unreal_ocean.py`, which no other module imports). Simulation results, telemetry and metrics do not
+`gui/scene.qml` (Qt Quick 3D), `visualization/ocean_surface.hlsl` only by the optional Unreal bridge
+(`visualization/unreal_ocean.py`, which no other module imports), and `antenna_unreal.py` is imported only by
+`visualization/presentation_frame.py` (for the mount table `MOUNTS_CM`) and by tests; its material code runs only inside
+Unreal Engine. Simulation results, telemetry and metrics do not
 depend on these files.
 
 Licence of every file listed here: GPL-3.0-only, as part of MarineSat (`LICENSE.txt`).
@@ -14,7 +17,7 @@ a claim about authorship. Items marked "author confirmation" are in the final se
 
 ## 1. Files re-implemented in release 1.0.1
 
-Three files used a widely circulated one-line sine hash (`fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453)`
+Four files used a widely circulated one-line sine hash (`fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453)`
 and the `127.1 / 311.7` variant of the same idiom). That idiom is common shader folklore with no single canonical
 author or licence, so it was replaced rather than relied on.
 
@@ -23,6 +26,7 @@ author or licence, so it was replaced rather than relied on.
 | `src/marine_sat_sim/gui/assets/shaders/ocean_gpu.frag` | Sea-surface appearance: foam, ripples, wind streaks (display only) | sine hash `hash12` under a value-noise / fbm built on it | `hash12` now returns an integer-hash value in [0, 1); `vnoise` and `fbm` unchanged |
 | `src/marine_sat_sim/gui/assets/shaders/fish.vert` | Tail undulation of the decorative fish | same sine hash for the per-fish phase | phase from the same integer hash of the bit pattern of the fish position |
 | `src/marine_sat_sim/visualization/ocean_surface.hlsl` | Optional Unreal Engine sea material (custom node body) | `hash` with `127.1 / 311.7` constants, value noise built on it | `hash` replaced by the integer hash; `value`, `fbm` and all callers unchanged |
+| `src/marine_sat_sim/visualization/antenna_unreal.py` (string `_SURFACE_CODE`) | Optional Unreal Engine material of the antenna parts: roughness and normal detail (custom node body) | twelve inline `frac(sin(dot(..., float2(127.1, 311.7))) * 43758.5453)` lookups (and the `269.5 / 183.3`, `419.2 / 371.9` variants) in three value-noise layers | the same integer hash as `ocean_surface.hlsl` in a `MarineNoise` struct; the three layers are decorrelated by integer lattice offsets instead of different sine constants; marker `POLISH_20260923B` became `POLISH_20261221`, so that `_material_is_current` rebuilds materials made with the old code |
 
 ### The replacement hash
 
@@ -56,6 +60,8 @@ Language notes:
 - The HLSL file is the body of an Unreal custom material node; `uint` arithmetic is Shader Model 4 and later.
   It was compile-checked as a function body wrapped in a pixel shader with the Windows SDK `fxc` (`-T ps_5_0`): the
   previous and the new body both compile without errors or warnings. It was not run in Unreal Engine.
+- The embedded body of `antenna_unreal.py` was checked the same way (wrapped in a pixel shader, `fxc -T ps_5_0`): the
+  previous and the new body compile without errors or warnings; it was not run in Unreal Engine.
 - Values differ from the sine hash, so the noise pattern (foam patches, ripple detail, the phase offset of each fish)
   changes; its character (smooth value noise in [0, 1], same call signatures, same scales) does not.
   Fig. 2 of the SoftwareX article was re-captured with the new shaders for this reason.

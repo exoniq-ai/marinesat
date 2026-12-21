@@ -58,7 +58,7 @@ def _material_has_parameter(unreal, material, name):
 def _material_is_current(unreal, material):
     if not _material_has_parameter(unreal, material, 'NormalScale'):
         return False
-    return any('POLISH_20260923B' in (getattr(expr, 'code', None) or '') for expr in _material_expressions(unreal, material))
+    return any('POLISH_20261221' in (getattr(expr, 'code', None) or '') for expr in _material_expressions(unreal, material))
 
 
 def _label_parts(label):
@@ -71,32 +71,42 @@ def _label_parts(label):
 
 
 _SURFACE_CODE = """
-// POLISH_20260923B project-original value noise. No nested functions, no texture sample.
+// POLISH_20261221 project-original value noise. No free functions (a struct holds them), no texture sample.
+struct MarineNoise {
+    // Pseudo-random lattice value in [0,1) written for MarineSat (docs/SHADER_PROVENANCE.md): two-lane 32-bit
+    // integer multiply / xorshift mixer, the same as in ocean_surface.hlsl; v holds integer-valued coordinates.
+    float hash(float2 v) {
+        uint2 q = (uint2)(int2)v;
+        uint a = q.x * 0x9c7d3befu;
+        a ^= a >> 13;
+        a += q.y * 0xc3c14963u;
+        a ^= a >> 14;
+        a *= 0x4b2dd079u;
+        a ^= a >> 13;
+        a *= 0x63b19cbfu;
+        a ^= a >> 15;
+        return (a >> 8) * (1.0 / 16777216.0);
+    }
+    // Smooth value noise of one lattice cell; salt shifts the lattice so that the three layers are independent.
+    float value(float2 i, float2 f, float2 salt) {
+        float2 k = i + salt;
+        return lerp(lerp(hash(k), hash(k + float2(1.0, 0.0)), f.x), lerp(hash(k + float2(0.0, 1.0)), hash(k + 1.0), f.x), f.y);
+    }
+};
+MarineNoise N;
 float3 q = Position.xyz * 0.55;
 float2 i = floor(q.xy);
 float2 f = frac(q.xy);
 f = f * f * (3.0 - 2.0 * f);
-float a = frac(sin(dot(i, float2(127.1, 311.7))) * 43758.5453);
-float b = frac(sin(dot(i + float2(1.0, 0.0), float2(127.1, 311.7))) * 43758.5453);
-float c = frac(sin(dot(i + float2(0.0, 1.0), float2(127.1, 311.7))) * 43758.5453);
-float d = frac(sin(dot(i + float2(1.0, 1.0), float2(127.1, 311.7))) * 43758.5453);
-float n1 = lerp(lerp(a, b, f.x), lerp(c, d, f.x), f.y);
+float n1 = N.value(i, f, float2(0.0, 0.0));
 float2 i2 = floor(q.yz + 19.2);
 float2 f2 = frac(q.yz + 19.2);
 f2 = f2 * f2 * (3.0 - 2.0 * f2);
-float a2 = frac(sin(dot(i2, float2(269.5, 183.3))) * 43758.5453);
-float b2 = frac(sin(dot(i2 + float2(1.0, 0.0), float2(269.5, 183.3))) * 43758.5453);
-float c2 = frac(sin(dot(i2 + float2(0.0, 1.0), float2(269.5, 183.3))) * 43758.5453);
-float d2 = frac(sin(dot(i2 + float2(1.0, 1.0), float2(269.5, 183.3))) * 43758.5453);
-float n2 = lerp(lerp(a2, b2, f2.x), lerp(c2, d2, f2.x), f2.y);
+float n2 = N.value(i2, f2, float2(211.0, 97.0));
 float2 i3 = floor(q.xz * 0.22);
 float2 f3 = frac(q.xz * 0.22);
 f3 = f3 * f3 * (3.0 - 2.0 * f3);
-float a3 = frac(sin(dot(i3, float2(419.2, 371.9))) * 43758.5453);
-float b3 = frac(sin(dot(i3 + float2(1.0, 0.0), float2(419.2, 371.9))) * 43758.5453);
-float c3 = frac(sin(dot(i3 + float2(0.0, 1.0), float2(419.2, 371.9))) * 43758.5453);
-float d3 = frac(sin(dot(i3 + float2(1.0, 1.0), float2(419.2, 371.9))) * 43758.5453);
-float cavity = lerp(lerp(a3, b3, f3.x), lerp(c3, d3, f3.x), f3.y);
+float cavity = N.value(i3, f3, float2(-137.0, 331.0));
 float rough = saturate(Roughness + (n1 - 0.5) * 0.10 * Detail - cavity * 0.04 * Detail);
 RoughOut = rough;
 return normalize(float3((n1 - 0.5) * NormalScale, (n2 - 0.5) * NormalScale, 1.0));

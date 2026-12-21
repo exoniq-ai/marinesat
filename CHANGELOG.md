@@ -16,7 +16,7 @@ metrics or results: the article examples reproduce the raw telemetry of 1.0.0 bi
 - The wheel ships the derived visual meshes and the Kenney `License.txt` files; the original third-party model files stay
   in the repository and the source distribution only. `THIRD_PARTY_NOTICES.md` is a licence file of the wheel.
 - `MANIFEST.in` added; the source distribution now contains tests, examples, docs and `veriler/`.
-- Shader provenance: the common one-line sine hash in `ocean_gpu.frag`, `fish.vert` and `ocean_surface.hlsl` was replaced by
+- Shader provenance: the common one-line sine hash in `ocean_gpu.frag`, `fish.vert`, `ocean_surface.hlsl` and the HLSL string of `antenna_unreal.py` was replaced by
   an integer hash written for MarineSat (display only; the noise pattern of foam, ripples and fish phase changes, no
   simulation code reads these files); `docs/SHADER_PROVENANCE.md` added.
 - Tests: `test_visual_mesh_import_does_not_replace_physical_hull` and `test_asset_provenance_is_present` locate the
