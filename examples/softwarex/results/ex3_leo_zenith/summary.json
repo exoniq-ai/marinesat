@@ -1,7 +1,7 @@
 {
- "experiment_id": "07b104c3-a68c-4ab0-a170-d4b05dc0fb2b",
+ "experiment_id": "3f194abb-34df-4e2b-a231-dbd8bce2ec14",
  "name": "SoftwareX example 3: SGP4 pass segment zenith",
- "wall_clock_s": 668.3836342999712,
+ "wall_clock_s": 412.61116189998575,
  "simulated_s": 60.0,
  "analysis_window": {
   "schema_version": 1,
@@ -12,7 +12,7 @@
   "schema": "marinesat.provenance.v1",
   "software": {
    "package": "marine-sat-sim",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "authority": "marine_sat_sim.__version__ (= pyproject.toml [project].version)"
   },
   "model_versions": {
@@ -29,8 +29,8 @@
    }
   },
   "source": {
-   "sha256": "9ed188debe5f823eccae213272036ec1c3bb7c9257b634bced5e9257fb4d113c",
-   "files": 263,
+   "sha256": "4a53508bc4e323f82d0e439d06d3cd856a04628aa1fcff08f1ee8de73574f891",
+   "files": 264,
    "status": "COMPUTED",
    "method": "sha256 over sorted lines \"<POSIX path relative to src/marine_sat_sim>\\0<sha256 of the file bytes, CRLF/CR -> LF>\\n\" of every *.py and *.qml file of the package, __pycache__ excluded; tests, examples, data, assets and third-party code not hashed",
    "root": "src/marine_sat_sim"
@@ -42,7 +42,7 @@
   "version_strings": [
    {
     "name": "package version",
-    "value": "1.0.0",
+    "value": "1.0.1",
     "where": "src/marine_sat_sim/__init__.py __version__ + pyproject.toml",
     "kind": "SOFTWARE",
     "locked": false,
@@ -81,7 +81,7 @@
     "role": "AGREES"
    }
   ],
-  "version_note": "VERSION STRINGS INCONSISTENT: the software version is marine-sat-sim 1.0.0, authority marine_sat_sim.__version__ (= pyproject.toml [project].version); run metadata application_version 0.4.0 (application/service.py run_metadata (metadata.json), locked) \u00b7 experiment software_version 0.5.0 (experiments/models.py ExperimentDefinition / RunRecord, locked) label the same software with another number. Read this provenance block, not those fields.",
+  "version_note": "VERSION STRINGS INCONSISTENT: the software version is marine-sat-sim 1.0.1, authority marine_sat_sim.__version__ (= pyproject.toml [project].version); run metadata application_version 0.4.0 (application/service.py run_metadata (metadata.json), locked) \u00b7 experiment software_version 0.5.0 (experiments/models.py ExperimentDefinition / RunRecord, locked) label the same software with another number. Read this provenance block, not those fields.",
   "note": "outside every identity hash (manifest_id, scientific fingerprint, ADVANCED fingerprint, effective identity)"
  },
  "blas_threads": {
@@ -92,7 +92,7 @@
  "runs": [
   {
    "label": "RUN-000001",
-   "run_id": "18e6a830-175b-4c6d-94e6-f66048e0ef60",
+   "run_id": "ec32d16f-145d-4e79-9a05-c54392d5fe8d",
    "seed": 2026,
    "overrides": {},
    "hs_m": 1.5,
@@ -159,7 +159,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 299.3368891860116,
@@ -183,7 +183,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 1.4376464854395261,
@@ -207,7 +207,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 14.089030369921971,
@@ -231,7 +231,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.15520154477431813,
@@ -255,7 +255,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.0,
@@ -279,7 +279,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 81.43498018259434,
@@ -303,7 +303,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.013482293714009861,
@@ -327,7 +327,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.8427610800119256,
@@ -351,7 +351,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 3.646018632488761,
@@ -375,7 +375,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.009517866940437008,
@@ -399,7 +399,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 33.84854721325369,
@@ -423,7 +423,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 20.996316648426856,
@@ -447,7 +447,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 8.49633156584216,
@@ -471,7 +471,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.979522321406103,
@@ -495,7 +495,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.09646388259621219,
@@ -519,7 +519,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.1389607254922244,
@@ -543,7 +543,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.03194665543560407,
@@ -567,7 +567,7 @@
    "n": 1,
    "failed_n": 0,
    "contributing_run_ids": [
-    "18e6a830-175b-4c6d-94e6-f66048e0ef60"
+    "ec32d16f-145d-4e79-9a05-c54392d5fe8d"
    ],
    "validation_status": "SYNTHETIC HYDRODYNAMIC VERIFICATION ONLY / PHYSICAL VALIDATION PENDING",
    "mean": 0.028102552668891747,
@@ -618,7 +618,7 @@
     "input_hash": "33d5ad3e272148f4d4fe4b9a4068a0bdf387a39be65f41457c3a005b335bf1d6"
    }
   },
-  "experiment_id": "07b104c3-a68c-4ab0-a170-d4b05dc0fb2b",
+  "experiment_id": "3f194abb-34df-4e2b-a231-dbd8bce2ec14",
   "asset_ids": {
    "SatelliteDefinition": "satellite.iridium-165@1.0.0",
    "OrbitModel": "orbit.sgp4-teme@1.0.0"
@@ -639,7 +639,7 @@
    "voltage_limit": 24.0
   },
   "overrides": {},
-  "marinesat_version": "1.0.0",
+  "marinesat_version": "1.0.1",
   "scientific_classification": "SYNTHETIC_HYDRO_SGP4_REFERENCE",
   "hydrodynamic_model": "SYNTHETIC"
  }

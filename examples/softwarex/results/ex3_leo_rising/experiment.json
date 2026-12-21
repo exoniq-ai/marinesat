@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "id": "fd116ba3-af47-48fe-ae22-5b8d486824e6",
+  "id": "f3413a90-08e9-4640-851b-46e02f57474a",
   "name": "SoftwareX example 3: SGP4 pass segment rising",
   "description": "",
   "research_question": "How do the required axis rates of a low-Earth-orbit pass interact with a two-axis pedestal?",
@@ -487,7 +487,7 @@
   "scenarios": [
     {
       "schema_version": 1,
-      "id": "923fd9e5-8840-4df2-a406-c805126d92a5",
+      "id": "632bc89a-c7ea-42ea-9c36-9bfb93869c6a",
       "name": "Hs 1.5 m, Tp 6.5 s",
       "hs_m": 1.5,
       "tp_s": 6.5,
@@ -1113,8 +1113,8 @@
   },
   "tags": [],
   "notes": "",
-  "created_utc": "2026-12-20T11:04:42.597145+00:00",
-  "modified_utc": "2026-12-20T11:04:42.597145+00:00",
+  "created_utc": "2026-12-21T09:11:25.305413+00:00",
+  "modified_utc": "2026-12-21T09:11:25.305413+00:00",
   "software_version": "0.5.0",
   "revision_of": null,
   "safety_threshold": 100

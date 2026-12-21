@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "id": "b404cca8-0aa2-4566-9aba-c4bbad6c1901",
+  "id": "b504ea95-2f9d-4e50-b4e3-b3875fcf0df6",
   "name": "SoftwareX example 2: PID gain sweep, Hs 0.5 m, Tp 5.5 s",
   "description": "",
   "research_question": "Does doubling the proportional gain of both axis controllers reduce the pointing error in this sea state?",
@@ -464,7 +464,7 @@
   "scenarios": [
     {
       "schema_version": 1,
-      "id": "6b283bfa-6d23-4260-b105-b76ac1788b7b",
+      "id": "3bb4de22-3e15-4737-876d-7c35448ea90e",
       "name": "Hs 0.5 m, Tp 5.5 s",
       "hs_m": 0.5,
       "tp_s": 5.5,
@@ -1019,8 +1019,8 @@
   },
   "tags": [],
   "notes": "",
-  "created_utc": "2026-12-20T11:16:25.454914+00:00",
-  "modified_utc": "2026-12-20T11:16:25.454914+00:00",
+  "created_utc": "2026-12-21T09:27:48.693669+00:00",
+  "modified_utc": "2026-12-21T09:27:48.693669+00:00",
   "software_version": "0.5.0",
   "revision_of": null,
   "safety_threshold": 100
