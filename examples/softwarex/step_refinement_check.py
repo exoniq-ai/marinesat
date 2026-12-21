@@ -125,18 +125,22 @@ def run(example, factor, work):
     experiment, record = load_experiment(example)
     dt, hydro_dt = BASE_DT_S / factor, BASE_HYDRO_DT_S / factor
     project = record.project.model_copy(update={'dt_s': dt})        # not validated on purpose: the schema fixes 0.002 s
-    names = recorded_channels(example, experiment)
+    wanted = recorded_channels(example, experiment)
     started = time.perf_counter()
     scenario = build(project, hydro_dt)
     state = scenario.initial_state.copy()
     steps = ticks_for(project.duration_s, dt)
-    data = {name: [] for name in names}
+    data = None
     for tick in range(steps + 1):
         t = tick * dt
         scenario.sample_and_control(tick, t, state)
         row = telemetry(scenario.observe(t, state))
         if not all(np.isfinite(v) for v in row.values() if isinstance(v, (float, int, np.number))):
             raise FloatingPointError('Nonfinite observable')
+        if data is None:        # metric channels that the model does not write (torque limits) are N/A, as in the published run
+            names = [name for name in wanted if name in row]
+            assert set(EXTRA_CHANNELS[example]) | {'time_s'} <= set(names)
+            data = {name: [] for name in names}
         for name in names:
             data[name].append(row[name])
         if tick != steps:
