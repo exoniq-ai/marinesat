@@ -13,6 +13,7 @@ All runs are **synthetic**: the vessel is the six-oscillator hydrodynamic fixtur
 | `results/<example>/experiment.json`, `manifest.json` | The frozen experiment definition and the experiment manifest written by the software |
 | `results/<example>/telemetry_50Hz.csv` | Plotted channels of the single-run examples, every 10th raw sample (the raw telemetry is 500 Hz) |
 | `make_figures.py` | Draws Figs. 3–5 from `results/` and writes `numbers.json`, from which the manuscript text is filled |
+| `step_refinement_check.py` | Step-refinement check of Examples 1 and 3 (vessel and antenna steps divided by 4); reference output in `results/step_refinement/` |
 
 ## Reproducing
 
@@ -33,6 +34,30 @@ python make_figures.py
 Cost: about 8–25 s of wall-clock time per simulated second on a four-core desktop computer, depending on how many runs share it. With all six commands running at once, the 60 s runs took 12 minutes and each gain experiment (8 runs of 20 s) 21 minutes. The commands are independent and can run in parallel. Example 4 (`advanced`, 5 arms by 4 seeds of 20 s, 400 simulated seconds, four simultaneous runs) took 773 s (12.9 min), about 150 s per run (the rerun with the corrected script took 801 s, 13.4 min; the final rerun on 16 December, which produced the published `results/ex4_advanced` while the other five commands ran on the same computer, took 1011 s, 16.9 min); `--duration`, `--replicates`, `--family` and `--skip-ideal` shorten or change it.
 
 Bit-identical results: `softwarex_examples.py` sets `OPENBLAS_NUM_THREADS`, `OMP_NUM_THREADS` and `MKL_NUM_THREADS` to 1 unless they are already set, and records the values in `summary.json` (`blas_threads`). The number of linear-algebra threads changes the summation order inside NumPy. With one thread, NumPy 2.3.5 and the seeds above, the raw 500 Hz telemetry repeats the published runs of Examples 1 to 3 bit for bit (its SHA-256 is in `summary.json`, `runs[].telemetry_sha256`). With the default of one thread per core the last bits of the vessel motion differ from the first time step on, and the run metrics then differ by up to about 0.3 % (peak values; pointing-error RMS by about 0.001 %, motor RMS by up to 0.005 %). The values printed in the article for Examples 1 to 3 did not change on a four-core computer; Example 4 was run only with one thread, and its repeatability with the default thread count was not tested (its baseline arm equals Example 2 at Kp 60 in every metric, and its telemetry digests differ because a different CSV writer is used).
+
+## Step-refinement check
+
+The project fixes the vessel (Cummins) step at 0.02 s and the antenna Runge-Kutta step at 0.002 s, so the check is made by a script (`step_refinement_check.py`) that rebuilds the scenario of a published example as `application.service.build_scenario` does, divides both steps by a factor (the step of the project is set with `Project.model_copy(update=...)`, which skips the schema check), keeps the sensor and controller period (0.01 s), the seeds and the analysis window, and evaluates the published metrics with `experiments.metrics.evaluate`. The run at the published steps reproduces every published metric of the example exactly (`step_refinement_check.py compare` states it in the output); the refined run uses 0.005 s and 0.0005 s (factor 4).
+
+```
+python step_refinement_check.py run geo    --factor 1 --work WORK
+python step_refinement_check.py run geo    --factor 4 --work WORK
+python step_refinement_check.py compare geo --work WORK
+python step_refinement_check.py run zenith --factor 1 --work WORK
+python step_refinement_check.py run zenith --factor 4 --work WORK
+python step_refinement_check.py compare zenith --work WORK
+```
+
+The four `run` commands are independent; with all four running at once on an eight-core computer (one BLAS thread each) the published steps took 8.4 and 8.8 minutes and the refined steps 29 and 31 minutes. `WORK` holds the raw channel arrays (about 60 MB for the refined runs). `compare` writes `results/step_refinement/step_refinement_<example>_x4.json`, the recorded reference output, with the reference and refined value and the relative change of every published metric, the run times and the environment.
+
+| Example | Quantities | Maximum relative change at factor 4 |
+| --- | --- | --- |
+| 1 `ex1_geo` | pointing-error RMS, 95th percentile and peak; roll, pitch, yaw and heave RMS and peak (the eleven quantities of the original check, as quoted in the article) | 1.57 x 10^-4 (pointing-error peak) |
+| 1 `ex1_geo` | the other published metrics (motor, controller error, energy) | up to 2.8 x 10^-3 (azimuth motor current peak); voltage peaks 2.0 x 10^-3 |
+| 3 `ex3_leo_zenith` | culmination, peak required and commanded azimuth rate, speed-limit fraction, pointing-error RMS before and after the first speed-limit hit, long-way fraction, elevation-stop fraction and times (50 Hz samples, as in `make_figures.py`) | 6.1 x 10^-4 (elevation-stop fraction); times unchanged |
+| 3 `ex3_leo_zenith` | the other published metrics | up to 6.9 x 10^-3 (elevation motor voltage peak) |
+
+The rates of the zenith pass are differences of consecutive samples (`principal_rate` in the scenario, 0.0005 s instead of 0.002 s apart), so a part of their change is the finer difference interval. The check varies the steps only; it is not a validation of the model.
 
 ## Settings
 

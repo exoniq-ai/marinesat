@@ -1,0 +1,471 @@
+{
+  "example": "ex3_leo_zenith",
+  "steps": {
+    "published": {
+      "hydro_dt_s": 0.02,
+      "dt_s": 0.002
+    },
+    "refined": {
+      "hydro_dt_s": 0.005,
+      "dt_s": 0.0005,
+      "factor": 4
+    }
+  },
+  "sampling_and_controller_period_s": 0.01,
+  "seed": 2026,
+  "analysis_window_s": [
+    2.0,
+    60.0
+  ],
+  "wall_s": {
+    "published_steps": 529.0521106000524,
+    "refined": 1849.258442100021
+  },
+  "published_steps_reproduce_published_metrics": {
+    "metrics_compared": 47,
+    "not_computed": [],
+    "max_abs_difference": 0.0,
+    "bit_identical": true
+  },
+  "metrics": {
+    "vessel_roll_rad__rms": {
+      "reference": 0.028102552668891747,
+      "refined": 0.028104574602854506,
+      "absolute": 2.0219339627591815e-06,
+      "relative": 7.194840933426559e-05
+    },
+    "vessel_roll_rad__abs_peak": {
+      "reference": 0.0631717556665648,
+      "refined": 0.0631788604670921,
+      "absolute": 7.104800527305e-06,
+      "relative": 0.00011246799225916385
+    },
+    "vessel_pitch_rad__rms": {
+      "reference": 0.03194665543560407,
+      "refined": 0.031949828307738466,
+      "absolute": 3.172872134395155e-06,
+      "relative": 9.931781875541927e-05
+    },
+    "vessel_pitch_rad__abs_peak": {
+      "reference": 0.07544253675221892,
+      "refined": 0.07545234737274606,
+      "absolute": 9.810620527142544e-06,
+      "relative": 0.00013004096825858648
+    },
+    "vessel_yaw_rad__rms": {
+      "reference": 0.024547780799316958,
+      "refined": 0.02454935993382952,
+      "absolute": 1.5791345125623635e-06,
+      "relative": 6.432901309784806e-05
+    },
+    "vessel_yaw_rad__abs_peak": {
+      "reference": 0.05837388861361948,
+      "refined": 0.058377201701197944,
+      "absolute": 3.3130875784631586e-06,
+      "relative": 5.675632816570947e-05
+    },
+    "vessel_heave_m__rms": {
+      "reference": 0.7777653087833244,
+      "refined": 0.7778557609993206,
+      "absolute": 9.045221599623954e-05,
+      "relative": 0.0001162975707128619
+    },
+    "vessel_heave_m__abs_peak": {
+      "reference": 1.9676582769850328,
+      "refined": 1.9679359594439405,
+      "absolute": 0.00027768245890769094,
+      "relative": 0.00014112331503678225
+    },
+    "controller_az_error_rad__rms": {
+      "reference": 2.0652061055482447,
+      "refined": 2.0651951451580906,
+      "absolute": 1.0960390154135524e-05,
+      "relative": 5.307165287130457e-06
+    },
+    "controller_az_error_rad__abs_peak": {
+      "reference": 6.223236300879629,
+      "refined": 6.22313933207016,
+      "absolute": 9.696880946918895e-05,
+      "relative": 1.5581733487362968e-05
+    },
+    "controller_el_error_rad__rms": {
+      "reference": 0.020462611660748274,
+      "refined": 0.02046467520730214,
+      "absolute": 2.0635465538647313e-06,
+      "relative": 0.00010084473028548262
+    },
+    "controller_el_error_rad__abs_peak": {
+      "reference": 0.055100706977401215,
+      "refined": 0.055120682516870634,
+      "absolute": 1.997553946941899e-05,
+      "relative": 0.0003625278252348319
+    },
+    "pointing_error_deg__rms": {
+      "reference": 8.49633156584216,
+      "refined": 8.496342342064263,
+      "absolute": 1.0776222103103805e-05,
+      "relative": 1.2683382256911324e-06
+    },
+    "pointing_error_deg__abs_peak": {
+      "reference": 33.84854721325369,
+      "refined": 33.85065558912845,
+      "absolute": 0.002108375874762203,
+      "relative": 6.228851895707506e-05
+    },
+    "az_motor_current_A__rms": {
+      "reference": 1.4376464854395261,
+      "refined": 1.4376384606382049,
+      "absolute": 8.02480132122696e-06,
+      "relative": 5.581901672283203e-06
+    },
+    "az_motor_current_A__abs_peak": {
+      "reference": 2.999999999999999,
+      "refined": 2.999999999999996,
+      "absolute": 3.1086244689504383e-15,
+      "relative": 1.036208156316813e-15
+    },
+    "az_motor_torque_Nm__rms": {
+      "reference": 0.28752929708790526,
+      "refined": 0.287527692127641,
+      "absolute": 1.604960264245392e-06,
+      "relative": 5.581901672283202e-06
+    },
+    "az_motor_torque_Nm__abs_peak": {
+      "reference": 0.5999999999999999,
+      "refined": 0.5999999999999992,
+      "absolute": 6.661338147750939e-16,
+      "relative": 1.1102230246251567e-15
+    },
+    "az_motor_speed_rad_s__rms": {
+      "reference": 13.282118209364734,
+      "refined": 13.281847681725,
+      "absolute": 0.00027052763973323124,
+      "relative": 2.0367808467665356e-05
+    },
+    "az_motor_speed_rad_s__abs_peak": {
+      "reference": 30.92135021531215,
+      "refined": 30.92159144520445,
+      "absolute": 0.00024122989229979908,
+      "relative": 7.801402287418316e-06
+    },
+    "az_motor_voltage_V__rms": {
+      "reference": 4.3700083345899925,
+      "refined": 4.369858667874808,
+      "absolute": 0.00014966671518479302,
+      "relative": 3.4248610923721545e-05
+    },
+    "az_motor_voltage_V__abs_peak": {
+      "reference": 14.089030369921971,
+      "refined": 14.089246265385635,
+      "absolute": 0.00021589546366307388,
+      "relative": 1.5323656631756525e-05
+    },
+    "el_motor_current_A__rms": {
+      "reference": 0.8427610800119256,
+      "refined": 0.8427778303328758,
+      "absolute": 1.6750320950165154e-05,
+      "relative": 1.9875527415110492e-05
+    },
+    "el_motor_current_A__abs_peak": {
+      "reference": 1.9176366263567177,
+      "refined": 1.9163319512967378,
+      "absolute": 0.0013046750599798873,
+      "relative": 0.0006803557264436564
+    },
+    "el_motor_torque_Nm__rms": {
+      "reference": 0.16855221600238512,
+      "refined": 0.16855556606657515,
+      "absolute": 3.3500641900274797e-06,
+      "relative": 1.9875527415077556e-05
+    },
+    "el_motor_torque_Nm__abs_peak": {
+      "reference": 0.3835273252713436,
+      "refined": 0.3832663902593476,
+      "absolute": 0.00026093501199597746,
+      "relative": 0.0006803557264436564
+    },
+    "el_motor_speed_rad_s__rms": {
+      "reference": 0.6711476433349053,
+      "refined": 0.671211980344298,
+      "absolute": 6.433700939267872e-05,
+      "relative": 9.586118647901488e-05
+    },
+    "el_motor_speed_rad_s__abs_peak": {
+      "reference": 2.107141433412691,
+      "refined": 2.1092409908048757,
+      "absolute": 0.0020995573921847033,
+      "relative": 0.0009964007915616254
+    },
+    "el_motor_voltage_V__rms": {
+      "reference": 1.6692771785746905,
+      "refined": 1.6693289568860978,
+      "absolute": 5.177831140734668e-05,
+      "relative": 3.1018402498953174e-05
+    },
+    "el_motor_voltage_V__abs_peak": {
+      "reference": 3.646018632488761,
+      "refined": 3.6206971529906204,
+      "absolute": 0.025321479498140675,
+      "relative": 0.00694496711358173
+    },
+    "pointing_error_deg__mean": {
+      "reference": 5.756103072453747,
+      "refined": 5.75621444473273,
+      "absolute": 0.00011137227898228019,
+      "relative": 1.9348555364698103e-05
+    },
+    "pointing_error_deg__percentile": {
+      "reference": 20.996316648426856,
+      "refined": 20.989228851055955,
+      "absolute": 0.007087797370900262,
+      "relative": 0.0003375733701097194
+    },
+    "az_current_limit_duration": {
+      "reference": 8.140000000000008,
+      "refined": 8.1355,
+      "absolute": 0.004500000000007276,
+      "relative": 0.0005528255528264461
+    },
+    "az_speed_limit_duration": {
+      "reference": 8.999999999999993,
+      "refined": 9.003499999999995,
+      "absolute": 0.003500000000002501,
+      "relative": 0.0003888888888891671
+    },
+    "az_voltage_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "az_electrical_energy": {
+      "reference": 299.3368891860116,
+      "refined": 299.3641026903743,
+      "absolute": 0.027213504362691765,
+      "relative": 9.091263170634796e-05
+    },
+    "el_current_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_speed_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_voltage_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_electrical_energy": {
+      "reference": 81.43498018259434,
+      "refined": 81.43712433923872,
+      "absolute": 0.002144156644376949,
+      "relative": 2.6329676013542326e-05
+    },
+    "required_az_rate_peak": {
+      "reference": 0.979522321406103,
+      "refined": 0.9795159861576278,
+      "absolute": 6.335248475153321e-06,
+      "relative": 6.467691788849774e-06
+    },
+    "required_el_rate_peak": {
+      "reference": 0.09646388259621219,
+      "refined": 0.09647559070649066,
+      "absolute": 1.1708110278466077e-05,
+      "relative": 0.0001213729943617863
+    },
+    "los_rate_max": {
+      "reference": 0.009517866940437008,
+      "refined": 0.0095178669387718,
+      "absolute": 1.6652079021239885e-12,
+      "relative": 1.7495599723602895e-10
+    },
+    "tracking_available_fraction": {
+      "reference": 0.1389607254922244,
+      "refined": 0.138886733735054,
+      "absolute": 7.399175717040518e-05,
+      "relative": 0.0005324652480642483
+    },
+    "az_speed_limit_fraction": {
+      "reference": 0.15520154477431813,
+      "refined": 0.15524004103412903,
+      "absolute": 3.8496259810893996e-05,
+      "relative": 0.0002480404422963201
+    },
+    "az_voltage_saturated_fraction": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_limit_hit_fraction": {
+      "reference": 0.013482293714009861,
+      "refined": 0.013474021775674347,
+      "absolute": 8.271938335514123e-06,
+      "relative": 0.0006135408789469184
+    }
+  },
+  "max_relative_change_all_published_metrics": {
+    "value": 0.00694496711358173,
+    "metric": "el_motor_voltage_V__abs_peak"
+  },
+  "n_published_metrics_nonzero": 42,
+  "zero_valued_published_metrics": {
+    "az_voltage_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_current_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_speed_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_voltage_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "az_voltage_saturated_fraction": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    }
+  },
+  "article_numbers": {
+    "culmination_el_deg": {
+      "reference": 87.54033301528565,
+      "refined": 87.5403330141554,
+      "absolute": 1.1302603297735914e-09,
+      "relative": 1.2911309459791906e-11,
+      "published_from_50Hz_file": 87.54033301528565,
+      "published_steps_equal_published": true
+    },
+    "culmination_t_s": {
+      "reference": 34.7,
+      "refined": 34.7,
+      "absolute": 0.0,
+      "relative": 0.0,
+      "published_from_50Hz_file": 34.7,
+      "published_steps_equal_published": true
+    },
+    "required_az_rate_peak_deg_s": {
+      "reference": 56.11867671053626,
+      "refined": 56.119713084410954,
+      "absolute": 0.001036373874690355,
+      "relative": 1.846753942606377e-05,
+      "published_from_50Hz_file": 56.11867671053626,
+      "published_steps_equal_published": true
+    },
+    "commanded_az_rate_peak_deg_s": {
+      "reference": 232.14080033756582,
+      "refined": 232.20353823630612,
+      "absolute": 0.0627378987402949,
+      "relative": 0.0002702579583126492,
+      "published_from_50Hz_file": 232.14080033756582,
+      "published_steps_equal_published": true
+    },
+    "speed_limit_fraction": {
+      "reference": 0.15520154477431813,
+      "refined": 0.15524004103412903,
+      "absolute": 3.8496259810893996e-05,
+      "relative": 0.0002480404422963201,
+      "published_from_50Hz_file": 0.15520154477431813,
+      "published_steps_equal_published": true
+    },
+    "first_limit_t_s": {
+      "reference": 40.56,
+      "refined": 40.56,
+      "absolute": 0.0,
+      "relative": 0.0,
+      "published_from_50Hz_file": 40.56,
+      "published_steps_equal_published": true
+    },
+    "rms_before_limit_deg": {
+      "reference": 3.7642563547012684,
+      "refined": 3.764547455926551,
+      "absolute": 0.0002911012252826417,
+      "relative": 7.733299697271642e-05,
+      "published_from_50Hz_file": 3.7642563547012684,
+      "published_steps_equal_published": true
+    },
+    "rms_after_limit_deg": {
+      "reference": 13.68829954598645,
+      "refined": 13.688831931650652,
+      "absolute": 0.0005323856642025504,
+      "relative": 3.889348435238264e-05,
+      "published_from_50Hz_file": 13.68829954598645,
+      "published_steps_equal_published": true
+    },
+    "long_way_fraction": {
+      "reference": 0.16270251637366426,
+      "refined": 0.16270251637366426,
+      "absolute": 0.0,
+      "relative": 0.0,
+      "published_from_50Hz_file": 0.16270251637366426,
+      "published_steps_equal_published": true
+    },
+    "el_stop_fraction": {
+      "reference": 0.013482293714009861,
+      "refined": 0.013474021775674347,
+      "absolute": 8.271938335514123e-06,
+      "relative": 0.0006135408789469184,
+      "published_from_50Hz_file": 0.013482293714009861,
+      "published_steps_equal_published": true
+    },
+    "el_stop_first_t_s": {
+      "reference": 35.4,
+      "refined": 35.4,
+      "absolute": 0.0,
+      "relative": 0.0,
+      "published_from_50Hz_file": 35.4,
+      "published_steps_equal_published": true
+    },
+    "el_stop_last_t_s": {
+      "reference": 36.18,
+      "refined": 36.18,
+      "absolute": 0.0,
+      "relative": 0.0,
+      "published_from_50Hz_file": 36.18,
+      "published_steps_equal_published": true
+    }
+  },
+  "max_relative_change_article_numbers": {
+    "value": 0.0006135408789469184,
+    "metric": "el_stop_fraction"
+  },
+  "el_stop_time_shift_s": {
+    "el_stop_first_t_s": 0.0,
+    "el_stop_last_t_s": 0.0,
+    "first_limit_t_s": 0.0,
+    "culmination_t_s": 0.0
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "blas_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "package_version": "1.0.1",
+    "source_sha256": "24f6a5b481b797c8e0ae87c05d38252e25914a44346546efbb3b10a81e210859"
+  }
+}

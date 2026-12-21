@@ -1,0 +1,361 @@
+{
+  "example": "ex1_geo",
+  "steps": {
+    "published": {
+      "hydro_dt_s": 0.02,
+      "dt_s": 0.002
+    },
+    "refined": {
+      "hydro_dt_s": 0.005,
+      "dt_s": 0.0005,
+      "factor": 4
+    }
+  },
+  "sampling_and_controller_period_s": 0.01,
+  "seed": 2026,
+  "analysis_window_s": [
+    2.0,
+    60.0
+  ],
+  "wall_s": {
+    "published_steps": 501.0491963000386,
+    "refined": 1768.6907772000413
+  },
+  "published_steps_reproduce_published_metrics": {
+    "metrics_compared": 40,
+    "not_computed": [],
+    "max_abs_difference": 0.0,
+    "bit_identical": true
+  },
+  "metrics": {
+    "vessel_roll_rad__rms": {
+      "reference": 0.028102552668891747,
+      "refined": 0.028104574602854506,
+      "absolute": 2.0219339627591815e-06,
+      "relative": 7.194840933426559e-05
+    },
+    "vessel_roll_rad__abs_peak": {
+      "reference": 0.0631717556665648,
+      "refined": 0.0631788604670921,
+      "absolute": 7.104800527305e-06,
+      "relative": 0.00011246799225916385
+    },
+    "vessel_pitch_rad__rms": {
+      "reference": 0.03194665543560407,
+      "refined": 0.031949828307738466,
+      "absolute": 3.172872134395155e-06,
+      "relative": 9.931781875541927e-05
+    },
+    "vessel_pitch_rad__abs_peak": {
+      "reference": 0.07544253675221892,
+      "refined": 0.07545234737274606,
+      "absolute": 9.810620527142544e-06,
+      "relative": 0.00013004096825858648
+    },
+    "vessel_yaw_rad__rms": {
+      "reference": 0.024547780799316958,
+      "refined": 0.02454935993382952,
+      "absolute": 1.5791345125623635e-06,
+      "relative": 6.432901309784806e-05
+    },
+    "vessel_yaw_rad__abs_peak": {
+      "reference": 0.05837388861361948,
+      "refined": 0.058377201701197944,
+      "absolute": 3.3130875784631586e-06,
+      "relative": 5.675632816570947e-05
+    },
+    "vessel_heave_m__rms": {
+      "reference": 0.7777653087833244,
+      "refined": 0.7778557609993206,
+      "absolute": 9.045221599623954e-05,
+      "relative": 0.0001162975707128619
+    },
+    "vessel_heave_m__abs_peak": {
+      "reference": 1.9676582769850328,
+      "refined": 1.9679359594439405,
+      "absolute": 0.00027768245890769094,
+      "relative": 0.00014112331503678225
+    },
+    "controller_az_error_rad__rms": {
+      "reference": 0.01749545954200304,
+      "refined": 0.017497439387536055,
+      "absolute": 1.9798455330143072e-06,
+      "relative": 0.00011316339123651487
+    },
+    "controller_az_error_rad__abs_peak": {
+      "reference": 0.04636358930706219,
+      "refined": 0.04637948447960438,
+      "absolute": 1.589517254219075e-05,
+      "relative": 0.00034283740279291894
+    },
+    "controller_el_error_rad__rms": {
+      "reference": 0.013768338585976734,
+      "refined": 0.013769901731377723,
+      "absolute": 1.5631454009894241e-06,
+      "relative": 0.00011353188267620843
+    },
+    "controller_el_error_rad__abs_peak": {
+      "reference": 0.0352816855993191,
+      "refined": 0.03535998244945315,
+      "absolute": 7.829685013405197e-05,
+      "relative": 0.0022191924451467537
+    },
+    "pointing_error_deg__rms": {
+      "reference": 2.961592103164022,
+      "refined": 2.9618662487936764,
+      "absolute": 0.00027414562965422107,
+      "relative": 9.256697752581697e-05
+    },
+    "pointing_error_deg__abs_peak": {
+      "reference": 8.622161346828834,
+      "refined": 8.623512017624153,
+      "absolute": 0.001350670795318365,
+      "relative": 0.0001566510693766049
+    },
+    "az_motor_current_A__rms": {
+      "reference": 0.43607089818606176,
+      "refined": 0.43607612460779205,
+      "absolute": 5.226421730286646e-06,
+      "relative": 1.1985256874575123e-05
+    },
+    "az_motor_current_A__abs_peak": {
+      "reference": 0.8401351150764299,
+      "refined": 0.8377909708204139,
+      "absolute": 0.002344144256016034,
+      "relative": 0.0027901991167251466
+    },
+    "az_motor_torque_Nm__rms": {
+      "reference": 0.08721417963721237,
+      "refined": 0.0872152249215584,
+      "absolute": 1.0452843460379002e-06,
+      "relative": 1.198525687435235e-05
+    },
+    "az_motor_torque_Nm__abs_peak": {
+      "reference": 0.168027023015286,
+      "refined": 0.1675581941640828,
+      "absolute": 0.00046882885120319573,
+      "relative": 0.0027901991167250803
+    },
+    "az_motor_speed_rad_s__rms": {
+      "reference": 0.6155159794821322,
+      "refined": 0.6155758772020092,
+      "absolute": 5.9897719877022304e-05,
+      "relative": 9.731302171459072e-05
+    },
+    "az_motor_speed_rad_s__abs_peak": {
+      "reference": 1.7863859879439654,
+      "refined": 1.789100704255211,
+      "absolute": 0.0027147163112455353,
+      "relative": 0.00151966950567611
+    },
+    "az_motor_voltage_V__rms": {
+      "reference": 0.9050151306884662,
+      "refined": 0.9050276739352865,
+      "absolute": 1.2543246820317933e-05,
+      "relative": 1.3859709517537007e-05
+    },
+    "az_motor_voltage_V__abs_peak": {
+      "reference": 1.900597099872558,
+      "refined": 1.9043680415276911,
+      "absolute": 0.003770941655133031,
+      "relative": 0.001984082610346973
+    },
+    "el_motor_current_A__rms": {
+      "reference": 0.3033567568972828,
+      "refined": 0.3033722586398849,
+      "absolute": 1.5501742602064272e-05,
+      "relative": 5.1100699917204064e-05
+    },
+    "el_motor_current_A__abs_peak": {
+      "reference": 0.5656748298560567,
+      "refined": 0.5650937249273023,
+      "absolute": 0.0005811049287544057,
+      "relative": 0.001027277329808497
+    },
+    "el_motor_torque_Nm__rms": {
+      "reference": 0.06067135137945657,
+      "refined": 0.060674451727976975,
+      "absolute": 3.1003485204059156e-06,
+      "relative": 5.110069991708969e-05
+    },
+    "el_motor_torque_Nm__abs_peak": {
+      "reference": 0.11313496597121134,
+      "refined": 0.11301874498546045,
+      "absolute": 0.00011622098575088391,
+      "relative": 0.0010272773298085213
+    },
+    "el_motor_speed_rad_s__rms": {
+      "reference": 0.3500710468274682,
+      "refined": 0.350123504758234,
+      "absolute": 5.245793076580352e-05,
+      "relative": 0.00014984938412132467
+    },
+    "el_motor_speed_rad_s__abs_peak": {
+      "reference": 0.872466167111849,
+      "refined": 0.8725762297531785,
+      "absolute": 0.00011006264132951138,
+      "relative": 0.00012615118554551525
+    },
+    "el_motor_voltage_V__rms": {
+      "reference": 0.6503944638073659,
+      "refined": 0.6504366994107157,
+      "absolute": 4.223560334981613e-05,
+      "relative": 6.493844228404363e-05
+    },
+    "el_motor_voltage_V__abs_peak": {
+      "reference": 1.318692620215985,
+      "refined": 1.318007331359127,
+      "absolute": 0.0006852888568580351,
+      "relative": 0.0005196729293486101
+    },
+    "pointing_error_deg__mean": {
+      "reference": 2.457269640668231,
+      "refined": 2.4574991011949856,
+      "absolute": 0.00022946052675454354,
+      "relative": 9.338027986710646e-05
+    },
+    "pointing_error_deg__percentile": {
+      "reference": 5.669693663100199,
+      "refined": 5.670569613580572,
+      "absolute": 0.0008759504803723672,
+      "relative": 0.00015449696798846023
+    },
+    "az_current_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "az_speed_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "az_voltage_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "az_electrical_energy": {
+      "reference": 22.697356511581262,
+      "refined": 22.69802661151041,
+      "absolute": 0.000670099929148904,
+      "relative": 2.9523258746320853e-05
+    },
+    "el_current_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_speed_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_voltage_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_electrical_energy": {
+      "reference": 11.401467022806031,
+      "refined": 11.402648743402157,
+      "absolute": 0.001181720596125757,
+      "relative": 0.00010364636355672432
+    }
+  },
+  "max_relative_change_all_published_metrics": {
+    "value": 0.0027901991167251466,
+    "metric": "az_motor_current_A__abs_peak"
+  },
+  "n_published_metrics_nonzero": 34,
+  "zero_valued_published_metrics": {
+    "az_current_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "az_speed_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "az_voltage_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_current_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_speed_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    },
+    "el_voltage_limit_duration": {
+      "reference": 0.0,
+      "refined": 0.0,
+      "absolute": 0.0,
+      "relative": null
+    }
+  },
+  "article_metrics": [
+    "vessel_roll_rad__rms",
+    "vessel_roll_rad__abs_peak",
+    "vessel_pitch_rad__rms",
+    "vessel_pitch_rad__abs_peak",
+    "vessel_yaw_rad__rms",
+    "vessel_yaw_rad__abs_peak",
+    "vessel_heave_m__rms",
+    "vessel_heave_m__abs_peak",
+    "pointing_error_deg__rms",
+    "pointing_error_deg__abs_peak",
+    "pointing_error_deg__percentile"
+  ],
+  "max_relative_change_article_metrics": {
+    "value": 0.0001566510693766049,
+    "metric": "pointing_error_deg__abs_peak"
+  },
+  "reported_metrics_of_softwarex_examples": [
+    "pointing_error_deg__rms",
+    "pointing_error_deg__percentile",
+    "pointing_error_deg__abs_peak",
+    "vessel_roll_rad__rms",
+    "vessel_pitch_rad__rms",
+    "az_motor_current_A__rms",
+    "el_motor_current_A__rms",
+    "az_motor_voltage_V__abs_peak",
+    "el_motor_voltage_V__abs_peak",
+    "az_electrical_energy",
+    "el_electrical_energy"
+  ],
+  "max_relative_change_reported_metrics": {
+    "value": 0.001984082610346973,
+    "metric": "az_motor_voltage_V__abs_peak"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "blas_threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1"
+    },
+    "package_version": "1.0.1",
+    "source_sha256": "24f6a5b481b797c8e0ae87c05d38252e25914a44346546efbb3b10a81e210859"
+  }
+}
