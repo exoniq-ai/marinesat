@@ -2,7 +2,7 @@
 
 All notable changes to MarineSat are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
-## [1.0.1] - 2026-12-21 (release candidate)
+## [1.0.1] - 2026-12-21
 
 Packaging fix. No change to the physical models, equations, controllers, estimators, solvers, default parameters,
 metrics or results: the article examples reproduce the raw telemetry of 1.0.0 bit for bit.
