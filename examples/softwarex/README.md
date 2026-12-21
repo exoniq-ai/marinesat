@@ -48,7 +48,7 @@ python step_refinement_check.py run zenith --factor 4 --work WORK
 python step_refinement_check.py compare zenith --work WORK
 ```
 
-The four `run` commands are independent; with all four running at once on an eight-core computer (one BLAS thread each) the published steps took 8.4 and 8.8 minutes and the refined steps 29 and 31 minutes. `WORK` holds the raw channel arrays (about 60 MB for the refined runs). `compare` writes `results/step_refinement/step_refinement_<example>_x4.json`, the recorded reference output, with the reference and refined value and the relative change of every published metric, the run times and the environment.
+The four `run` commands are independent; with all four running at once on an eight-core computer (one BLAS thread each) the published steps took 8.4 and 8.8 minutes and the refined steps 29 and 31 minutes. `WORK` holds the raw channel arrays (19 and 27 MB for the refined runs). `compare` writes `results/step_refinement/step_refinement_<example>_x4.json`, the recorded reference output, with the reference and refined value and the relative change of every published metric, the run times and the environment.
 
 | Example | Quantities | Maximum relative change at factor 4 |
 | --- | --- | --- |
