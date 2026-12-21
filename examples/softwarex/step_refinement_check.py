@@ -75,6 +75,11 @@ ARTICLE_GEO = tuple(f'{c}__{m}' for c in ('vessel_roll_rad', 'vessel_pitch_rad',
                                                      'pointing_error_deg__percentile')
 
 
+REPORTED_GEO = ('pointing_error_deg__rms', 'pointing_error_deg__percentile', 'pointing_error_deg__abs_peak',
+                'vessel_roll_rad__rms', 'vessel_pitch_rad__rms', 'az_motor_current_A__rms', 'el_motor_current_A__rms',
+                'az_motor_voltage_V__abs_peak', 'el_motor_voltage_V__abs_peak', 'az_electrical_energy', 'el_electrical_energy')
+
+
 def load_experiment(example):
     path = RESULTS / EXAMPLES[example] / 'experiment.json'
     experiment = ExperimentDefinition.model_validate_json(path.read_text(encoding='utf-8'))
@@ -240,6 +245,8 @@ def compare(example, work, factor, out):
     if example == 'geo':
         report['article_metrics'] = list(ARTICLE_GEO)
         report['max_relative_change_article_metrics'] = maximum(metrics, ARTICLE_GEO)
+        report['reported_metrics_of_softwarex_examples'] = list(REPORTED_GEO)
+        report['max_relative_change_reported_metrics'] = maximum(metrics, REPORTED_GEO)
     else:
         stride_base, stride_fine = round(0.02 / float(base['dt_s'])), round(0.02 / float(fine['dt_s']))
         pub50 = read_published_50hz(example)
@@ -263,6 +270,9 @@ def compare(example, work, factor, out):
     print(f'wrote {out}')
     print('published steps reproduce published metrics bit for bit:', report['published_steps_reproduce_published_metrics']['bit_identical'])
     print('max relative change, article quantities: %.6g (%s)' % (headline['value'], headline['metric']))
+    if example == 'geo':
+        print('max relative change, REPORTED set of softwarex_examples.py: %.6g (%s)' % (report['max_relative_change_reported_metrics']['value'],
+                                                                                    report['max_relative_change_reported_metrics']['metric']))
     print('max relative change, all published metrics: %.6g (%s)' % (report['max_relative_change_all_published_metrics']['value'],
                                                                      report['max_relative_change_all_published_metrics']['metric']))
 
