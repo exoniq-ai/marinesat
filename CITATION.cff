@@ -15,9 +15,12 @@ contact:
     website: "https://exon-iq.com"
     email: "marinesat@exon-iq.com"
 version: "1.0.1"
-doi: "10.5281/zenodo.25452741"
+doi: "10.5281/zenodo.25521994"
 date-released: "2026-12-22"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25521994"
+    description: "Zenodo archive of release 1.0.1"
   - type: doi
     value: "10.5281/zenodo.25452741"
     description: "Zenodo concept DOI (all versions)"

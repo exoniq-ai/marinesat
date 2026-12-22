@@ -167,9 +167,9 @@ licence and remains under MIT.
 
 ## Citation
 
-Please cite the software and the accompanying article; `CITATION.cff` holds the current reference. Release 1.0.0 is
-archived at Zenodo: https://doi.org/10.5281/zenodo.25452742. All versions: https://doi.org/10.5281/zenodo.25452741
-(the version DOI of release 1.0.1 is added when the record exists).
+Please cite the software and the accompanying article; `CITATION.cff` holds the current reference. Release 1.0.1 is
+archived at Zenodo: https://doi.org/10.5281/zenodo.25521994; release 1.0.0: https://doi.org/10.5281/zenodo.25452742.
+All versions: https://doi.org/10.5281/zenodo.25452741.
 
 ## Support
 
